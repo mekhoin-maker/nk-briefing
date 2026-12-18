@@ -1,6 +1,44 @@
 {
- "updated": 1797633699,
+ "updated": 1797637125,
  "items": [
+  {
+   "title": "北 내년 달력 살펴보니…선대와 달리 김정은 생일은 여전히 '평일'",
+   "link": "https://www.yna.co.kr/view/AKR20261218159700504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1797634860,
+   "menus": [
+    "politics"
+   ]
+  },
+  {
+   "title": "바이낸스 8.5조원 해킹 뒤엔 北위장회사…가짜 블록체인스타트업",
+   "link": "https://www.yna.co.kr/view/AKR20261219017200091",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1797633911,
+   "menus": [
+    "economy"
+   ]
+  },
+  {
+   "title": "[북한날씨] 평북·함경 맑음…평남·황해 오후부터 흐려",
+   "link": "https://www.yna.co.kr/view/AKR20261219017300504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1797633749,
+   "menus": []
+  },
+  {
+   "title": "트럼프 \"내년 김정은과 회동 잡힐듯…남북정상 대화하면 좋아\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261219012451071",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1797633585,
+   "menus": [
+    "politics"
+   ]
+  },
   {
    "title": "北, 벨라루스와 우호 조약 비준…김정은, 직접 서명",
    "link": "https://www.yna.co.kr/view/AKR20261219016800504",
@@ -2759,18 +2797,6 @@
     "politics"
    ],
    "title_ko": "IAEA, 北 핵시설 개량에 '심각한 우려'",
-   "summary_ko": ""
-  },
-  {
-   "title": "Kim Jong Un slams ‘enemy’ naval activities amid Trump’s calls to meet in China",
-   "link": "https://www.nknews.org/2026/11/kim-jong-un-slams-enemy-naval-activities-amid-trumps-calls-to-meet-in-china/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1795043916,
-   "menus": [
-    "politics"
-   ],
-   "title_ko": "트럼프 회동 제안 속 김정은, '적' 해군 활동 비난",
    "summary_ko": ""
   }
  ]

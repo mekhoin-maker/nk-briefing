@@ -1,0 +1,33 @@
+{
+  "_설명": "브리핑의 '오늘의 키워드'를 셀 때 쓰는 사전입니다. 왼쪽이 화면에 보일 키워드, 오른쪽이 같은 뜻으로 셀 단어들(한국어·영어)입니다. 자유롭게 추가·삭제하세요.",
+  "keywords": {
+    "김정은": ["김정은", "Kim Jong Un", "Kim Jong-un"],
+    "김여정": ["김여정", "Kim Yo Jong", "Kim Yo-jong"],
+    "김주애": ["김주애", "주애", "Kim Ju Ae"],
+    "노동당": ["노동당", "당중앙", "전원회의", "당대회", "Workers' Party", "plenary", "party congress"],
+    "미사일": ["미사일", "탄도", "ICBM", "SLBM", "missile", "ballistic"],
+    "핵": ["핵", "nuclear", "enrichment", "영변", "Yongbyon"],
+    "정찰위성": ["정찰위성", "위성 발사", "satellite"],
+    "군사": ["인민군", "군사", "국방", "훈련", "military", "army", "drill", "troops"],
+    "러시아": ["러시아", "북러", "푸틴", "Russia", "Russian", "Putin", "Moscow"],
+    "중국": ["중국", "북중", "시진핑", "China", "Chinese", "Beijing", "Xi Jinping"],
+    "미국": ["미국", "북미", "트럼프", "United States", "U.S.", "US ", "Trump", "Washington"],
+    "일본": ["일본", "북일", "Japan", "Japanese", "Tokyo"],
+    "남북관계": ["남북", "대남", "통일부", "한국", "inter-Korean", "South Korea", "Seoul"],
+    "제재": ["제재", "sanction", "MSMT", "OFAC"],
+    "무역": ["무역", "교역", "수출", "수입", "trade", "export", "import"],
+    "시장·물가": ["시장", "장마당", "물가", "환율", "쌀값", "market", "price", "exchange rate", "won"],
+    "해킹·암호화폐": ["해킹", "해커", "암호화폐", "가상자산", "라자루스", "hack", "crypto", "Lazarus", "cyber"],
+    "해외 노동자": ["노동자 파견", "해외 노동", "IT 노동자", "overseas workers", "IT workers", "laborers"],
+    "관광": ["관광", "원산", "갈마", "금강산", "tourism", "tourist", "Wonsan"],
+    "식량·농업": ["식량", "농업", "농사", "수확", "기근", "food", "harvest", "famine", "agricultur"],
+    "건강·보건": ["보건", "의료", "병원", "약품", "전염병", "health", "medical", "hospital", "medicine", "disease"],
+    "주민생활": ["주민", "생활", "residents", "daily life", "locals"],
+    "문화·예술": ["예술", "공연", "영화", "음악", "문학", "culture", "film", "concert", "music", "art"],
+    "인권": ["인권", "수용소", "강제북송", "human rights", "prison camp", "repatriat"],
+    "탈북·북향민": ["탈북", "북향민", "북한이탈주민", "defector", "escapee"],
+    "IT·통신": ["스마트폰", "휴대전화", "인터넷", "IPTV", "smartphone", "mobile phone", "internet", "app"],
+    "관영매체": ["조선중앙통신", "노동신문", "로동신문", "조선중앙TV", "KCNA", "Rodong", "state media", "KCTV"],
+    "국경": ["국경", "신의주", "두만강", "압록강", "border", "Sinuiju", "Tumen", "Yalu"]
+  }
+}

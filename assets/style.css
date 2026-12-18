@@ -47,6 +47,16 @@ main.wrap{padding-top:32px;padding-bottom:64px}
 .news a{color:var(--ink);text-decoration:none;font-weight:500}
 .news a:hover{color:var(--accent);text-decoration:underline}
 .meta{display:block;font-size:12px;color:#5A5F68;margin-top:2px}
+.orig{display:block;font-size:12px;color:#5A5F68;margin-top:2px}
+.badge{display:inline-block;font-size:11px;font-weight:700;color:var(--accent);background:var(--accent-bg);border-radius:4px;padding:0 5px;margin-right:6px}
+.sum{display:block;font-size:14px;color:var(--muted);margin-top:3px}
+.kw{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:16px;padding-top:14px;border-top:1px solid #2A3A52}
+.kw-label{font-size:13px;font-weight:700;color:#AEB8C6;margin-right:4px}
+.kw-chip{font:inherit;font-size:13px;color:#fff;background:#24324A;border:1px solid #33456A;border-radius:999px;padding:6px 12px;cursor:pointer;min-height:34px}
+.kw-chip:hover{background:#2F4266}
+.kw-chip b{color:#9FC3EA;font-weight:700;margin-left:2px}
+.brief-note{margin:12px 0 0;font-size:12px;color:#AEB8C6}
+.rtag{display:inline-block;font-size:11px;font-weight:700;color:#7A4B00;background:#FFF1D6;border-radius:4px;padding:1px 6px;margin-right:8px;vertical-align:2px}
 .empty{color:#5A5F68;font-size:14px;margin:0}
 
 .toolbar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}

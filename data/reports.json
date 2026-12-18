@@ -1,0 +1,129 @@
+{
+  "_설명": "국내외 연구소 보고서·논문 목록입니다. Claude가 매일 새로 나온 것을 찾아 맨 앞에 추가합니다. date는 YYYY-MM-DD(모르면 YYYY-MM 또는 YYYY), scope는 국내/해외, topics는 메뉴 id(politics·economy·society·media·analysis)입니다.",
+  "updated": "2026-12-18",
+  "items": [
+    {
+      "title": "Mapping North Korean Forced Labor in Global Supply Chains",
+      "title_ko": "세계 공급망 속 북한 강제노동 지도",
+      "org": "CSIS 코리아 체어", "scope": "해외", "type": "보고서", "date": "2026-12-15",
+      "link": "https://www.csis.org/regions/asia/korea",
+      "summary_ko": "북한 경제특구에서 강제노동으로 만든 물품이 중국·러시아 기업을 거쳐 세계 공급망으로 흘러드는 구조를 추적했다.",
+      "topics": ["economy", "society"]
+    },
+    {
+      "title": "TRM Labs 2026 crypto theft report",
+      "title_ko": "TRM Labs 2026년 암호화폐 탈취 보고서",
+      "org": "TRM Labs", "scope": "해외", "type": "보고서", "date": "2026-12-16",
+      "link": "https://www.koreajoongangdaily.com/korea/north-korea-drove-83-of-crypto-theft-in-2026-report-says/13025063",
+      "summary_ko": "올해 북한 해킹 조직의 암호화폐 탈취액이 74억 1천만 달러로 사상 최대이며, 전 세계 탈취액의 83%를 차지했다고 집계했다. (링크: 보고서를 다룬 기사)",
+      "topics": ["economy"]
+    },
+    {
+      "title": "What does Kim's state visit to Beijing mean for the Korean Peninsula and beyond?",
+      "title_ko": "김정은 방중이 한반도와 그 너머에 갖는 의미",
+      "org": "브루킹스연구소", "scope": "해외", "type": "논평", "date": "2026-12-07",
+      "link": "https://www.brookings.edu/regions/asia-the-pacific/north-korea/",
+      "summary_ko": "연구진 네 명이 김정은 국무위원장의 베이징 국빈 방문이 한반도 정세와 지역 질서에 미칠 영향을 짚었다.",
+      "topics": ["politics"]
+    },
+    {
+      "title": "Korean Peninsula Update, December 2, 2026",
+      "title_ko": "한반도 정세 업데이트 (12월 2일)",
+      "org": "AEI · 전쟁연구소(ISW)", "scope": "해외", "type": "정기 분석", "date": "2026-12-02",
+      "link": "https://www.aei.org/commentary/korean-peninsula-update-december-2-2026/",
+      "summary_ko": "북중 정상회담과 신압록강대교, 대북 인권 제재를 둘러싼 북한의 외교적 압박 등 최근 동향을 정리했다.",
+      "topics": ["politics"]
+    },
+    {
+      "title": "Kim Jong-un's State Visit: China and North Korea, Together Again?",
+      "title_ko": "김정은 국빈 방중: 북중, 다시 밀착하나?",
+      "org": "CSIS 코리아 체어", "scope": "해외", "type": "논평", "date": "2026-12-02",
+      "link": "https://www.csis.org/regions/asia/korea",
+      "summary_ko": "시드니 사일러 선임고문이 김정은의 방중을 계기로 북중 관계의 회복 정도를 평가했다.",
+      "topics": ["politics"]
+    },
+    {
+      "title": "KDI 북한경제리뷰 2026년 11월",
+      "org": "KDI 한국개발연구원", "scope": "국내", "type": "월간지", "date": "2026-11-26",
+      "link": "https://www.kdi.re.kr/research/monNorth?mon=02&year=2026",
+      "summary_ko": "북한 경제 실태와 남북 경협 쟁점을 매달 분석하는 KDI의 정기 보고서 11월호.",
+      "topics": ["economy"]
+    },
+    {
+      "title": "INSS report on North Korea's recent economic growth",
+      "title_ko": "북한 경제성장, 러시아 군수 특수에 따른 일시적 현상 (INSS 보고서)",
+      "org": "국가안보전략연구원(INSS)", "scope": "국내", "type": "보고서", "date": "2026-11-03",
+      "link": "https://www.nknews.org/2026/11/north-koreas-surprising-economic-success-is-short-lived-report-suggests/",
+      "summary_ko": "최근 북한의 높은 성장은 우크라이나 전쟁 관련 군수 생산에 기댄 것이라 러시아 수요가 줄면 꺾일 것이라고 분석했다. (링크: 보고서를 다룬 기사)",
+      "topics": ["economy"]
+    },
+    {
+      "title": "Human Rights Abuses in Drone Production at Yelabuga",
+      "title_ko": "러시아 옐라부가 드론 공장의 인권 침해",
+      "org": "CSIS 코리아 체어", "scope": "해외", "type": "보고서", "date": "2026-10-14",
+      "link": "https://www.csis.org/regions/asia/korea",
+      "summary_ko": "러시아 드론 생산 시설에서 벌어진 인권 침해 실태를 다뤘다.",
+      "topics": ["society", "politics"]
+    },
+    {
+      "title": "KINU 통일의식조사 2026",
+      "org": "통일연구원(KINU)", "scope": "국내", "type": "조사 보고서", "date": "2026-09-30",
+      "link": "https://www.dailian.co.kr/news/view/1696155",
+      "summary_ko": "통일이 필요하다는 응답은 48.2%로 지난해보다 0.8%p 낮아졌다. (링크: 조사를 다룬 기사)",
+      "topics": ["society"]
+    },
+    {
+      "title": "The DPRK's Use of Overseas Labour to Violate and Evade UN Sanctions",
+      "title_ko": "북한의 해외 노동자 파견을 통한 유엔 제재 위반·회피",
+      "org": "다국적제재모니터링팀(MSMT)", "scope": "해외", "type": "보고서", "date": "2026-09-16",
+      "link": "https://www.mofa.go.jp/mofaj/files/101088307.pdf",
+      "summary_ko": "북한이 중국·러시아 등에 노동자 약 10만 명을 보냈고 일부는 러시아 드론 공장에 투입됐다고 밝힌 세 번째 보고서.",
+      "topics": ["economy"]
+    },
+    {
+      "title": "North Korea Briefing: Vol. 5, Summer 2026",
+      "title_ko": "북한 브리핑 5호 (2026년 2분기)",
+      "org": "38 North (스팀슨센터)", "scope": "해외", "type": "분기 보고서", "date": "2026",
+      "link": "https://www.38north.org/nk-briefing/north-korea-briefing-vol-5-summer-2026/",
+      "summary_ko": "9차 당대회 이후 북한의 정책 방향을 정치·경제·군사·외교로 나눠 정리한 분기 보고서.",
+      "topics": ["politics", "economy"]
+    },
+    {
+      "title": "North Korea's Expanding Production of Uranium and Conventional Missiles",
+      "title_ko": "북한의 우라늄·재래식 미사일 생산 확대",
+      "org": "38 North (스팀슨센터)", "scope": "해외", "type": "분석", "date": "2026-07",
+      "link": "https://www.38north.org/2026/07/north-koreas-expanding-production-of-uranium-and-conventional-missiles/",
+      "summary_ko": "북한의 우라늄 생산과 재래식 미사일 생산이 늘어나는 정황을 분석했다.",
+      "topics": ["politics"]
+    },
+    {
+      "title": "2025/2026 THE DPRK ECONOMIC OUTLOOK",
+      "title_ko": "2025/2026 북한경제 전망",
+      "org": "KDI 한국개발연구원", "scope": "국내", "type": "보고서", "date": "2026-06-19",
+      "link": "https://www.kdi.re.kr/research/reportEtcView?pub_no=19212",
+      "summary_ko": "2025년을 북한 경제의 전환기로 평가하고 산업·식량·농업 부문을 점검한 영문 연례 보고서.",
+      "topics": ["economy", "society"]
+    },
+    {
+      "title": "러시아-우크라이나 전황과 북러 관계 진행 현황",
+      "org": "아산정책연구원", "scope": "국내", "type": "이슈브리프", "date": "2026-06-11",
+      "link": "https://www.asaninst.org",
+      "summary_ko": "5년 차에 접어든 러우 전쟁의 교착 상황과 그 속에서 북러 관계가 어떻게 전개되는지 정리했다.",
+      "topics": ["politics"]
+    },
+    {
+      "title": "북한 新헌법의 의미: 김정은 유일 체제하 새로운 북한의 건설 의지 표명",
+      "org": "아산정책연구원", "scope": "국내", "type": "이슈브리프", "date": "2026-05-13",
+      "link": "https://www.asaninst.org",
+      "summary_ko": "3월 최고인민회의에서 채택된 개정 헌법의 주요 내용과 의미를 분석했다.",
+      "topics": ["politics"]
+    },
+    {
+      "title": "북한 아동의 인도적 실태 및 대응 전략 (KINU 연구총서 25-03)",
+      "org": "통일연구원(KINU)", "scope": "국내", "type": "연구총서", "date": "2026",
+      "link": "https://www.kinu.or.kr",
+      "summary_ko": "코로나19 이후 북한 아동의 영양·보건·위생 상황 악화를 분석하고, 북한 지방발전 정책과 묶은 패키지형 협력을 제안했다.",
+      "topics": ["society"]
+    }
+  ]
+}

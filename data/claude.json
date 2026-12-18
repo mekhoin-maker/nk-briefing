@@ -1,5 +1,658 @@
 {
-  "_설명": "Claude가 매일 작성하는 브리핑과 영문 기사 번역입니다. 직접 고치지 않아도 됩니다.",
-  "brief": {},
-  "translations": {}
+ "_설명": "Claude가 매일 작성하는 브리핑과 영문 기사 번역입니다. 직접 고치지 않아도 됩니다.",
+ "brief": {
+  "date": "12월 18일 저녁 브리핑",
+  "generated": 1797596132,
+  "lines": [
+   "김정은 국무위원장이 김정일 사망 15주기를 맞아 금수산태양궁전을 참배했다 (연합뉴스)",
+   "신압록강대교 개통 이후 11월 북중 교역이 소폭 늘어난 것으로 나타났다 (NK News)",
+   "북러가 2027년 새 항공 데이터 체계로 전환하기로 하는 등 항공 협력을 넓히고 있다 (연합뉴스·NK News)"
+  ]
+ },
+ "translations": {
+  "https://www.dailynk.com/english/two-hostile-states-factories-propaganda-ryanggang/": {
+   "title_ko": "새 반남한 구호에 北 공장들 '술렁'",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/jailed-founder-of-north-korean-defector-school-gets-retrial-in-second-abuse-case/": {
+   "title_ko": "수감 중인 탈북민 학교 설립자, 두 번째 학대 사건 재심",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korea-china-trade-ticks-up-in-november-after-opening-of-new-border-bridge/": {
+   "title_ko": "신압록강대교 개통 후 11월 북중 교역 소폭 증가",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korean-hackers-set-up-fake-firm-to-trick-developers-and-steal-crypto-fbi/": {
+   "title_ko": "FBI \"北 해커, 가짜 회사 차려 개발자 속이고 암호화폐 탈취\"",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/chinese-trader-reveals-sale-of-japanese-pianos-to-north-korea/": {
+   "title_ko": "중국 무역상, 일본산 피아노 대북 판매 사실 공개",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korea-marks-15-years-since-death-of-former-leader-kim-jong-il/": {
+   "title_ko": "북한, 김정일 사망 15주기 맞아",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korea-russia-agree-to-switch-to-updated-aviation-data-system-in-2027/": {
+   "title_ko": "북러, 2027년 새 항공 데이터 체계로 전환 합의",
+   "summary_ko": ""
+  },
+  "https://www.dailynk.com/english/kim-jong-il-death-15-years-north-koreans-look-back/": {
+   "title_ko": "김정일 사망 15년, 북한 주민들이 돌아본 그 시절",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/rok-military-is-superior-to-north-koreas-conventional-forces-jcs-nominee/": {
+   "title_ko": "합참의장 후보자 \"한국군, 北 재래식 전력보다 우위\"",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/us-removes-north-korean-national-from-sanctions-blacklist-in-apparent-first/": {
+   "title_ko": "미국, 북한 국적자 제재 명단서 첫 삭제한 듯",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/outgoing-un-chief-says-world-should-have-done-more-to-stop-north-korean-nukes/": {
+   "title_ko": "퇴임하는 유엔 사무총장 \"北 핵 막기 위해 더 노력했어야\"",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/un-adopts-resolution-on-north-korea-human-rights-without-us-support-a-first/": {
+   "title_ko": "유엔, 미국 지지 없이 첫 北 인권결의 채택",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/how-the-un-command-manages-dmz-tensions-north-korea-unpacked/": {
+   "title_ko": "유엔사는 비무장지대 긴장을 어떻게 관리하나",
+   "summary_ko": ""
+  },
+  "https://www.dailynk.com/english/north-korea-courts-chinese-shoppers-on-wechat/": {
+   "title_ko": "북한, 위챗으로 중국 소비자 공략",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/at-guided-missile-factory-kim-jong-un-orders-increased-production-in-2027/": {
+   "title_ko": "김정은, 유도무기 공장서 2027년 증산 지시",
+   "summary_ko": ""
+  },
+  "https://www.dailynk.com/english/manpo-crossing-north-korea-china-trade/": {
+   "title_ko": "북중 무역, 국경 통상구별로 역할 나눠",
+   "summary_ko": ""
+  },
+  "https://www.dailynk.com/english/two-paths-peace-korean-peninsula/": {
+   "title_ko": "한반도 항구적 평화로 가는 두 갈래 길",
+   "summary_ko": ""
+  },
+  "https://www.dailynk.com/english/north-korea-flag-design-change-student-supplies-factories/": {
+   "title_ko": "학용품 깃발 도안 변경 비용에 공장들 불만",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/us-south-korean-alliance-at-a-turning-point-amid-threats-defense-chief-says/": {
+   "title_ko": "국방장관 \"한미동맹, 위협 속 '전환점'에\"",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/belarus-appoints-ex-general-as-north-korea-envoy-seeking-military-technology/": {
+   "title_ko": "벨라루스, 군사기술 노리고 예비역 장성을 주북 대사로 임명",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/kim-jong-un-opens-rural-shopping-mall-in-15th-trip-to-new-farm-on-china-border/": {
+   "title_ko": "김정은, 북중 접경 신설 농장 15번째 방문해 농촌 상점 개장",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korea-launches-unidentified-projectile-toward-west-sea-seoul/": {
+   "title_ko": "합참 \"北, 서해상으로 근거리 미사일 여러 발 발사\"",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/lee-urges-chinas-xi-to-play-constructive-role-for-korean-peninsula-peace/": {
+   "title_ko": "이재명 대통령, 시진핑에 한반도 평화 위한 '건설적 역할' 당부",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/stephen-biegun-and-emma-chanlett-avery-on-rethinking-us-north-korea-policy/": {
+   "title_ko": "비건·채늘렛-에이버리, 미국 대북정책 재검토를 말하다",
+   "summary_ko": ""
+  },
+  "https://www.38north.org/2026/12/north-koreas-push-to-put-idle-money-to-use/": {
+   "title_ko": "북한, 주민 유휴자금 끌어내기 나서",
+   "summary_ko": ""
+  },
+  "https://www.dailynk.com/english/north-korean-cosmetics-china-hyesan-demand/": {
+   "title_ko": "북한 화장품, 국내 대신 중국서 팔려",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/chinese-customs-accuses-importer-of-smuggling-north-korean-human-hair-wigs/": {
+   "title_ko": "중국 세관, 北산 인모 가발 밀수 혐의로 수입업체 적발",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korean-crypto-theft-hits-record-7-4b-dominating-global-losses-in-2026/": {
+   "title_ko": "北 암호화폐 탈취 74억 달러 사상 최대…2026년 전 세계 피해 대부분",
+   "summary_ko": ""
+  },
+  "https://www.dailynk.com/english/north-korea-year-end-gatherings-ban-hyesan/": {
+   "title_ko": "북한, 연말 동네 잔치 금지",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/otto-warmbiers-family-secures-another-3-27m-in-funds-linked-to-north-korea/": {
+   "title_ko": "웜비어 유족, 북한 연계 자금 327만 달러 추가 확보",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korea-reveals-new-food-safety-law-penalizing-hygiene-violations/": {
+   "title_ko": "북한, 위생 위반 처벌하는 새 식품안전법 공개",
+   "summary_ko": ""
+  },
+  "https://www.scmp.com/news/asia/east-asia/article/3378075/north-korea-blames-us-south-korea-japan-nuclear-posture-reset": {
+   "title_ko": "북한, 핵태세 재조정 책임 한미일에 돌려",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korea-vows-to-enact-new-measures-for-nuke-buildup-at-upcoming-plenum/": {
+   "title_ko": "북한, 다가오는 전원회의서 핵무력 강화 새 조치 예고",
+   "summary_ko": ""
+  },
+  "https://www.dailynk.com/english/daily-nk-20th-anniversary-reporting-retrospective/": {
+   "title_ko": "데일리NK 보도 20년을 돌아보며",
+   "summary_ko": ""
+  },
+  "https://www.dailynk.com/english/north-korea-re-entry-ban-chinese-visitors-rason/": {
+   "title_ko": "북한, 라진 시장 발언 문제 삼아 중국인 방문객 입국 막아",
+   "summary_ko": ""
+  },
+  "https://www.theguardian.com/technology/2026/dec/15/russia-crypto-extradition-australia-north-korea-cybercrime": {
+   "title_ko": "北 지원 사이버범죄 연루 의혹 러시아 암호화폐 업자들, 호주서 송환 거부 소송",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korea-china-hold-border-committee-talks-for-first-time-in-eight-years/": {
+   "title_ko": "북중, 8년 만에 국경위원회 회담 개최",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/seoul-should-restore-military-pact-with-north-korea-unification-nominee-says/": {
+   "title_ko": "통일장관 후보자 \"9·19 군사합의 복원해야\"",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korea-threatens-to-put-japanese-missile-sites-in-nuclear-crosshairs/": {
+   "title_ko": "북한, 일본 미사일 기지를 핵 타격 대상 삼겠다 위협",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/kim-jong-un-inspects-rural-development-sites-acknowledges-envy-of-pyongyang/": {
+   "title_ko": "김정은, 지방발전 현장 시찰…'평양 부러움' 인정",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korean-defector-receives-30-year-prison-sentence-for-brothers-murder/": {
+   "title_ko": "친형 살해한 탈북민, 징역 30년 선고",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/alleged-ukrainian-victim-sent-to-north-korean-kids-camp-says-she-never-went/": {
+   "title_ko": "北 아동 캠프에 '보내졌다'던 우크라이나 피해자 \"간 적 없다\"",
+   "summary_ko": ""
+  },
+  "https://www.38north.org/2026/12/the-diplomacy-of-gratitude-wartime-memory-in-north-korea-vietnam-relations/": {
+   "title_ko": "감사의 외교: 북한-베트남 관계 속 전쟁의 기억",
+   "summary_ko": ""
+  },
+  "https://www.theguardian.com/commentisfree/2026/dec/11/world-war-three-history-global-conflicts": {
+   "title_ko": "3차 대전으로 가고 있나? 아니지만 그만큼 위험한 무언가로 (칼럼)",
+   "summary_ko": ""
+  },
+  "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon": {
+   "title_ko": "프랑스 기자, 신간 속 방북기 조작 의혹",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korean-military-attaches-spotted-at-chinas-biggest-airshow/": {
+   "title_ko": "중국 최대 에어쇼에 北 무관들 모습 드러내",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/south-korea-is-more-than-capable-of-defending-itself-lee-says/": {
+   "title_ko": "이재명 대통령 \"미 전략자산 전개 없어도 자체 방어 가능\"",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korea-is-both-a-threat-and-dialogue-partner-for-seoul-intel-nominee-says/": {
+   "title_ko": "국정원장 후보자 \"북한은 위협이자 대화 상대\"",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/kim-yo-jong-blasts-us-rok-nuclear-talks-reaffirms-north-koreas-nuclear-status/": {
+   "title_ko": "김여정, 한미 핵 협의 비난하며 핵보유국 지위 재확인",
+   "summary_ko": ""
+  },
+  "https://www.38north.org/2026/12/north-koreas-conventional-weapons-modernization-implications-for-its-nuclear-posture/": {
+   "title_ko": "북한 재래식 무기 현대화가 핵태세에 갖는 함의",
+   "summary_ko": ""
+  },
+  "https://www.scmp.com/news/asia/east-asia/article/3377595/north-korea-fires-ballistic-missiles-second-straight-day-seoul": {
+   "title_ko": "합참 \"北, 이틀 연속 탄도미사일 발사\"",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/activists-call-for-greater-efforts-to-send-outside-info-to-north-korea/": {
+   "title_ko": "활동가들 \"북한에 외부 정보 유입 노력 강화해야\"",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/seouls-new-cyber-strategy-drops-explicit-mention-of-north-korea-threat/": {
+   "title_ko": "정부 새 사이버 전략, 북한 위협 명시 빠져",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/seouls-foreign-minister-nominee-endorses-flexible-north-korea-sanctions-relief/": {
+   "title_ko": "외교장관 후보자, 유연한 대북제재 완화 지지",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korea-conducts-second-apparent-missile-test-in-two-days-south-korea-says/": {
+   "title_ko": "합참 \"北, 이틀 새 두 번째 미사일 시험\"",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/us-south-korea-eye-bigger-seoul-role-in-nuclear-deterrence-of-north-korea/": {
+   "title_ko": "한미, '대북 핵억제'에서 한국 역할 확대 검토",
+   "summary_ko": ""
+  },
+  "https://www.nkleadershipwatch.org/2026/12/09/no-watching-the-motherland-with-you/": {
+   "title_ko": "'그대 없이는 조국도 없다'를 다시 보며",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/us-north-korea-talks-remain-possible-despite-gaps-seouls-spy-chief-nominee/": {
+   "title_ko": "국정원장 후보자 \"이견 있어도 북미대화 가능성 남아\"",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/how-north-korea-and-china-told-different-stories-about-kim-jong-uns-state-visit/": {
+   "title_ko": "김정은 국빈 방중, 북한과 중국은 어떻게 다르게 전했나",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/top-seoul-security-official-heads-to-us-to-discuss-north-korea-alliance-issues/": {
+   "title_ko": "안보실장, 북한·동맹 현안 협의차 방미",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korea-fires-projectile-toward-east-sea-south-korean-military/": {
+   "title_ko": "합참 \"北, 단거리 탄도미사일 '여러 발' 해상 발사\"",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/logan-rolleigh-on-how-the-ukraine-war-is-reshaping-north-koreas-military/": {
+   "title_ko": "우크라이나 전쟁은 북한군을 어떻게 바꾸고 있나 (로건 롤리)",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/seouls-foreign-minister-nominee-voices-support-for-un-sanctions-on-north-korea/": {
+   "title_ko": "외교장관 후보자, 유엔 대북제재 지지 표명",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korea-turns-to-smartphone-donation-app-to-crowdfund-warships/": {
+   "title_ko": "북한, 스마트폰 기부 앱으로 군함 건조 자금 모금",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korea-airs-new-episodes-of-popular-cartoon-for-first-time-in-14-years/": {
+   "title_ko": "북한, 인기 만화영화 새 편 14년 만에 방영",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/kim-jong-uns-state-visit-to-china-wasnt-a-bid-to-revive-trump-talks/": {
+   "title_ko": "김정은 방중, 트럼프와의 대화 재개 노린 것 아니었다",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/what-slack-chats-reveal-about-the-secret-lives-of-north-korean-it-scammers/": {
+   "title_ko": "슬랙 대화로 본 北 IT 사기꾼들의 은밀한 생활",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/us-has-lifted-most-restrictions-on-sharing-north-korea-intel-seoul-says/": {
+   "title_ko": "정부 \"미국, 대북 정보 공유 제한 대부분 해제\"",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/gallery/how-china-pulled-out-all-the-stops-for-kim-jong-uns-state-visit-in-photos/": {
+   "title_ko": "사진으로 본 중국의 김정은 국빈 방문 '총력 환대'",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/kim-jong-un-has-child-younger-than-his-daughter-seouls-spy-agency-assesses/": {
+   "title_ko": "국정원 \"김정은, 주애보다 어린 자녀 있어\"",
+   "summary_ko": ""
+  },
+  "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un": {
+   "title_ko": "북한, 주민들에 군함 건조 모금 호소",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/seoul-recovers-214-sets-of-korean-war-remains-without-north-korean-participation/": {
+   "title_ko": "북한 참여 없이 6·25 전사자 유해 214구 수습",
+   "summary_ko": ""
+  },
+  "https://www.scmp.com/opinion/comment/article/3376857/kims-visit-shows-china-remains-north-koreas-most-important-partner": {
+   "title_ko": "김정은 방중, 중국이 여전히 북한의 최대 파트너임을 보여줘",
+   "summary_ko": ""
+  },
+  "https://www.scmp.com/opinion/china-opinion/article/3376775/china-has-little-lose-and-much-gain-if-it-connects-kim-and-trump": {
+   "title_ko": "중국, 김정은-트럼프 연결하면 잃을 것 적고 얻을 것 많아",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/why-china-would-welcome-trump-kim-talks-but-only-on-its-own-terms/": {
+   "title_ko": "중국이 북미 대화를 반기는 이유, 단 자기 조건에서만",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/seoul-court-reduces-yoons-jail-sentence-to-23-years-over-north-korea-drone-plot/": {
+   "title_ko": "법원, '대북 무인기' 사건 윤석열 형량 23년으로 감형",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/construction-on-north-korean-nuclear-submarines-hull-in-final-stage-seoul/": {
+   "title_ko": "정부 \"北 핵잠수함 선체 건조 '마무리 단계'\"",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/seoul-triples-budget-for-inter-korean-projects-slashes-funds-for-human-rights/": {
+   "title_ko": "정부, 남북협력 예산 3배 늘리고 인권 예산은 대폭 삭감",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/us-rok-set-up-cell-to-keep-china-and-russia-out-of-a-war-with-north-korea/": {
+   "title_ko": "한미, 북한과 전쟁 시 중러 개입 막을 전담 '셀' 설치",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/kim-jong-uns-state-visit-to-china-and-the-future-of-north-korea-china-ties/": {
+   "title_ko": "김정은 국빈 방중과 북중 관계의 앞날",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/new-north-korean-envoy-formally-takes-up-post-in-nigeria/": {
+   "title_ko": "신임 주나이지리아 북한 대사 공식 부임",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/kim-jong-un-returns-to-north-korea-after-four-day-state-visit-to-china/": {
+   "title_ko": "김정은, 나흘간 중국 국빈 방문 마치고 귀국",
+   "summary_ko": ""
+  },
+  "https://www.38north.org/2026/12/north-korea-warms-up-to-china-but-broader-foreign-policy-alignment-remains-unclear/": {
+   "title_ko": "북한, 중국과 가까워졌지만 대외정책 전반의 보조는 불분명",
+   "summary_ko": ""
+  },
+  "https://www.theguardian.com/commentisfree/2026/dec/03/the-guardian-view-on-china-and-north-korea-a-crowded-relationship-benefits-kim-jong-un": {
+   "title_ko": "가디언 사설: 붐비는 북중 관계, 득 보는 건 김정은",
+   "summary_ko": ""
+  },
+  "https://www.38north.org/2026/12/bridging-friendship-and-friction-the-strategic-complexities-of-north-korea-china-relations/": {
+   "title_ko": "우호와 마찰 사이: 북중 관계의 전략적 복잡성",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/cambodia-seized-three-ships-for-carrying-north-korean-cargo-us-says/": {
+   "title_ko": "미국 \"캄보디아, 북한 화물 실은 선박 3척 압류\"",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/why-kim-jong-un-ended-his-china-trip-by-touring-the-port-city-of-tianjin/": {
+   "title_ko": "김정은은 왜 방중 마지막 일정으로 톈진을 찾았나",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korea-wins-unesco-listing-for-taekwondo-without-the-south/": {
+   "title_ko": "북한, 남한 없이 태권도 유네스코 등재",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/seoul-passes-record-55b-defense-budget-amid-north-korea-threats-opcon-push/": {
+   "title_ko": "북 위협·전작권 추진 속 국방예산 550억 달러 사상 최대",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/top-north-korean-official-heads-to-russia-as-kim-jong-un-visits-china/": {
+   "title_ko": "김정은 방중 중 北 고위 인사는 러시아행",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/victims-of-hamas-hezbollah-attacks-sue-north-korea-for-alleged-military-support/": {
+   "title_ko": "하마스·헤즈볼라 공격 피해자들, 군사지원 혐의로 북한 상대 소송",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/whos-who-in-kim-jong-uns-entourage-for-his-first-state-visit-to-china/": {
+   "title_ko": "김정은 첫 국빈 방중 수행단은 누구인가",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korean-wage-hike-driving-elevated-rice-prices-won-devaluation-study/": {
+   "title_ko": "연구 \"北 임금 인상이 쌀값 상승·원화 가치 하락 불러\"",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/kim-jong-un-talks-elevating-ties-with-chinas-xi-on-day-two-of-state-visit/": {
+   "title_ko": "김정은, 시진핑과 차담…중앙당교·톈진 방문",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/putin-unlikely-to-worry-about-north-koreas-apparent-pivot-to-china-expert/": {
+   "title_ko": "전문가 \"푸틴, 북한의 중국 쪽 선회 크게 걱정 안 할 듯\"",
+   "summary_ko": ""
+  },
+  "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin": {
+   "title_ko": "김정은에 레드카펫 깐 중국, 세계의 중재자 자처",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korean-mine-found-washed-ashore-on-south-korean-border-island/": {
+   "title_ko": "접경 섬 해안서 북한 지뢰 발견",
+   "summary_ko": ""
+  },
+  "https://www.38north.org/2026/12/quick-take-kim-jong-un-doubles-down-on-north-koreas-nuclear-status-ahead-of-china-trip/": {
+   "title_ko": "짧은 분석: 김정은, 방중 앞두고 핵보유국 지위 거듭 강조",
+   "summary_ko": ""
+  },
+  "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china": {
+   "title_ko": "김정은, 첫 국빈 방중에서 시진핑과 회담",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korea-china-ties-are-the-foremost-priority-kim-jong-un-reportedly-says/": {
+   "title_ko": "김정은, 시진핑에 \"북중 관계가 최우선\"",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/south-korea-to-install-3-navigation-stations-to-counter-north-korean-gps-jamming/": {
+   "title_ko": "정부, 北 GPS 교란 대응 항법국 3곳 설치",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/chinese-netizens-jokingly-attribute-warm-spell-to-kim-jong-uns-trip-to-china/": {
+   "title_ko": "中 누리꾼들 \"포근한 날씨는 김정은 방중 덕\" 농담",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/russia-says-north-korea-relations-remain-neighborly-after-reports-of-dispute/": {
+   "title_ko": "러시아 \"갈등 보도에도 북러 관계는 여전히 '선린'\"",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-koreas-new-futuristic-cartoon-brings-confucian-themes-to-children/": {
+   "title_ko": "북한 새 미래 공상 만화영화, 아이들에게 유교적 주제 담아",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/kim-jong-un-departs-north-korea-by-train-for-state-visit-to-china/": {
+   "title_ko": "김정은, 국빈 방문차 열차로 베이징 도착",
+   "summary_ko": ""
+  },
+  "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping": {
+   "title_ko": "시진핑, 김정은 국빈 방중 초청",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/north-korean-legislators-break-tradition-move-major-meetings-into-same-month/": {
+   "title_ko": "北 최고인민회의, 관례 깨고 주요 회의 같은 달로 옮겨",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/kim-jong-un-visits-missile-school-watches-drone-demo-on-aviation-holiday/": {
+   "title_ko": "김정은, 항공절에 미사일 학교 방문해 무인기 시연 참관",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/how-a-familys-three-generation-saga-encapsulates-the-tragedy-of-korean-division/": {
+   "title_ko": "3대에 걸친 한 가족 이야기에 담긴 분단의 비극",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/china-orders-yalu-river-traffic-ban-amid-signs-of-possible-kim-jong-un-visit/": {
+   "title_ko": "김정은, 시진핑 초청으로 '곧' 방중",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/china-appears-to-have-cracked-down-on-another-name-north-korea-disapproves-of/": {
+   "title_ko": "중국, 북한이 꺼리는 또 다른 이름 단속한 듯",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/north-korean-defector-apprehended-while-moving-toward-inter-korean-border-fence/": {
+   "title_ko": "군사분계선 철책 쪽으로 이동하던 탈북민 신병 확보",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/russia-north-korea-reportedly-discussing-flights-between-moscow-and-wonsan/": {
+   "title_ko": "북러, 모스크바-원산 항공편 논의 중",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/6-rescued-north-koreans-repatriated-by-sea-1-chooses-to-stay-in-south/": {
+   "title_ko": "구조된 북한 주민 6명 해상 송환, 1명은 남한 잔류 선택",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/gallery/the-beauty-and-toil-of-autumn-in-north-korea-in-photos/": {
+   "title_ko": "사진으로 본 북한의 가을, 아름다움과 고된 노동",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/inconsistencies-cast-doubt-on-french-reporters-tale-of-north-korea-marathon/": {
+   "title_ko": "앞뒤 안 맞는 대목, 프랑스 기자의 평양 마라톤 이야기에 의문",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/kyiv-claims-north-korea-temporarily-halted-arms-shipments-to-russia-over-dispute/": {
+   "title_ko": "우크라이나 \"북한, 갈등으로 대러 무기 수송 일시 중단\"",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/unification-minister-nominee-seeks-realistic-ways-to-ease-north-korea-tensions/": {
+   "title_ko": "통일장관 후보자, 남북 긴장 완화 '현실적' 방안 모색",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/kim-jong-un-demands-ideological-control-to-guard-youth-against-impure-ideas/": {
+   "title_ko": "김정은, 청년 '불순사상' 막을 사상 통제 강화 지시",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/dandong-outlines-plans-to-boost-trade-with-north-korea-over-next-5-years/": {
+   "title_ko": "단둥, 향후 5년 대북 교역 확대 계획 발표",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/russia-north-korea-signed-agreement-on-protecting-classified-information/": {
+   "title_ko": "북러, 기밀정보 보호 협정 체결",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/switzerland-says-it-regrets-north-koreas-decision-to-close-diplomatic-office/": {
+   "title_ko": "스위스, 북한의 외교공관 폐쇄 결정에 '유감'",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/kim-jong-un-inspects-nuke-facilities-says-not-seeking-recognition-from-anyone/": {
+   "title_ko": "김정은, 핵시설 시찰…\"누구의 인정도 바라지 않아\"",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/why-north-korea-picked-a-fight-with-switzerland-and-the-uk-but-not-the-eu/": {
+   "title_ko": "북한은 왜 EU가 아닌 스위스·영국과 싸움을 벌였나",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/truck-driver-who-reportedly-killed-2-north-korean-women-sent-to-penal-colony/": {
+   "title_ko": "北 여성 2명 숨지게 한 트럭 운전사, 교화소행",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/north-korea-expels-swiss-diplomat-over-sanctions-on-childrens-camp/": {
+   "title_ko": "북한, 아동 캠프 제재 이유로 스위스 외교관 추방",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/seoul-helping-south-koreans-record-video-messages-to-north-korean-family/": {
+   "title_ko": "정부, 이산가족 북측 가족 대상 영상편지 제작 지원",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/former-kim-il-sung-bodyguard-recounts-his-dramatic-journey-out-of-north-korea/": {
+   "title_ko": "김일성 전 경호원, 극적인 탈북 여정을 말하다",
+   "summary_ko": ""
+  },
+  "https://www.nktechlab.org/2026/11/24/full-list-of-new-north-korean-area-codes/": {
+   "title_ko": "북한 새 지역번호 전체 목록",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/seouls-cabinet-shake-up-seeks-to-repair-us-ties-not-change-north-korea-policy/": {
+   "title_ko": "개각, 대북정책 전환보다 한미관계 복원 겨냥",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/seoul-preparing-to-repatriate-north-koreans-rescued-at-sea-earlier-this-month/": {
+   "title_ko": "정부, 이달 초 해상 구조 북한 주민 송환 준비",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/chinese-ambassador-meets-north-korean-trade-official-as-economic-ties-deepen/": {
+   "title_ko": "북중 경제관계 깊어지는 가운데 주북 중국대사, 北 무역 당국자 면담",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/us-seeks-forfeiture-of-1b-in-binance-crypto-stolen-by-north-korean-hackers/": {
+   "title_ko": "미국, 北 해커가 바이낸스서 훔친 암호화폐 10억 달러 몰수 추진",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/why-donald-trump-and-kim-jong-un-failed-to-meet-once-again/": {
+   "title_ko": "트럼프와 김정은은 왜 또 만나지 못했나",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/how-trump-blew-his-chance-to-reunite-with-kim-jong-un-at-apec/": {
+   "title_ko": "트럼프는 어떻게 APEC에서 김정은 재회 기회를 놓쳤나",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/ukraine-attacks-russian-freighter-accused-of-smuggling-north-korean-arms-in-past/": {
+   "title_ko": "우크라이나, 北 무기 밀수 의혹 러시아 화물선 공격",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/south-korean-province-mistakes-russian-aircraft-for-possible-north-korean-plane/": {
+   "title_ko": "지자체, 러시아 항공기를 북한 비행기로 오인",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/north-korea-threatens-to-expel-swiss-diplomatic-mission-following-sanctions/": {
+   "title_ko": "북한, 제재 이유로 스위스 공관 강제 폐쇄 위협",
+   "summary_ko": ""
+  },
+  "https://www.38north.org/2026/11/tech-companies-dominate-advertising-at-north-korean-football-matches/": {
+   "title_ko": "북한 축구 경기장 광고, 기술 기업들이 휩쓸어",
+   "summary_ko": ""
+  },
+  "https://www.nktechlab.org/2026/11/23/tech-companies-dominate-advertising-at-north-korean-football-matches/": {
+   "title_ko": "북한 축구 경기장 광고, 기술 기업들이 휩쓸어",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/lee-jae-myung-names-new-unification-foreign-ministers-amid-north-korea-deadlock/": {
+   "title_ko": "이재명 대통령, 남북 교착 속 통일·외교장관 교체",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/russia-proposes-joint-survey-of-tumen-river-with-north-korea-and-china/": {
+   "title_ko": "러시아, 북중과 두만강 공동 조사 제안",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/kim-jong-un-personally-accepts-foreign-ambassadors-credentials-for-first-time/": {
+   "title_ko": "김정은, 외국 대사 신임장 처음으로 직접 접수",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/us-senator-warns-north-korea-growing-more-lethal-due-to-ukraine-war/": {
+   "title_ko": "미 상원의원 \"우크라이나 전쟁으로 북한 '더 치명적'으로\"",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/north-korea-postpones-next-years-pyongyang-international-marathon-to-october/": {
+   "title_ko": "북한, 내년 평양국제마라톤 10월로 연기",
+   "summary_ko": ""
+  },
+  "https://www.scmp.com/news/asia/east-asia/article/3375409/north-korea-seeks-power-security-not-supremacy-kim-says": {
+   "title_ko": "김정은 \"북한의 힘은 패권 아닌 안보 위한 것\"",
+   "summary_ko": ""
+  },
+  "https://www.theguardian.com/uk-news/2026/nov/20/digested-week-touring-royals-prince-princess-wales": {
+   "title_ko": "한 주 요약: 순방 다니는 왕족과 뒤쫓는 기자들 (칼럼)",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/seouls-unification-minister-meets-new-us-ambassador-after-monthslong-delay/": {
+   "title_ko": "통일장관, 수개월 지연 끝에 신임 주한 미국대사와 면담",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/trump-xi-and-putin-discuss-north-korea-nuclear-risks-at-first-trilateral-talks/": {
+   "title_ko": "트럼프·시진핑·푸틴, 첫 3자 회담서 북한·핵 위험 논의",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/trump-wraps-up-asia-trip-without-meeting-north-korean-leader-kim-jong-un/": {
+   "title_ko": "트럼프, 김정은 못 만난 채 아시아 순방 마쳐",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/ask-a-north-korean-do-north-koreans-play-video-games-like-grand-theft-auto/": {
+   "title_ko": "북한 사람에게 묻다: 북한에서도 'GTA' 같은 게임을 하나?",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/seoul-dispatches-team-to-myanmar-to-search-for-plane-bombed-by-north-korea/": {
+   "title_ko": "정부, 북한 폭파 여객기 수색 위해 미얀마에 조사단 파견",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/joseph-park-on-how-he-earned-a-doctorate-in-pyongyang-north-korea-unpacked/": {
+   "title_ko": "평양에서 박사학위 받은 조지프 박의 이야기",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/lee-putin-discuss-north-korea-and-peninsula-tensions-in-first-meeting-seoul/": {
+   "title_ko": "이재명 대통령·푸틴, 첫 회담서 북한·한반도 긴장 논의",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/us-declines-to-support-un-resolution-on-north-korean-human-rights-for-first-time/": {
+   "title_ko": "미국, 유엔 北 인권결의 처음으로 지지 안 해",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/eu-establishes-new-sanctions-office-targeting-russia-north-korea/": {
+   "title_ko": "EU, 러시아·북한 겨냥 제재 전담 부서 신설",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/un-watchdog-voices-serious-concern-over-upgrades-at-north-korean-nuclear-site/": {
+   "title_ko": "IAEA, 北 핵시설 개량에 '심각한 우려'",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/11/kim-jong-un-slams-enemy-naval-activities-amid-trumps-calls-to-meet-in-china/": {
+   "title_ko": "트럼프 회동 제안 속 김정은, '적' 해군 활동 비난",
+   "summary_ko": ""
+  },
+  "https://www.38north.org/2026/11/the-two-koreas-need-a-good-divorce/": {
+   "title_ko": "남북에는 '좋은 이혼'이 필요하다",
+   "summary_ko": ""
+  },
+  "https://www.nktechlab.org/2026/11/18/north-korea-shows-off-an-ai-chatbot/": {
+   "title_ko": "북한, AI 챗봇 선보여",
+   "summary_ko": ""
+  },
+  "https://www.scmp.com/news/asia/east-asia/article/3374948/north-korean-enrichment-facility-extension-externally-complete-iaea": {
+   "title_ko": "IAEA \"北 농축시설 증축, 외관상 완공\"",
+   "summary_ko": ""
+  }
+ }
 }

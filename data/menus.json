@@ -1,0 +1,1050 @@
+{
+  "menus": [
+    {
+      "id": "home",
+      "name": "홈",
+      "desc": "매일 바뀌는 첫 화면. 오늘의 3줄 브리핑과 분야별 주요 헤드라인을 보여주고, 뉴스를 공급하는 매체를 한데 모읍니다.",
+      "subs": [
+        "오늘의 브리핑",
+        "주요 헤드라인",
+        "이번 주 리포트",
+        "북한 캘린더"
+      ],
+      "keywords": [],
+      "groups": [
+        {
+          "label": "국내 통신사·방송",
+          "items": [
+            {
+              "name": "연합뉴스 북한",
+              "url": "https://www.yna.co.kr/nk/index",
+              "blocked": false
+            },
+            {
+              "name": "뉴스1 북한",
+              "url": "https://www.news1.kr/nk",
+              "blocked": false
+            },
+            {
+              "name": "KBS 남북의 창",
+              "url": null,
+              "blocked": false
+            },
+            {
+              "name": "MBC 통일전망대",
+              "url": null,
+              "blocked": false
+            }
+          ]
+        },
+        {
+          "label": "북한 전문매체",
+          "items": [
+            {
+              "name": "데일리NK",
+              "url": "https://www.dailynk.com",
+              "blocked": false
+            },
+            {
+              "name": "통일뉴스",
+              "url": "https://www.tongilnews.com",
+              "blocked": false
+            },
+            {
+              "name": "NK조선",
+              "url": "https://nk.chosun.com",
+              "blocked": false
+            },
+            {
+              "name": "아시아프레스",
+              "url": "https://www.asiapress.org",
+              "blocked": false
+            },
+            {
+              "name": "국민통일방송",
+              "url": "https://www.uniradio.org",
+              "blocked": false
+            },
+            {
+              "name": "자유북한방송",
+              "url": null,
+              "blocked": false
+            },
+            {
+              "name": "자유아시아방송(RFA) 한국어",
+              "url": "https://www.rfa.org/korean",
+              "blocked": false
+            },
+            {
+              "name": "미국의소리(VOA) 한국어",
+              "url": "https://www.voakorea.com",
+              "blocked": false
+            }
+          ]
+        },
+        {
+          "label": "해외 언론",
+          "items": [
+            {
+              "name": "NK News",
+              "url": "https://www.nknews.org",
+              "blocked": false
+            },
+            {
+              "name": "Reuters",
+              "url": null,
+              "blocked": false
+            },
+            {
+              "name": "AP",
+              "url": null,
+              "blocked": false
+            },
+            {
+              "name": "Yonhap English",
+              "url": "https://en.yna.co.kr",
+              "blocked": false
+            },
+            {
+              "name": "Korea Herald",
+              "url": "https://www.koreaherald.com",
+              "blocked": false
+            },
+            {
+              "name": "Korea Times",
+              "url": "https://www.koreatimes.co.kr",
+              "blocked": false
+            },
+            {
+              "name": "The Diplomat",
+              "url": "https://thediplomat.com",
+              "blocked": false
+            },
+            {
+              "name": "교도통신",
+              "url": null,
+              "blocked": false
+            },
+            {
+              "name": "NHK",
+              "url": null,
+              "blocked": false
+            },
+            {
+              "name": "아사히신문",
+              "url": null,
+              "blocked": false
+            },
+            {
+              "name": "환구시보(중국 시각)",
+              "url": null,
+              "blocked": false
+            },
+            {
+              "name": "신화통신(중국 시각)",
+              "url": null,
+              "blocked": false
+            },
+            {
+              "name": "TASS(러시아 시각)",
+              "url": null,
+              "blocked": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "정치·군사",
+      "desc": "지도부와 권력 구조, 군사·핵 동향, 남북관계와 대외관계를 함께 다룹니다.",
+      "subs": [
+        "지도부·인물",
+        "당·정·군 조직",
+        "군사·핵",
+        "남북관계",
+        "외교(북중·북러·북미)"
+      ],
+      "keywords": [
+        "김정은",
+        "김여정",
+        "노동당",
+        "당중앙",
+        "전원회의",
+        "당대회",
+        "최고인민회의",
+        "미사일",
+        "핵",
+        "ICBM",
+        "탄도",
+        "군사",
+        "인민군",
+        "국방",
+        "정찰위성",
+        "남북",
+        "통일부",
+        "대남",
+        "외교",
+        "북러",
+        "북중",
+        "북미",
+        "푸틴",
+        "시진핑",
+        "트럼프",
+        "정상회담",
+        "Kim Jong Un",
+        "missile",
+        "nuclear",
+        "military",
+        "army",
+        "Putin",
+        "diplomac",
+        "summit",
+        "inter-Korean",
+        "ballistic",
+        "satellite launch"
+      ],
+      "groups": [
+        {
+          "label": "공식 발표",
+          "items": [
+            {
+              "name": "통일부",
+              "url": "https://www.unikorea.go.kr",
+              "blocked": false
+            },
+            {
+              "name": "합동참모본부",
+              "url": "https://www.jcs.mil.kr",
+              "blocked": false
+            },
+            {
+              "name": "국방부 국방백서",
+              "url": "https://www.mnd.go.kr",
+              "blocked": false
+            },
+            {
+              "name": "외교부",
+              "url": "https://www.mofa.go.kr",
+              "blocked": false
+            },
+            {
+              "name": "IAEA",
+              "url": "https://www.iaea.org",
+              "blocked": false
+            }
+          ]
+        },
+        {
+          "label": "인물·조직",
+          "items": [
+            {
+              "name": "북한정보포털 인물·기구",
+              "url": "https://nkinfo.unikorea.go.kr",
+              "blocked": false
+            },
+            {
+              "name": "North Korea Leadership Watch",
+              "url": null,
+              "blocked": false
+            },
+            {
+              "name": "NK Pro Leadership Tracker (유료)",
+              "url": "https://www.nknews.org",
+              "blocked": false
+            }
+          ]
+        },
+        {
+          "label": "군사·핵 데이터",
+          "items": [
+            {
+              "name": "CSIS Missile Threat",
+              "url": "https://missilethreat.csis.org/country/dprk/",
+              "blocked": false
+            },
+            {
+              "name": "NTI / CNS 미사일 시험 DB",
+              "url": "https://www.nti.org",
+              "blocked": false
+            },
+            {
+              "name": "SIPRI",
+              "url": "https://www.sipri.org",
+              "blocked": false
+            },
+            {
+              "name": "IISS",
+              "url": "https://www.iiss.org",
+              "blocked": false
+            },
+            {
+              "name": "Federation of American Scientists",
+              "url": "https://fas.org",
+              "blocked": false
+            },
+            {
+              "name": "Arms Control Association",
+              "url": "https://www.armscontrol.org",
+              "blocked": false
+            },
+            {
+              "name": "Bulletin of the Atomic Scientists",
+              "url": "https://thebulletin.org",
+              "blocked": false
+            },
+            {
+              "name": "Arms Control Wonk",
+              "url": "https://www.armscontrolwonk.com",
+              "blocked": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "name": "경제·제재",
+      "desc": "경제 동향과 무역, 대북 제재 이행 감시와 각국 제재 지정을 정리합니다.",
+      "subs": [
+        "경제 동향",
+        "무역·북중 교역",
+        "제재 감시",
+        "제재 지정 목록"
+      ],
+      "keywords": [
+        "경제",
+        "무역",
+        "교역",
+        "제재",
+        "시장",
+        "환율",
+        "물가",
+        "외화",
+        "암호화폐",
+        "가상자산",
+        "해킹",
+        "라자루스",
+        "노동자 파견",
+        "밀수",
+        "관광",
+        "원산",
+        "economy",
+        "economic",
+        "trade",
+        "sanction",
+        "market",
+        "exchange rate",
+        "crypto",
+        "hack",
+        "Lazarus",
+        "smuggl",
+        "tourism",
+        "workers abroad"
+      ],
+      "groups": [
+        {
+          "label": "경제·무역",
+          "items": [
+            {
+              "name": "KDI 북한경제리뷰",
+              "url": "https://www.kdi.re.kr",
+              "blocked": false
+            },
+            {
+              "name": "대외경제정책연구원(KIEP)",
+              "url": "https://www.kiep.go.kr",
+              "blocked": false
+            },
+            {
+              "name": "한국은행 북한 경제성장률 추정",
+              "url": "https://www.bok.or.kr",
+              "blocked": false
+            },
+            {
+              "name": "KOTRA 북한 대외무역 동향",
+              "url": "https://www.kotra.or.kr",
+              "blocked": false
+            },
+            {
+              "name": "중국 해관총서(북중 무역)",
+              "url": null,
+              "blocked": false
+            },
+            {
+              "name": "North Korean Economy Watch",
+              "url": null,
+              "blocked": false
+            },
+            {
+              "name": "IDE-JETRO 아시아경제연구소",
+              "url": null,
+              "blocked": false
+            }
+          ]
+        },
+        {
+          "label": "제재",
+          "items": [
+            {
+              "name": "다국적제재모니터링팀(MSMT)",
+              "url": "https://msmt.info",
+              "blocked": false
+            },
+            {
+              "name": "유엔 안보리 1718 제재위원회",
+              "url": null,
+              "blocked": false
+            },
+            {
+              "name": "유엔 전문가패널 보고서 아카이브(2010–2024)",
+              "url": null,
+              "blocked": false
+            },
+            {
+              "name": "미 재무부 OFAC",
+              "url": "https://ofac.treasury.gov",
+              "blocked": false
+            },
+            {
+              "name": "미 국무부",
+              "url": "https://www.state.gov",
+              "blocked": false
+            },
+            {
+              "name": "미 의회조사국(CRS)",
+              "url": "https://crsreports.congress.gov",
+              "blocked": false
+            },
+            {
+              "name": "EU 제재 목록",
+              "url": null,
+              "blocked": false
+            },
+            {
+              "name": "MarineTraffic(선박 추적)",
+              "url": "https://www.marinetraffic.com",
+              "blocked": false
+            },
+            {
+              "name": "Chainalysis(암호화폐)",
+              "url": "https://www.chainalysis.com",
+              "blocked": false
+            },
+            {
+              "name": "TRM Labs(암호화폐)",
+              "url": "https://www.trmlabs.com",
+              "blocked": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "사회·문화",
+      "desc": "주민생활, 사회문화, 예술, 건강·보건, 인권과 북향민 이야기까지 북한 사람들의 삶을 다룹니다.",
+      "subs": [
+        "주민생활",
+        "사회문화",
+        "예술·문학·영화",
+        "건강·보건·식량",
+        "IT·미디어",
+        "인권·북향민"
+      ],
+      "keywords": [
+        "주민",
+        "생활",
+        "사회",
+        "문화",
+        "예술",
+        "공연",
+        "영화",
+        "음악",
+        "문학",
+        "교육",
+        "학생",
+        "청년",
+        "여성",
+        "건강",
+        "보건",
+        "의료",
+        "병원",
+        "약품",
+        "전염병",
+        "식량",
+        "농업",
+        "기근",
+        "인권",
+        "탈북",
+        "북향민",
+        "수용소",
+        "종교",
+        "스마트폰",
+        "휴대전화",
+        "인터넷",
+        "방송",
+        "residents",
+        "daily life",
+        "society",
+        "culture",
+        "art",
+        "film",
+        "music",
+        "education",
+        "health",
+        "medical",
+        "hospital",
+        "food",
+        "famine",
+        "agricultur",
+        "human rights",
+        "defector",
+        "escapee",
+        "prison camp",
+        "smartphone",
+        "mobile phone",
+        "internet",
+        "TV"
+      ],
+      "groups": [
+        {
+          "label": "주민생활 소식",
+          "items": [
+            {
+              "name": "데일리NK",
+              "url": "https://www.dailynk.com",
+              "blocked": false
+            },
+            {
+              "name": "아시아프레스",
+              "url": "https://www.asiapress.org",
+              "blocked": false
+            },
+            {
+              "name": "자유아시아방송(RFA) 한국어",
+              "url": "https://www.rfa.org/korean",
+              "blocked": false
+            },
+            {
+              "name": "NK TechLab (한국어)",
+              "url": "https://www.nktechlab.org/ko/korean/",
+              "blocked": false
+            },
+            {
+              "name": "North Korea Tech",
+              "url": null,
+              "blocked": false
+            },
+            {
+              "name": "서울대 통일평화연구원",
+              "url": "https://ipus.snu.ac.kr",
+              "blocked": false
+            }
+          ]
+        },
+        {
+          "label": "사회문화·예술",
+          "items": [
+            {
+              "name": "통일부 북한자료센터 (북한 영화·교과서)",
+              "url": "https://unibook.unikorea.go.kr",
+              "blocked": false
+            },
+            {
+              "name": "북한정보포털 사회·문화",
+              "url": "https://nkinfo.unikorea.go.kr",
+              "blocked": false
+            },
+            {
+              "name": "KBS 남북의 창",
+              "url": null,
+              "blocked": false
+            },
+            {
+              "name": "MBC 통일전망대",
+              "url": null,
+              "blocked": false
+            },
+            {
+              "name": "북한대학원대학교",
+              "url": "https://www.nk.ac.kr",
+              "blocked": false
+            },
+            {
+              "name": "국립통일교육원",
+              "url": "https://www.uniedu.go.kr",
+              "blocked": false
+            }
+          ]
+        },
+        {
+          "label": "건강·보건·식량",
+          "items": [
+            {
+              "name": "WHO",
+              "url": "https://www.who.int",
+              "blocked": false
+            },
+            {
+              "name": "UNICEF",
+              "url": "https://www.unicef.org",
+              "blocked": false
+            },
+            {
+              "name": "WFP",
+              "url": "https://www.wfp.org",
+              "blocked": false
+            },
+            {
+              "name": "FAO",
+              "url": "https://www.fao.org",
+              "blocked": false
+            },
+            {
+              "name": "통일연구원(KINU)",
+              "url": "https://www.kinu.or.kr",
+              "blocked": false
+            }
+          ]
+        },
+        {
+          "label": "인권·북향민",
+          "items": [
+            {
+              "name": "북한인권정보센터(NKDB)",
+              "url": "https://www.nkdb.org",
+              "blocked": false
+            },
+            {
+              "name": "북한인권시민연합",
+              "url": null,
+              "blocked": false
+            },
+            {
+              "name": "전환기정의워킹그룹(TJWG)",
+              "url": null,
+              "blocked": false
+            },
+            {
+              "name": "통일부 북한인권기록센터",
+              "url": null,
+              "blocked": false
+            },
+            {
+              "name": "남북하나재단",
+              "url": "https://www.koreahana.or.kr",
+              "blocked": false
+            },
+            {
+              "name": "OHCHR 서울사무소",
+              "url": null,
+              "blocked": false
+            },
+            {
+              "name": "유엔 북한인권조사위원회(COI) 보고서",
+              "url": null,
+              "blocked": false
+            },
+            {
+              "name": "HRNK",
+              "url": "https://www.hrnk.org",
+              "blocked": false
+            },
+            {
+              "name": "Human Rights Watch",
+              "url": "https://www.hrw.org",
+              "blocked": false
+            },
+            {
+              "name": "Amnesty International",
+              "url": "https://www.amnesty.org",
+              "blocked": false
+            },
+            {
+              "name": "Liberty in North Korea",
+              "url": "https://www.libertyinnorthkorea.org",
+              "blocked": false
+            },
+            {
+              "name": "Freedom House",
+              "url": "https://freedomhouse.org",
+              "blocked": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "name": "북한 매체 읽기",
+      "desc": "북한 관영매체 보도를 원문 대신 요약·해설로 전합니다. '북한은 이렇게 말했다' 코너.",
+      "subs": [
+        "관영매체 주요 보도 요약",
+        "북한은 이렇게 말했다",
+        "키워드 빈도 추이",
+        "조선중앙TV 동향"
+      ],
+      "keywords": [
+        "조선중앙통신",
+        "노동신문",
+        "로동신문",
+        "조선중앙TV",
+        "조선중앙텔레비전",
+        "관영매체",
+        "관영 매체",
+        "담화",
+        "KCNA",
+        "Rodong",
+        "state media",
+        "KCTV"
+      ],
+      "groups": [
+        {
+          "label": "간접 접근 경로 (권장)",
+          "items": [
+            {
+              "name": "KCNA Watch",
+              "url": "https://kcnawatch.org",
+              "blocked": false
+            },
+            {
+              "name": "KPM 조선언론정보기지",
+              "url": null,
+              "blocked": false
+            },
+            {
+              "name": "통일부 북한자료센터 (로동신문 열람)",
+              "url": "https://unibook.unikorea.go.kr",
+              "blocked": false
+            }
+          ]
+        },
+        {
+          "label": "북한 관영매체 원문 · 국내 접속 차단",
+          "items": [
+            {
+              "name": "조선중앙통신",
+              "url": null,
+              "blocked": true
+            },
+            {
+              "name": "로동신문",
+              "url": null,
+              "blocked": true
+            },
+            {
+              "name": "우리민족끼리",
+              "url": null,
+              "blocked": true
+            },
+            {
+              "name": "조선의 오늘",
+              "url": null,
+              "blocked": true
+            },
+            {
+              "name": "내나라",
+              "url": null,
+              "blocked": true
+            },
+            {
+              "name": "민주조선",
+              "url": null,
+              "blocked": true
+            },
+            {
+              "name": "평양타임스",
+              "url": null,
+              "blocked": true
+            },
+            {
+              "name": "조선중앙TV",
+              "url": null,
+              "blocked": true
+            },
+            {
+              "name": "조선의소리",
+              "url": null,
+              "blocked": true
+            },
+            {
+              "name": "조선신보",
+              "url": null,
+              "blocked": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "analysis",
+      "name": "분석·데이터",
+      "desc": "싱크탱크 리포트와 누적형 데이터(통계·지도·위성사진)를 한곳에 모읍니다.",
+      "subs": [
+        "싱크탱크 리포트",
+        "전문가 칼럼",
+        "남북 비교 통계",
+        "지도·위성사진"
+      ],
+      "keywords": [],
+      "groups": [
+        {
+          "label": "국내 연구기관",
+          "items": [
+            {
+              "name": "통일연구원(KINU)",
+              "url": "https://www.kinu.or.kr",
+              "blocked": false
+            },
+            {
+              "name": "국가안보전략연구원(INSS)",
+              "url": "https://www.inss.re.kr",
+              "blocked": false
+            },
+            {
+              "name": "한국국방연구원(KIDA)",
+              "url": "https://www.kida.re.kr",
+              "blocked": false
+            },
+            {
+              "name": "국립외교원 외교안보연구소",
+              "url": "https://www.ifans.go.kr",
+              "blocked": false
+            },
+            {
+              "name": "아산정책연구원",
+              "url": "https://www.asaninst.org",
+              "blocked": false
+            },
+            {
+              "name": "세종연구소",
+              "url": "https://www.sejong.org",
+              "blocked": false
+            },
+            {
+              "name": "동아시아연구원(EAI)",
+              "url": "https://www.eai.or.kr",
+              "blocked": false
+            },
+            {
+              "name": "경남대 극동문제연구소",
+              "url": null,
+              "blocked": false
+            },
+            {
+              "name": "이화여대 통일학연구원",
+              "url": null,
+              "blocked": false
+            },
+            {
+              "name": "연세대 통일연구원",
+              "url": null,
+              "blocked": false
+            },
+            {
+              "name": "국토연구원",
+              "url": "https://www.krihs.re.kr",
+              "blocked": false
+            },
+            {
+              "name": "국회입법조사처",
+              "url": "https://www.nars.go.kr",
+              "blocked": false
+            }
+          ]
+        },
+        {
+          "label": "해외 싱크탱크",
+          "items": [
+            {
+              "name": "38 North",
+              "url": "https://www.38north.org",
+              "blocked": false
+            },
+            {
+              "name": "CSIS Beyond Parallel",
+              "url": "https://beyondparallel.csis.org",
+              "blocked": false
+            },
+            {
+              "name": "Wilson Center",
+              "url": "https://www.wilsoncenter.org",
+              "blocked": false
+            },
+            {
+              "name": "Brookings",
+              "url": "https://www.brookings.edu",
+              "blocked": false
+            },
+            {
+              "name": "Carnegie Endowment",
+              "url": "https://carnegieendowment.org",
+              "blocked": false
+            },
+            {
+              "name": "RAND",
+              "url": "https://www.rand.org",
+              "blocked": false
+            },
+            {
+              "name": "CFR Global Conflict Tracker",
+              "url": "https://www.cfr.org/global-conflict-tracker",
+              "blocked": false
+            },
+            {
+              "name": "Korea Economic Institute(KEI)",
+              "url": "https://keia.org",
+              "blocked": false
+            },
+            {
+              "name": "Sino-NK",
+              "url": null,
+              "blocked": false
+            }
+          ]
+        },
+        {
+          "label": "통계·지도·위성",
+          "items": [
+            {
+              "name": "북한통계포털 · 북한의 주요통계지표",
+              "url": "https://kosis.kr/bukhan/nsoPblictn/selectNkStatsIdct.do?menuId=M_03",
+              "blocked": false
+            },
+            {
+              "name": "공공데이터포털 통일부 데이터",
+              "url": "https://www.data.go.kr",
+              "blocked": false
+            },
+            {
+              "name": "북한정보포털 지도",
+              "url": "https://nkinfo.unikorea.go.kr",
+              "blocked": false
+            },
+            {
+              "name": "북한지역정보넷",
+              "url": "http://www.cybernk.net",
+              "blocked": false
+            },
+            {
+              "name": "Google Earth",
+              "url": "https://earth.google.com",
+              "blocked": false
+            },
+            {
+              "name": "Planet Labs",
+              "url": "https://www.planet.com",
+              "blocked": false
+            },
+            {
+              "name": "Copernicus Sentinel",
+              "url": "https://dataspace.copernicus.eu",
+              "blocked": false
+            },
+            {
+              "name": "Beyond Parallel 위성사진",
+              "url": "https://beyondparallel.csis.org/imagery/",
+              "blocked": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "archive",
+      "name": "자료실",
+      "desc": "용어사전·연표·캘린더와 공식 문서, 학술 DB, 북한 법령으로 연결하는 창구입니다.",
+      "subs": [
+        "북한 용어사전",
+        "역사 연표",
+        "공식 문서·합의문",
+        "학술 논문",
+        "북한 법령"
+      ],
+      "keywords": [],
+      "groups": [
+        {
+          "label": "용어·연표",
+          "items": [
+            {
+              "name": "공공데이터포털 · 북한동향 용어",
+              "url": "https://www.data.go.kr/data/15163190/fileData.do",
+              "blocked": false
+            },
+            {
+              "name": "공공데이터포털 · 북한 약사",
+              "url": "https://www.data.go.kr/data/15164182/fileData.do",
+              "blocked": false
+            },
+            {
+              "name": "국립통일교육원 『북한 이해』",
+              "url": "https://www.uniedu.go.kr",
+              "blocked": false
+            }
+          ]
+        },
+        {
+          "label": "정부·공공",
+          "items": [
+            {
+              "name": "남북회담본부",
+              "url": "https://dialogue.unikorea.go.kr",
+              "blocked": false
+            },
+            {
+              "name": "북한자료센터",
+              "url": "https://unibook.unikorea.go.kr",
+              "blocked": false
+            },
+            {
+              "name": "이산가족정보통합센터",
+              "url": "https://reunion.unikorea.go.kr",
+              "blocked": false
+            },
+            {
+              "name": "국회도서관",
+              "url": "https://www.nanet.go.kr",
+              "blocked": false
+            }
+          ]
+        },
+        {
+          "label": "학술 DB·아카이브",
+          "items": [
+            {
+              "name": "RISS",
+              "url": "https://www.riss.kr",
+              "blocked": false
+            },
+            {
+              "name": "KCI",
+              "url": "https://www.kci.go.kr",
+              "blocked": false
+            },
+            {
+              "name": "DBpia",
+              "url": "https://www.dbpia.co.kr",
+              "blocked": false
+            },
+            {
+              "name": "Wilson Center Digital Archive",
+              "url": "https://digitalarchive.wilsoncenter.org",
+              "blocked": false
+            },
+            {
+              "name": "미 의회도서관 North Korean Serials Index",
+              "url": null,
+              "blocked": false
+            },
+            {
+              "name": "NK TechLab 북한 법령 DB",
+              "url": "https://www.nktechlab.org/ko/korean/",
+              "blocked": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

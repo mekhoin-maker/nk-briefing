@@ -1,7 +1,15 @@
 {
   "_설명": "국내외 연구소 보고서·논문 목록입니다. Claude가 매일 새로 나온 것을 찾아 맨 앞에 추가합니다. date는 YYYY-MM-DD(모르면 YYYY-MM 또는 YYYY), scope는 국내/해외, topics는 메뉴 id(politics·economy·society·media·analysis)입니다.",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "items": [
+    {
+      "title": "Trump-Lee Summit: State of the U.S.-Korea Alliance",
+      "title_ko": "트럼프-이재명 정상회담: 한미동맹의 현주소",
+      "org": "CSIS 코리아 체어", "scope": "해외", "type": "분석", "date": "2026-12-18",
+      "link": "https://beyondparallel.csis.org/trump-lee-summit-state-of-the-u-s-korea-alliance/",
+      "summary_ko": "이재명 대통령의 마러라고 방문 정상회담을 계기로 한미동맹의 현황과 쟁점을 짚었다.",
+      "topics": ["politics", "analysis"]
+    },
     {
       "title": "Mapping North Korean Forced Labor in Global Supply Chains",
       "title_ko": "세계 공급망 속 북한 강제노동 지도",

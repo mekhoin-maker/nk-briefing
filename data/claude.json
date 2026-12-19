@@ -1,12 +1,12 @@
 {
  "_설명": "Claude가 매일 작성하는 브리핑과 영문 기사 번역입니다. 직접 고치지 않아도 됩니다.",
  "brief": {
-  "date": "12월 19일 아침 브리핑",
-  "generated": 1797633673,
+  "date": "12월 20일 아침 브리핑",
+  "generated": 1797720387,
   "lines": [
-   "노동당 전원회의 확대회의가 18일 평양에서 김정은 사회로 소집돼 새해 국정방향을 토의했다 (연합뉴스)",
-   "러시아 기업들이 북한 노동자를 관리할 인력을 공개 채용하고 있는 것으로 전해졌다 (연합뉴스)",
-   "FBI가 북한 해커들이 가짜 회사를 차려 개발자를 속이고 암호화폐를 탈취했다고 밝혔다 (NK News)"
+   "김정은 위원장이 노동당 전원회의에서 국가발전 투쟁 지침을 담은 연설을 했다 (연합뉴스)",
+   "트럼프 대통령이 내년 중 김정은 위원장과 만나겠다며 남북 정상 대화를 바란다고 밝혔다 (통일뉴스·연합뉴스)",
+   "북한 외무성이 22년 연속 채택된 북한인권결의를 자주권 침해라며 규탄했다 (통일뉴스)"
   ]
  },
  "translations": {
@@ -614,36 +614,12 @@
    "title_ko": "북한 사람에게 묻다: 북한에서도 'GTA' 같은 게임을 하나?",
    "summary_ko": ""
   },
-  "https://www.nknews.org/2026/11/seoul-dispatches-team-to-myanmar-to-search-for-plane-bombed-by-north-korea/": {
-   "title_ko": "정부, 북한 폭파 여객기 수색 위해 미얀마에 조사단 파견",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/joseph-park-on-how-he-earned-a-doctorate-in-pyongyang-north-korea-unpacked/": {
-   "title_ko": "평양에서 박사학위 받은 조지프 박의 이야기",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/lee-putin-discuss-north-korea-and-peninsula-tensions-in-first-meeting-seoul/": {
-   "title_ko": "이재명 대통령·푸틴, 첫 회담서 북한·한반도 긴장 논의",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/us-declines-to-support-un-resolution-on-north-korean-human-rights-for-first-time/": {
-   "title_ko": "미국, 유엔 北 인권결의 처음으로 지지 안 해",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/eu-establishes-new-sanctions-office-targeting-russia-north-korea/": {
-   "title_ko": "EU, 러시아·북한 겨냥 제재 전담 부서 신설",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/un-watchdog-voices-serious-concern-over-upgrades-at-north-korean-nuclear-site/": {
-   "title_ko": "IAEA, 北 핵시설 개량에 '심각한 우려'",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/kim-jong-un-slams-enemy-naval-activities-amid-trumps-calls-to-meet-in-china/": {
-   "title_ko": "트럼프 회동 제안 속 김정은, '적' 해군 활동 비난",
-   "summary_ko": ""
-  },
   "https://www.dailynk.com/english/kim-chaek-university-researchers-factory-assignments/": {
    "title_ko": "북한, 최고 과학자들에 공장 정상화 지시",
+   "summary_ko": ""
+  },
+  "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced": {
+   "title_ko": "트럼프, 한국 대통령에 \"무역적자 안 줄면 미군 철수\"",
    "summary_ko": ""
   }
  }

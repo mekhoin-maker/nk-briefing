@@ -1,5 +1,5 @@
 {
- "updated": 1797652119,
+ "updated": 1797655708,
  "items": [
   {
    "title": "트럼프, “내년 어느 시점에 김정은과 회동할 것”",
@@ -29,6 +29,16 @@
    "published": 1797673328,
    "menus": [
     "society"
+   ]
+  },
+  {
+   "title": "[한미정상회담] \"남북 정상 대화 바란다\"는 트럼프…남북관계 돌파구 될까(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261219034751504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1797655221,
+   "menus": [
+    "politics"
    ]
   },
   {
@@ -2855,18 +2865,6 @@
     "economy"
    ],
    "title_ko": "EU, 러시아·북한 겨냥 제재 전담 부서 신설",
-   "summary_ko": ""
-  },
-  {
-   "title": "UN watchdog voices ‘serious concern’ over upgrades at North Korean nuclear site",
-   "link": "https://www.nknews.org/2026/11/un-watchdog-voices-serious-concern-over-upgrades-at-north-korean-nuclear-site/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1795063244,
-   "menus": [
-    "politics"
-   ],
-   "title_ko": "IAEA, 北 핵시설 개량에 '심각한 우려'",
    "summary_ko": ""
   }
  ]

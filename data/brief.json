@@ -3,7 +3,7 @@
  "manual": false,
  "mode": "claude",
  "date": "12월 20일 아침 브리핑",
- "generated": 1797731559,
+ "generated": 1797734926,
  "based_on": 13,
  "lines": [
   "김정은 위원장이 노동당 전원회의에서 국가발전 투쟁 지침을 담은 연설을 했다 (연합뉴스)",
@@ -16,16 +16,16 @@
    "count": 6
   },
   {
-   "word": "미국",
-   "count": 4
-  },
-  {
    "word": "노동당",
    "count": 3
   },
   {
-   "word": "남북관계",
+   "word": "미국",
    "count": 3
+  },
+  {
+   "word": "남북관계",
+   "count": 2
   },
   {
    "word": "문화·예술",

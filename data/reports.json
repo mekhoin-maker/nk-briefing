@@ -1,7 +1,14 @@
 {
   "_설명": "국내외 연구소 보고서·논문 목록입니다. Claude가 매일 새로 나온 것을 찾아 맨 앞에 추가합니다. date는 YYYY-MM-DD(모르면 YYYY-MM 또는 YYYY), scope는 국내/해외, topics는 메뉴 id(politics·economy·society·media·analysis)입니다.",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "items": [
+    {
+      "title": "INSS 2027 안보정세 전망 보고서",
+      "org": "국가안보전략연구원(INSS)", "scope": "국내", "type": "보고서", "date": "2026-12-11",
+      "link": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/18/2027-could-be-trump039s-last-chance-to-reengage-kim-jong-un-report",
+      "summary_ko": "2027년이 트럼프 대통령의 대북 대화 재개를 위한 마지막 기회일 수 있으며 비핵화가 최대 걸림돌이라고 짚었다. (링크: 보고서를 다룬 기사)",
+      "topics": ["politics", "analysis"]
+    },
     {
       "title": "Trump-Lee Summit: State of the U.S.-Korea Alliance",
       "title_ko": "트럼프-이재명 정상회담: 한미동맹의 현주소",

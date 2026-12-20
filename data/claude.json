@@ -1,12 +1,12 @@
 {
  "_설명": "Claude가 매일 작성하는 브리핑과 영문 기사 번역입니다. 직접 고치지 않아도 됩니다.",
  "brief": {
-  "date": "12월 20일 아침 브리핑",
-  "generated": 1797720387,
+  "date": "12월 21일 아침 브리핑",
+  "generated": 1797806488,
   "lines": [
-   "김정은 위원장이 노동당 전원회의에서 국가발전 투쟁 지침을 담은 연설을 했다 (연합뉴스)",
-   "트럼프 대통령이 내년 중 김정은 위원장과 만나겠다며 남북 정상 대화를 바란다고 밝혔다 (통일뉴스·연합뉴스)",
-   "북한 외무성이 22년 연속 채택된 북한인권결의를 자주권 침해라며 규탄했다 (통일뉴스)"
+   "노동당 전원회의가 3일차 분과별 협의를 마치고 결정서 초안 최종 심의에 들어간다 (연합뉴스)",
+   "위성사진상 신압록강대교 세관이 중국 쪽은 분주하고 북한 쪽은 한산한 것으로 나타났다 (Daily NK)",
+   "국제역도연맹 대회에서 금메달을 딴 북한 선수단이 귀국했다 (연합뉴스)"
   ]
  },
  "translations": {
@@ -594,32 +594,16 @@
    "title_ko": "김정은 \"북한의 힘은 패권 아닌 안보 위한 것\"",
    "summary_ko": ""
   },
-  "https://www.theguardian.com/uk-news/2026/nov/20/digested-week-touring-royals-prince-princess-wales": {
-   "title_ko": "한 주 요약: 순방 다니는 왕족과 뒤쫓는 기자들 (칼럼)",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/seouls-unification-minister-meets-new-us-ambassador-after-monthslong-delay/": {
-   "title_ko": "통일장관, 수개월 지연 끝에 신임 주한 미국대사와 면담",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/trump-xi-and-putin-discuss-north-korea-nuclear-risks-at-first-trilateral-talks/": {
-   "title_ko": "트럼프·시진핑·푸틴, 첫 3자 회담서 북한·핵 위험 논의",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/trump-wraps-up-asia-trip-without-meeting-north-korean-leader-kim-jong-un/": {
-   "title_ko": "트럼프, 김정은 못 만난 채 아시아 순방 마쳐",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/ask-a-north-korean-do-north-koreans-play-video-games-like-grand-theft-auto/": {
-   "title_ko": "북한 사람에게 묻다: 북한에서도 'GTA' 같은 게임을 하나?",
-   "summary_ko": ""
-  },
   "https://www.dailynk.com/english/kim-chaek-university-researchers-factory-assignments/": {
    "title_ko": "북한, 최고 과학자들에 공장 정상화 지시",
    "summary_ko": ""
   },
   "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced": {
    "title_ko": "트럼프, 한국 대통령에 \"무역적자 안 줄면 미군 철수\"",
+   "summary_ko": ""
+  },
+  "https://www.dailynk.com/english/new-yalu-river-bridge-customs-satellite-images/": {
+   "title_ko": "신압록강대교, 중국 쪽은 분주…북한 쪽은 한산",
    "summary_ko": ""
   }
  }

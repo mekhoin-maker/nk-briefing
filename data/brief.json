@@ -3,7 +3,7 @@
  "manual": false,
  "mode": "claude",
  "date": "12월 22일 아침 브리핑",
- "generated": 1797893298,
+ "generated": 1797896604,
  "based_on": 30,
  "lines": [
   "김정은이 핵무력 강화 노선 견지를 밝히고 새 부대에 신형 무기체계를 배치했다고 말했다 (연합뉴스)",
@@ -13,14 +13,18 @@
  "keywords": [
   {
    "word": "김정은",
-   "count": 5
+   "count": 6
   },
   {
-   "word": "중국",
-   "count": 4
+   "word": "핵",
+   "count": 3
   },
   {
    "word": "군사",
+   "count": 3
+  },
+  {
+   "word": "중국",
    "count": 3
   },
   {
@@ -28,15 +32,11 @@
    "count": 3
   },
   {
-   "word": "무역",
-   "count": 3
-  },
-  {
    "word": "노동당",
    "count": 2
   },
   {
-   "word": "핵",
+   "word": "무역",
    "count": 2
   },
   {

@@ -57,7 +57,9 @@
    "source": "Daily NK (English)",
    "lang": "en",
    "published": 1797860640,
-   "menus": []
+   "menus": [],
+   "title_ko": "신발 없어 학교 못 가…평안북도 겨울철 결석 증가",
+   "summary_ko": ""
   },
   {
    "title": "북, 평양지적재산류통협조사 새로 발족.. 기술무역 자문 및 중개봉사",
@@ -75,7 +77,9 @@
    "source": "NK News",
    "lang": "en",
    "published": 1797846897,
-   "menus": []
+   "menus": [],
+   "title_ko": "과거 북한 소유였던 중국 식당, 김정일 추모 화환 보내",
+   "summary_ko": ""
   },
   {
    "title": "북 대학생들, 기억종목 세계기록에 도전.. 평양외국어대학 학생이 종합 1위",
@@ -95,7 +99,9 @@
    "published": 1797844471,
    "menus": [
     "society"
-   ]
+   ],
+   "title_ko": "홍익표 \"긴장 완화가 북한과의 평화의 출발점\"",
+   "summary_ko": ""
   },
   {
    "title": "Japan accelerates military buildup as North Korea poses ‘even graver’ threat",
@@ -105,7 +111,9 @@
    "published": 1797844163,
    "menus": [
     "politics"
-   ]
+   ],
+   "title_ko": "일본, 북한 위협 '한층 심각' 판단 속 군비 증강 가속",
+   "summary_ko": ""
   },
   {
    "title": "[북한단신] 신설 경공업공장 제품전시회 연일 진행",
@@ -123,7 +131,9 @@
    "published": 1797840668,
    "menus": [
     "politics"
-   ]
+   ],
+   "title_ko": "트럼프, 정상회담 없는 한 해 보낸 뒤 2027년 김정은 만남 시사",
+   "summary_ko": ""
   },
   {
    "title": "北 ‘자립경제’ 상징 김책제철소, 실제론 대중 원료·부품 수입에 명줄",
@@ -154,7 +164,9 @@
    "menus": [
     "politics",
     "society"
-   ]
+   ],
+   "title_ko": "김정은, 연말 전원회의 첫날 복종·법 집행 강조",
+   "summary_ko": ""
   },
   {
    "title": "국방위, 김규하 합참의장 후보자 청문보고서 與주도 채택",
@@ -259,7 +271,9 @@
    "published": 1797808680,
    "menus": [
     "economy"
-   ]
+   ],
+   "title_ko": "환율 요동치는데 北 당국은 침묵",
+   "summary_ko": ""
   },
   {
    "title": "특수 용지 생산 거점 출근율 ‘반토막’…“90%로 올리라” 긴급 지시",

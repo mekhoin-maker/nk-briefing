@@ -1,6 +1,6 @@
 {
   "_설명": "국내외 연구소 보고서·논문 목록입니다. Claude가 매일 새로 나온 것을 찾아 맨 앞에 추가합니다. date는 YYYY-MM-DD(모르면 YYYY-MM 또는 YYYY), scope는 국내/해외, topics는 메뉴 id(politics·economy·society·media·analysis)입니다.",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "items": [
     {
       "title": "INSS 2027 안보정세 전망 보고서",
@@ -21,7 +21,7 @@
       "title": "Mapping North Korean Forced Labor in Global Supply Chains",
       "title_ko": "세계 공급망 속 북한 강제노동 지도",
       "org": "CSIS 코리아 체어", "scope": "해외", "type": "보고서", "date": "2026-12-15",
-      "link": "https://www.csis.org/regions/asia/korea",
+      "link": "https://beyondparallel.csis.org/mapping-north-korean-forced-labor-global-supply-chains/",
       "summary_ko": "북한 경제특구에서 강제노동으로 만든 물품이 중국·러시아 기업을 거쳐 세계 공급망으로 흘러드는 구조를 추적했다.",
       "topics": ["economy", "society"]
     },

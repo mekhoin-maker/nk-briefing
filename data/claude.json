@@ -1,12 +1,12 @@
 {
  "_설명": "Claude가 매일 작성하는 브리핑과 영문 기사 번역입니다. 직접 고치지 않아도 됩니다.",
  "brief": {
-  "date": "12월 22일 아침 브리핑",
-  "generated": 1797892865,
+  "date": "12월 23일 아침 브리핑",
+  "generated": 1797979653,
   "lines": [
-   "김정은이 핵무력 강화 노선 견지를 밝히고 새 부대에 신형 무기체계를 배치했다고 말했다 (연합뉴스)",
-   "북한 최고인민회의 상임위원장에 주창일, 군 총정치국장에 정경택이 기용됐다 (연합뉴스)",
-   "북중 1~11월 교역액이 지난해 연간 실적을 넘어 9년 만에 최대치를 기록했다 (연합뉴스)"
+   "김정은이 국가 핵태세 강화 추가 조치와 현상변경 시도 제압 방침을 밝혔다 (연합뉴스·통일뉴스)",
+   "북한 경제가 3년 연속 3%대 성장했고 남북 GDP 격차는 57배로 집계됐다 (연합뉴스·NK News)",
+   "중국이 미중 정상회담에서 북미대화 주선 용의를 전달했다고 전해졌다 (연합뉴스·NK News)"
   ]
  },
  "translations": {
@@ -632,6 +632,34 @@
   },
   "https://www.dailynk.com/english/north-korea-exchange-rate-volatility-authorities-silent/": {
    "title_ko": "환율 요동치는데 北 당국은 침묵",
+   "summary_ko": ""
+  },
+  "https://www.dailynk.com/english/north-korea-paper-factory-attendance-order-anju/": {
+   "title_ko": "굶주린 노동자들, 북한 주요 제지공장 떠나",
+   "summary_ko": ""
+  },
+  "https://www.dailynk.com/english/defectors-in-china-denied-hospital-care-without-id/": {
+   "title_ko": "중국 내 탈북민, 신분증 없어 병원 진료 거부당해",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korea-crop-output-falls-slightly-in-2026-while-economy-shows-solid-growth/": {
+   "title_ko": "북한, 2026년 곡물 생산 소폭 감소…경제는 견조한 성장",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korean-runners-dominate-chinese-marathon-winning-100k-in-prize-money/": {
+   "title_ko": "북한 선수들, 중국 마라톤 석권…상금 10만 달러 획득",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/why-the-joseon-dynasty-looms-large-in-north-korean-propaganda/": {
+   "title_ko": "북한 선전에서 조선왕조가 크게 부각되는 이유",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/at-g20-chinas-xi-offered-to-facilitate-trump-kim-jong-un-summit-sources/": {
+   "title_ko": "\"시진핑, G20서 트럼프-김정은 정상회담 주선 제안\"…소식통",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korea-vows-to-build-more-nukes-alter-policy-for-people-with-disabilities/": {
+   "title_ko": "북한, 핵무기 추가 생산·장애인 정책 변경 천명",
    "summary_ko": ""
   }
  }

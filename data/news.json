@@ -1,5 +1,5 @@
 {
- "updated": 1797923634,
+ "updated": 1797927545,
  "items": [
   {
    "title": "김정은, \"국가핵태세 강화 추가조치...현상변경시도 철저 제압\"",
@@ -7,6 +7,42 @@
    "source": "통일뉴스",
    "lang": "ko",
    "published": 1797933869,
+   "menus": [
+    "politics"
+   ]
+  },
+  {
+   "title": "[북한단신] 北, 광저우국제마라톤 여자부서 1∼3위 석권",
+   "link": "https://www.yna.co.kr/view/AKR20261222163100504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1797927000,
+   "menus": []
+  },
+  {
+   "title": "정동영 퇴임 하루만에…하나재단 홍보물서 사라진 '북향민'",
+   "link": "https://www.yna.co.kr/view/AKR20261222155000504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1797925245,
+   "menus": [
+    "society"
+   ]
+  },
+  {
+   "title": "North Korean runners dominate Chinese marathon, winning $100K in prize money",
+   "link": "https://www.nknews.org/2026/12/north-korean-runners-dominate-chinese-marathon-winning-100k-in-prize-money/",
+   "source": "NK News",
+   "lang": "en",
+   "published": 1797925035,
+   "menus": []
+  },
+  {
+   "title": "\"北, 내년 '국경요새화' 끝낼수도…남북 MDL 우발충돌 관리해야\"",
+   "link": "https://www.yna.co.kr/view/AKR20261222145700504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1797924973,
    "menus": [
     "politics"
    ]

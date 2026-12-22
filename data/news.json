@@ -1,5 +1,5 @@
 {
- "updated": 1797918948,
+ "updated": 1797923634,
  "items": [
   {
    "title": "김정은, \"국가핵태세 강화 추가조치...현상변경시도 철저 제압\"",
@@ -7,6 +7,16 @@
    "source": "통일뉴스",
    "lang": "ko",
    "published": 1797933869,
+   "menus": [
+    "politics"
+   ]
+  },
+  {
+   "title": "\"中, 마이애미 미중정상회담서 북미대화 주선 용의 전달\"",
+   "link": "https://www.yna.co.kr/view/AKR20261222135600009",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1797921815,
    "menus": [
     "politics"
    ]

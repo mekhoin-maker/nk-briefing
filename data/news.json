@@ -1,6 +1,50 @@
 {
- "updated": 1798001925,
+ "updated": 1798005327,
  "items": [
+  {
+   "title": "'北 우라늄 폐수 서해 유입 우려' 4분기 조사도 \"이상 없음\"",
+   "link": "https://www.yna.co.kr/view/AKR20261223118500504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798005052,
+   "menus": []
+  },
+  {
+   "title": "Russia unveils Kursk monument honoring North Korean troops who fought Ukraine",
+   "link": "https://www.nknews.org/2026/12/russia-unveils-kursk-monument-honoring-north-korean-troops-who-fought-ukraine/",
+   "source": "NK News",
+   "lang": "en",
+   "published": 1798004427,
+   "menus": []
+  },
+  {
+   "title": "US envoy says she want to help families reunite with loved ones in North Korea",
+   "link": "https://www.nknews.org/2026/12/us-envoy-says-she-want-to-help-families-reunite-with-loved-ones-in-north-korea/",
+   "source": "NK News",
+   "lang": "en",
+   "published": 1798003319,
+   "menus": []
+  },
+  {
+   "title": "북한이탈주민 \"모친, 2년째 中에 임의 구금돼\" 유엔에 진정서",
+   "link": "https://www.yna.co.kr/view/AKR20261223102300504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798002891,
+   "menus": [
+    "society"
+   ]
+  },
+  {
+   "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
+   "link": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
+   "source": "The Guardian",
+   "lang": "en",
+   "published": 1798002779,
+   "menus": [
+    "politics"
+   ]
+  },
   {
    "title": "Ship of secrets: How a deadly sea chase exposed North Korean spy ops off Japan",
    "link": "https://www.nknews.org/2026/12/ship-of-secrets-how-a-deadly-sea-chase-exposed-north-korean-spy-ops-off-japan/",
@@ -3550,16 +3594,6 @@
    "published": 1795421305,
    "menus": [],
    "title_ko": "미 상원의원 \"우크라이나 전쟁으로 북한 '더 치명적'으로\"",
-   "summary_ko": ""
-  },
-  {
-   "title": "North Korea postpones next year’s Pyongyang International Marathon to October",
-   "link": "https://www.nknews.org/2026/11/north-korea-postpones-next-years-pyongyang-international-marathon-to-october/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1795410276,
-   "menus": [],
-   "title_ko": "북한, 내년 평양국제마라톤 10월로 연기",
    "summary_ko": ""
   }
  ]

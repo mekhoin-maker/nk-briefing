@@ -1,12 +1,12 @@
 {
  "_설명": "Claude가 매일 작성하는 브리핑과 영문 기사 번역입니다. 직접 고치지 않아도 됩니다.",
  "brief": {
-  "date": "12월 23일 아침 브리핑",
-  "generated": 1797979706,
+  "date": "12월 24일 아침 브리핑",
+  "generated": 1798066046,
   "lines": [
-   "김정은이 국가 핵태세 강화 추가 조치와 현상변경 시도 제압 방침을 밝혔다 (연합뉴스·통일뉴스)",
-   "북한 경제가 3년 연속 3%대 성장했고 남북 GDP 격차는 57배로 집계됐다 (연합뉴스·NK News)",
-   "중국이 미중 정상회담에서 북미대화 주선 용의를 전달했다고 전해졌다 (연합뉴스·NK News)"
+   "러시아가 쿠르스크에 우크라이나전 참전 북한군 기념물을 세웠다 (연합뉴스·NK News)",
+   "홍익표 통일부 장관이 한반도 평화체제 청사진 마련을 첫 지시로 내렸다 (연합뉴스)",
+   "북한이 일본의 군비 증강을 두고 긴장을 고조시킨다고 비난했다 (가디언)"
   ]
  },
  "translations": {
@@ -562,38 +562,6 @@
    "title_ko": "북한, 제재 이유로 스위스 공관 강제 폐쇄 위협",
    "summary_ko": ""
   },
-  "https://www.38north.org/2026/11/tech-companies-dominate-advertising-at-north-korean-football-matches/": {
-   "title_ko": "북한 축구 경기장 광고, 기술 기업들이 휩쓸어",
-   "summary_ko": ""
-  },
-  "https://www.nktechlab.org/2026/11/23/tech-companies-dominate-advertising-at-north-korean-football-matches/": {
-   "title_ko": "북한 축구 경기장 광고, 기술 기업들이 휩쓸어",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/lee-jae-myung-names-new-unification-foreign-ministers-amid-north-korea-deadlock/": {
-   "title_ko": "이재명 대통령, 남북 교착 속 통일·외교장관 교체",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/russia-proposes-joint-survey-of-tumen-river-with-north-korea-and-china/": {
-   "title_ko": "러시아, 북중과 두만강 공동 조사 제안",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/kim-jong-un-personally-accepts-foreign-ambassadors-credentials-for-first-time/": {
-   "title_ko": "김정은, 외국 대사 신임장 처음으로 직접 접수",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/us-senator-warns-north-korea-growing-more-lethal-due-to-ukraine-war/": {
-   "title_ko": "미 상원의원 \"우크라이나 전쟁으로 북한 '더 치명적'으로\"",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/north-korea-postpones-next-years-pyongyang-international-marathon-to-october/": {
-   "title_ko": "북한, 내년 평양국제마라톤 10월로 연기",
-   "summary_ko": ""
-  },
-  "https://www.scmp.com/news/asia/east-asia/article/3375409/north-korea-seeks-power-security-not-supremacy-kim-says": {
-   "title_ko": "김정은 \"북한의 힘은 패권 아닌 안보 위한 것\"",
-   "summary_ko": ""
-  },
   "https://www.dailynk.com/english/kim-chaek-university-researchers-factory-assignments/": {
    "title_ko": "북한, 최고 과학자들에 공장 정상화 지시",
    "summary_ko": ""
@@ -664,6 +632,46 @@
   },
   "https://www.dailynk.com/english/north-korea-un-ambassador-kim-song-malaysia-2017/": {
    "title_ko": "북한, 유엔대사에 2017년 말레이시아 방문 행적 추궁",
+   "summary_ko": ""
+  },
+  "https://www.dailynk.com/english/north-korea-medical-discharge-boast-kaechon-soldier/": {
+   "title_ko": "북한 남성, 군 제대 자랑했다가 질책받아",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/over-20-north-korean-landmines-discovered-near-inter-korean-border-since-july/": {
+   "title_ko": "7월 이후 남북 접경지역서 북한 지뢰 20여 발 발견",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-koreas-powerful-kn-30-missile-used-in-ukraine-as-early-as-2024-report/": {
+   "title_ko": "\"북한 고위력 KN-30 미사일, 이르면 2024년부터 우크라이나서 사용\"",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/russia-unveils-kursk-monument-honoring-north-korean-troops-who-fought-ukraine/": {
+   "title_ko": "러시아, 쿠르스크에 우크라이나전 참전 북한군 기념물 공개",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/us-envoy-says-she-want-to-help-families-reunite-with-loved-ones-in-north-korea/": {
+   "title_ko": "미 특사 \"북한 내 가족과의 재회 돕고 싶다\"",
+   "summary_ko": ""
+  },
+  "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy": {
+   "title_ko": "북한, 일본 '무모한' 군비 증강이 긴장 고조시킨다고 비난",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/ship-of-secrets-how-a-deadly-sea-chase-exposed-north-korean-spy-ops-off-japan/": {
+   "title_ko": "비밀의 배: 일본 앞바다 해상 추격전으로 드러난 북한 공작 활동",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korean-labor-in-russia-and-the-diplomatic-cost-of-european-sanctions/": {
+   "title_ko": "러시아 내 북한 노동자와 유럽 제재의 외교적 비용",
+   "summary_ko": ""
+  },
+  "https://www.dailynk.com/english/kim-chaek-steel-complex-china-coke-imports/": {
+   "title_ko": "북한 최대 제철소, 중국 없이는 못 돌아가",
+   "summary_ko": ""
+  },
+  "https://www.scmp.com/week-asia/politics/article/3379005/north-koreas-kim-dims-nuclear-freeze-hopes-after-trump-floats-2027-talks": {
+   "title_ko": "김정은, 트럼프 2027년 대화 언급 뒤 핵동결 기대 낮춰",
    "summary_ko": ""
   }
  }

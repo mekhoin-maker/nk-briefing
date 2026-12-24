@@ -1,12 +1,12 @@
 {
  "_설명": "Claude가 매일 작성하는 브리핑과 영문 기사 번역입니다. 직접 고치지 않아도 됩니다.",
  "brief": {
-  "date": "12월 24일 아침 브리핑",
-  "generated": 1798066046,
+  "date": "12월 25일 아침 브리핑",
+  "generated": 1798152084,
   "lines": [
-   "러시아가 쿠르스크에 우크라이나전 참전 북한군 기념물을 세웠다 (연합뉴스·NK News)",
-   "홍익표 통일부 장관이 한반도 평화체제 청사진 마련을 첫 지시로 내렸다 (연합뉴스)",
-   "북한이 일본의 군비 증강을 두고 긴장을 고조시킨다고 비난했다 (가디언)"
+   "러시아 외교관이 북한을 진정한 전략적 동반자라 부르며 보답 의사를 밝혔다 (연합뉴스)",
+   "중국 세관이 북한으로 향하던 제재 대상 물품을 압수했다고 밝혔다 (NK News)",
+   "남한 생활에 만족한다는 탈북민이 늘었다는 설문조사 결과가 나왔다 (NK News)"
   ]
  },
  "translations": {
@@ -526,42 +526,6 @@
    "title_ko": "북한 새 지역번호 전체 목록",
    "summary_ko": ""
   },
-  "https://www.nknews.org/2026/11/seouls-cabinet-shake-up-seeks-to-repair-us-ties-not-change-north-korea-policy/": {
-   "title_ko": "개각, 대북정책 전환보다 한미관계 복원 겨냥",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/seoul-preparing-to-repatriate-north-koreans-rescued-at-sea-earlier-this-month/": {
-   "title_ko": "정부, 이달 초 해상 구조 북한 주민 송환 준비",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/chinese-ambassador-meets-north-korean-trade-official-as-economic-ties-deepen/": {
-   "title_ko": "북중 경제관계 깊어지는 가운데 주북 중국대사, 北 무역 당국자 면담",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/us-seeks-forfeiture-of-1b-in-binance-crypto-stolen-by-north-korean-hackers/": {
-   "title_ko": "미국, 北 해커가 바이낸스서 훔친 암호화폐 10억 달러 몰수 추진",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/why-donald-trump-and-kim-jong-un-failed-to-meet-once-again/": {
-   "title_ko": "트럼프와 김정은은 왜 또 만나지 못했나",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/how-trump-blew-his-chance-to-reunite-with-kim-jong-un-at-apec/": {
-   "title_ko": "트럼프는 어떻게 APEC에서 김정은 재회 기회를 놓쳤나",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/ukraine-attacks-russian-freighter-accused-of-smuggling-north-korean-arms-in-past/": {
-   "title_ko": "우크라이나, 北 무기 밀수 의혹 러시아 화물선 공격",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/south-korean-province-mistakes-russian-aircraft-for-possible-north-korean-plane/": {
-   "title_ko": "지자체, 러시아 항공기를 북한 비행기로 오인",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/north-korea-threatens-to-expel-swiss-diplomatic-mission-following-sanctions/": {
-   "title_ko": "북한, 제재 이유로 스위스 공관 강제 폐쇄 위협",
-   "summary_ko": ""
-  },
   "https://www.dailynk.com/english/kim-chaek-university-researchers-factory-assignments/": {
    "title_ko": "북한, 최고 과학자들에 공장 정상화 지시",
    "summary_ko": ""
@@ -672,6 +636,18 @@
   },
   "https://www.scmp.com/week-asia/politics/article/3379005/north-koreas-kim-dims-nuclear-freeze-hopes-after-trump-floats-2027-talks": {
    "title_ko": "김정은, 트럼프 2027년 대화 언급 뒤 핵동결 기대 낮춰",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/chinese-customs-office-says-it-seized-sanctioned-goods-bound-for-north-korea/": {
+   "title_ko": "中 세관 \"북한행 제재 대상 물품 압수\"",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korea-sits-on-vast-gold-reserves-but-it-still-struggles-to-cash-in/": {
+   "title_ko": "막대한 금 매장량 보유한 북한, 현금화엔 여전히 어려움",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/more-north-korean-defectors-say-theyre-happy-living-in-the-south-survey/": {
+   "title_ko": "\"남한 생활에 만족\" 탈북민 늘어…설문조사",
    "summary_ko": ""
   }
  }

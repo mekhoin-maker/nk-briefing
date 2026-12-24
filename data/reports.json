@@ -1,7 +1,20 @@
 {
   "_설명": "국내외 연구소 보고서·논문 목록입니다. Claude가 매일 새로 나온 것을 찾아 맨 앞에 추가합니다. date는 YYYY-MM-DD(모르면 YYYY-MM 또는 YYYY), scope는 국내/해외, topics는 메뉴 id(politics·economy·society·media·analysis)입니다.",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "items": [
+    {
+      "title": "2027 국제정세전망",
+      "org": "국립외교원 외교안보연구소",
+      "scope": "국내",
+      "type": "보고서",
+      "date": "2026-12-22",
+      "link": "https://www.newsis.com/view/NISX20261222_0003919226",
+      "summary_ko": "내년 북미대화 성사는 불투명하고 핵무장 고착 속 '관리된 불안정'이 이어질 것으로 진단했다. (링크: 보고서를 다룬 기사)",
+      "topics": [
+        "politics",
+        "analysis"
+      ]
+    },
     {
       "title": "The Impossible State Live Podcast: U.S.-Korea Summit at Mar-a-Lago",
       "title_ko": "임파서블 스테이트 라이브 팟캐스트: 마러라고 한미 정상회담",

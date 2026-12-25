@@ -1,5 +1,5 @@
 {
- "updated": 1798186760,
+ "updated": 1798192468,
  "items": [
   {
    "title": "러 쿠르스크에 북한-러시아군 전투적 우의 상징 기념비 제막",
@@ -8,6 +8,16 @@
    "lang": "ko",
    "published": 1798192931,
    "menus": []
+  },
+  {
+   "title": "[북한단신] 직맹·여맹 예술선전대, 헌법절 기념 공연",
+   "link": "https://www.yna.co.kr/view/AKR20261225049900504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798186561,
+   "menus": [
+    "society"
+   ]
   },
   {
    "title": "North Korea humanitarian funding falls 10% as aid nears historic lows",
@@ -3669,16 +3679,6 @@
     "politics"
    ],
    "title_ko": "김정은, 핵시설 시찰…\"누구의 인정도 바라지 않아\"",
-   "summary_ko": ""
-  },
-  {
-   "title": "Why North Korea picked a fight with Switzerland and the UK, but not the EU",
-   "link": "https://www.nknews.org/2026/11/why-north-korea-picked-a-fight-with-switzerland-and-the-uk-but-not-the-eu/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1795597233,
-   "menus": [],
-   "title_ko": "북한은 왜 EU가 아닌 스위스·영국과 싸움을 벌였나",
    "summary_ko": ""
   }
  ]

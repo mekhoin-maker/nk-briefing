@@ -1,12 +1,12 @@
 {
  "_설명": "Claude가 매일 작성하는 브리핑과 영문 기사 번역입니다. 직접 고치지 않아도 됩니다.",
  "brief": {
-  "date": "12월 25일 아침 브리핑",
-  "generated": 1798152084,
+  "date": "12월 26일 아침 브리핑",
+  "generated": 1798238511,
   "lines": [
-   "러시아 외교관이 북한을 진정한 전략적 동반자라 부르며 보답 의사를 밝혔다 (연합뉴스)",
-   "중국 세관이 북한으로 향하던 제재 대상 물품을 압수했다고 밝혔다 (NK News)",
-   "남한 생활에 만족한다는 탈북민이 늘었다는 설문조사 결과가 나왔다 (NK News)"
+   "러시아 쿠르스크에 북한군과 러시아군의 전투 우의를 기리는 기념비가 세워졌다 (통일뉴스)",
+   "미 재무부의 올해 대북 제재는 19건으로 줄었고 IT 노동자에 초점이 맞춰졌다 (연합뉴스)",
+   "올해 대북 인도적 지원 자금이 10% 줄어 역대 최저 수준에 가까워졌다 (NK News)"
   ]
  },
  "translations": {
@@ -502,30 +502,6 @@
    "title_ko": "김정은, 핵시설 시찰…\"누구의 인정도 바라지 않아\"",
    "summary_ko": ""
   },
-  "https://www.nknews.org/2026/11/why-north-korea-picked-a-fight-with-switzerland-and-the-uk-but-not-the-eu/": {
-   "title_ko": "북한은 왜 EU가 아닌 스위스·영국과 싸움을 벌였나",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/truck-driver-who-reportedly-killed-2-north-korean-women-sent-to-penal-colony/": {
-   "title_ko": "北 여성 2명 숨지게 한 트럭 운전사, 교화소행",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/north-korea-expels-swiss-diplomat-over-sanctions-on-childrens-camp/": {
-   "title_ko": "북한, 아동 캠프 제재 이유로 스위스 외교관 추방",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/seoul-helping-south-koreans-record-video-messages-to-north-korean-family/": {
-   "title_ko": "정부, 이산가족 북측 가족 대상 영상편지 제작 지원",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/former-kim-il-sung-bodyguard-recounts-his-dramatic-journey-out-of-north-korea/": {
-   "title_ko": "김일성 전 경호원, 극적인 탈북 여정을 말하다",
-   "summary_ko": ""
-  },
-  "https://www.nktechlab.org/2026/11/24/full-list-of-new-north-korean-area-codes/": {
-   "title_ko": "북한 새 지역번호 전체 목록",
-   "summary_ko": ""
-  },
   "https://www.dailynk.com/english/kim-chaek-university-researchers-factory-assignments/": {
    "title_ko": "북한, 최고 과학자들에 공장 정상화 지시",
    "summary_ko": ""
@@ -648,6 +624,26 @@
   },
   "https://www.nknews.org/2026/12/more-north-korean-defectors-say-theyre-happy-living-in-the-south-survey/": {
    "title_ko": "\"남한 생활에 만족\" 탈북민 늘어…설문조사",
+   "summary_ko": ""
+  },
+  "https://www.dailynk.com/english/kim-jong-un-golden-year-2026/": {
+   "title_ko": "김정은에게 성공적이었던 2026년…서울은 더 긴 호흡으로 대응해야",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korea-humanitarian-funding-falls-10-as-aid-nears-historic-lows/": {
+   "title_ko": "대북 인도적 지원 자금 10% 감소…지원 규모 역대 최저 수준 근접",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/south-korea-will-respond-decisively-to-norths-provocations-jcs-chief-says/": {
+   "title_ko": "합참의장 \"북한 도발에 단호히 대응할 것\"",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/the-rise-and-mysterious-fall-of-north-koreas-most-notorious-pseudoscientist/": {
+   "title_ko": "북한의 가장 악명 높은 사이비 과학자, 그 부상과 의문의 몰락",
+   "summary_ko": ""
+  },
+  "https://www.scmp.com/week-asia/politics/article/3379284/why-japans-nuclear-submarine-push-stirs-fears-underwater-arms-race-northeast-asia": {
+   "title_ko": "일본의 핵잠수함 추진, 동북아 수중 군비경쟁 우려 키우는 이유",
    "summary_ko": ""
   }
  }

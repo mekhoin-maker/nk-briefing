@@ -1,5 +1,5 @@
 {
- "updated": 1798164620,
+ "updated": 1798167443,
  "items": [
   {
    "title": "러 쿠르스크에 북한-러시아군 전투적 우의 상징 기념비 제막",
@@ -7,6 +7,22 @@
    "source": "통일뉴스",
    "lang": "ko",
    "published": 1798192931,
+   "menus": []
+  },
+  {
+   "title": "The rise and mysterious fall of North Korea’s most notorious pseudoscientist",
+   "link": "https://www.nknews.org/2026/12/the-rise-and-mysterious-fall-of-north-koreas-most-notorious-pseudoscientist/",
+   "source": "NK News",
+   "lang": "en",
+   "published": 1798167210,
+   "menus": []
+  },
+  {
+   "title": "'상장 계급장' 리창호 北정찰정보총국장 며칠만 '중장'으로 보도",
+   "link": "https://www.yna.co.kr/view/AKR20261225029000504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798166808,
    "menus": []
   },
   {
@@ -3662,40 +3678,6 @@
     "politics"
    ],
    "title_ko": "북한, 아동 캠프 제재 이유로 스위스 외교관 추방",
-   "summary_ko": ""
-  },
-  {
-   "title": "Seoul helping South Koreans record video messages to North Korean family",
-   "link": "https://www.nknews.org/2026/11/seoul-helping-south-koreans-record-video-messages-to-north-korean-family/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1795574350,
-   "menus": [],
-   "title_ko": "정부, 이산가족 북측 가족 대상 영상편지 제작 지원",
-   "summary_ko": ""
-  },
-  {
-   "title": "Former Kim Il Sung bodyguard recounts his dramatic journey out of North Korea",
-   "link": "https://www.nknews.org/2026/11/former-kim-il-sung-bodyguard-recounts-his-dramatic-journey-out-of-north-korea/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1795573555,
-   "menus": [
-    "society"
-   ],
-   "title_ko": "김일성 전 경호원, 극적인 탈북 여정을 말하다",
-   "summary_ko": ""
-  },
-  {
-   "title": "Full list of new North Korean area codes",
-   "link": "https://www.nktechlab.org/2026/11/24/full-list-of-new-north-korean-area-codes/",
-   "source": "North Korea Tech",
-   "lang": "en",
-   "published": 1795573524,
-   "menus": [
-    "society"
-   ],
-   "title_ko": "북한 새 지역번호 전체 목록",
    "summary_ko": ""
   }
  ]

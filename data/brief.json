@@ -3,7 +3,7 @@
  "manual": false,
  "mode": "claude",
  "date": "12월 25일 아침 브리핑",
- "generated": 1798182884,
+ "generated": 1798186760,
  "based_on": 14,
  "lines": [
   "러시아 외교관이 북한을 진정한 전략적 동반자라 부르며 보답 의사를 밝혔다 (연합뉴스)",
@@ -16,15 +16,15 @@
    "count": 2
   },
   {
-   "word": "중국",
-   "count": 2
-  },
-  {
    "word": "제재",
    "count": 2
   },
   {
    "word": "핵",
+   "count": 1
+  },
+  {
+   "word": "중국",
    "count": 1
   },
   {

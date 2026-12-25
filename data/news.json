@@ -1,6 +1,32 @@
 {
- "updated": 1798235012,
+ "updated": 1798238713,
  "items": [
+  {
+   "title": "[북한날씨] 北도 한파…\"센 바람·추위 경보\"",
+   "link": "https://www.yna.co.kr/view/AKR20261226010400504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798238155,
+   "menus": []
+  },
+  {
+   "title": "김정은, 삼지연 스키휴양지 준공식 참석 \"건설지도방침 구현\"",
+   "link": "https://www.yna.co.kr/view/AKR20261226008400504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798238072,
+   "menus": [
+    "politics"
+   ]
+  },
+  {
+   "title": "Chinese visitors draw North Korea’s specialty goods to Rason",
+   "link": "https://www.dailynk.com/english/rason-market-north-korea-specialty-goods-chinese-visitors/",
+   "source": "Daily NK (English)",
+   "lang": "en",
+   "published": 1798236180,
+   "menus": []
+  },
   {
    "title": "Kim had a winning 2026, so Seoul must play a longer game",
    "link": "https://www.dailynk.com/english/kim-jong-un-golden-year-2026/",
@@ -3685,18 +3711,6 @@
     "politics"
    ],
    "title_ko": "스위스, 북한의 외교공관 폐쇄 결정에 '유감'",
-   "summary_ko": ""
-  },
-  {
-   "title": "Kim Jong Un inspects nuke facilities, says not seeking ‘recognition’ from anyone",
-   "link": "https://www.nknews.org/2026/11/kim-jong-un-inspects-nuke-facilities-says-not-seeking-recognition-from-anyone/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1795643846,
-   "menus": [
-    "politics"
-   ],
-   "title_ko": "김정은, 핵시설 시찰…\"누구의 인정도 바라지 않아\"",
    "summary_ko": ""
   }
  ]

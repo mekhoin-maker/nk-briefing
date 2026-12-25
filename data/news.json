@@ -1,5 +1,5 @@
 {
- "updated": 1798178316,
+ "updated": 1798182884,
  "items": [
   {
    "title": "러 쿠르스크에 북한-러시아군 전투적 우의 상징 기념비 제막",
@@ -7,6 +7,24 @@
    "source": "통일뉴스",
    "lang": "ko",
    "published": 1798192931,
+   "menus": []
+  },
+  {
+   "title": "美재무부 올해 대북제재 19건 '반토막'…기관보다 IT노동자 겨냥",
+   "link": "https://www.yna.co.kr/view/AKR20261225044400504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798182103,
+   "menus": [
+    "economy"
+   ]
+  },
+  {
+   "title": "South Korea will ‘respond decisively’ to North’s provocations, JCS chief says",
+   "link": "https://www.nknews.org/2026/12/south-korea-will-respond-decisively-to-norths-provocations-jcs-chief-says/",
+   "source": "NK News",
+   "lang": "en",
+   "published": 1798181332,
    "menus": []
   },
   {
@@ -3653,18 +3671,6 @@
    "published": 1795597233,
    "menus": [],
    "title_ko": "북한은 왜 EU가 아닌 스위스·영국과 싸움을 벌였나",
-   "summary_ko": ""
-  },
-  {
-   "title": "Truck driver who reportedly killed 2 North Korean women sent to penal colony",
-   "link": "https://www.nknews.org/2026/11/truck-driver-who-reportedly-killed-2-north-korean-women-sent-to-penal-colony/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1795589082,
-   "menus": [
-    "society"
-   ],
-   "title_ko": "北 여성 2명 숨지게 한 트럭 운전사, 교화소행",
    "summary_ko": ""
   }
  ]

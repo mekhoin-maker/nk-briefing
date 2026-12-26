@@ -1,12 +1,12 @@
 {
  "_설명": "Claude가 매일 작성하는 브리핑과 영문 기사 번역입니다. 직접 고치지 않아도 됩니다.",
  "brief": {
-  "date": "12월 26일 아침 브리핑",
-  "generated": 1798238511,
+  "date": "12월 27일 아침 브리핑",
+  "generated": 1798324939,
   "lines": [
-   "러시아 쿠르스크에 북한군과 러시아군의 전투 우의를 기리는 기념비가 세워졌다 (통일뉴스)",
-   "미 재무부의 올해 대북 제재는 19건으로 줄었고 IT 노동자에 초점이 맞춰졌다 (연합뉴스)",
-   "올해 대북 인도적 지원 자금이 10% 줄어 역대 최저 수준에 가까워졌다 (NK News)"
+   "김정은 위원장이 백두산 인근 스키휴양지 준공식에 참석했다 (연합뉴스·통일뉴스·NK News)",
+   "북한이 김정일 기록영화에서 '통일' 표현과 한반도 지도를 삭제했다 (연합뉴스)",
+   "북한 의사들이 러시아 대학병원에서 연수를 받으며 북러 의료협력이 확대됐다 (연합뉴스)"
   ]
  },
  "translations": {
@@ -466,42 +466,6 @@
    "title_ko": "구조된 북한 주민 6명 해상 송환, 1명은 남한 잔류 선택",
    "summary_ko": ""
   },
-  "https://www.nknews.org/gallery/the-beauty-and-toil-of-autumn-in-north-korea-in-photos/": {
-   "title_ko": "사진으로 본 북한의 가을, 아름다움과 고된 노동",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/inconsistencies-cast-doubt-on-french-reporters-tale-of-north-korea-marathon/": {
-   "title_ko": "앞뒤 안 맞는 대목, 프랑스 기자의 평양 마라톤 이야기에 의문",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/kyiv-claims-north-korea-temporarily-halted-arms-shipments-to-russia-over-dispute/": {
-   "title_ko": "우크라이나 \"북한, 갈등으로 대러 무기 수송 일시 중단\"",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/unification-minister-nominee-seeks-realistic-ways-to-ease-north-korea-tensions/": {
-   "title_ko": "통일장관 후보자, 남북 긴장 완화 '현실적' 방안 모색",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/kim-jong-un-demands-ideological-control-to-guard-youth-against-impure-ideas/": {
-   "title_ko": "김정은, 청년 '불순사상' 막을 사상 통제 강화 지시",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/dandong-outlines-plans-to-boost-trade-with-north-korea-over-next-5-years/": {
-   "title_ko": "단둥, 향후 5년 대북 교역 확대 계획 발표",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/russia-north-korea-signed-agreement-on-protecting-classified-information/": {
-   "title_ko": "북러, 기밀정보 보호 협정 체결",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/switzerland-says-it-regrets-north-koreas-decision-to-close-diplomatic-office/": {
-   "title_ko": "스위스, 북한의 외교공관 폐쇄 결정에 '유감'",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/kim-jong-un-inspects-nuke-facilities-says-not-seeking-recognition-from-anyone/": {
-   "title_ko": "김정은, 핵시설 시찰…\"누구의 인정도 바라지 않아\"",
-   "summary_ko": ""
-  },
   "https://www.dailynk.com/english/kim-chaek-university-researchers-factory-assignments/": {
    "title_ko": "북한, 최고 과학자들에 공장 정상화 지시",
    "summary_ko": ""
@@ -644,6 +608,14 @@
   },
   "https://www.scmp.com/week-asia/politics/article/3379284/why-japans-nuclear-submarine-push-stirs-fears-underwater-arms-race-northeast-asia": {
    "title_ko": "일본의 핵잠수함 추진, 동북아 수중 군비경쟁 우려 키우는 이유",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/kim-jong-un-opens-ski-resort-on-china-border-a-centerpiece-of-his-tourism-drive/": {
+   "title_ko": "김정은, 중국 접경 스키장 개장…관광 진흥책의 핵심",
+   "summary_ko": ""
+  },
+  "https://www.dailynk.com/english/rason-market-north-korea-specialty-goods-chinese-visitors/": {
+   "title_ko": "중국인 방문객 몰리며 나선에 北 특산품 모여",
    "summary_ko": ""
   }
  }

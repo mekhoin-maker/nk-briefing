@@ -1,5 +1,5 @@
 {
- "updated": 1798281695,
+ "updated": 1798285217,
  "items": [
   {
    "title": "김정은, 북포태산 스키장 준공식 참석...2년만의 성과",
@@ -9,6 +9,17 @@
    "published": 1798288229,
    "menus": [
     "politics"
+   ]
+  },
+  {
+   "title": "북한 의사들 러 대학병원서 연수…북러 의료분야 협력 가속",
+   "link": "https://www.yna.co.kr/view/AKR20261226049200504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798284765,
+   "menus": [
+    "politics",
+    "society"
    ]
   },
   {
@@ -3688,16 +3699,6 @@
    "lang": "ko",
    "published": 1795706884,
    "menus": []
-  },
-  {
-   "title": "Inconsistencies cast doubt on French reporter’s tale of North Korea marathon",
-   "link": "https://www.nknews.org/2026/11/inconsistencies-cast-doubt-on-french-reporters-tale-of-north-korea-marathon/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1795690288,
-   "menus": [],
-   "title_ko": "앞뒤 안 맞는 대목, 프랑스 기자의 평양 마라톤 이야기에 의문",
-   "summary_ko": ""
   }
  ]
 }

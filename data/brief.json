@@ -3,8 +3,8 @@
  "manual": false,
  "mode": "claude",
  "date": "12월 27일 아침 브리핑",
- "generated": 1798328372,
- "based_on": 9,
+ "generated": 1798333680,
+ "based_on": 8,
  "lines": [
   "김정은 위원장이 백두산 인근 스키휴양지 준공식에 참석했다 (연합뉴스·통일뉴스·NK News)",
   "북한이 김정일 기록영화에서 '통일' 표현과 한반도 지도를 삭제했다 (연합뉴스)",
@@ -13,7 +13,7 @@
  "keywords": [
   {
    "word": "김정은",
-   "count": 4
+   "count": 3
   },
   {
    "word": "김주애",
@@ -28,23 +28,11 @@
    "count": 1
   },
   {
-   "word": "중국",
-   "count": 1
-  },
-  {
-   "word": "관광",
-   "count": 1
-  },
-  {
    "word": "건강·보건",
    "count": 1
   },
   {
    "word": "문화·예술",
-   "count": 1
-  },
-  {
-   "word": "국경",
    "count": 1
   }
  ]

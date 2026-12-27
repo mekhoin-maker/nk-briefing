@@ -1,12 +1,12 @@
 {
  "_설명": "Claude가 매일 작성하는 브리핑과 영문 기사 번역입니다. 직접 고치지 않아도 됩니다.",
  "brief": {
-  "date": "12월 27일 아침 브리핑",
-  "generated": 1798324939,
+  "date": "12월 28일 아침 브리핑",
+  "generated": 1798411324,
   "lines": [
-   "김정은 위원장이 백두산 인근 스키휴양지 준공식에 참석했다 (연합뉴스·통일뉴스·NK News)",
-   "북한이 김정일 기록영화에서 '통일' 표현과 한반도 지도를 삭제했다 (연합뉴스)",
-   "북한 의사들이 러시아 대학병원에서 연수를 받으며 북러 의료협력이 확대됐다 (연합뉴스)"
+   "김정은 위원장이 함경남도 낙원군 경공업공장·온실 준공식에 참석했다 (통일뉴스·연합뉴스)",
+   "북한이 헌법절을 맞아 핵무력 강화 정책의 영구화를 강조했다 (연합뉴스)",
+   "북한은 새 5개년 계획 첫해 양곡 생산 목표를 초과 달성했다고 밝혔다 (연합뉴스)"
   ]
  },
  "translations": {
@@ -450,22 +450,6 @@
    "title_ko": "김정은, 시진핑 초청으로 '곧' 방중",
    "summary_ko": ""
   },
-  "https://www.nknews.org/2026/11/china-appears-to-have-cracked-down-on-another-name-north-korea-disapproves-of/": {
-   "title_ko": "중국, 북한이 꺼리는 또 다른 이름 단속한 듯",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/north-korean-defector-apprehended-while-moving-toward-inter-korean-border-fence/": {
-   "title_ko": "군사분계선 철책 쪽으로 이동하던 탈북민 신병 확보",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/russia-north-korea-reportedly-discussing-flights-between-moscow-and-wonsan/": {
-   "title_ko": "북러, 모스크바-원산 항공편 논의 중",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/11/6-rescued-north-koreans-repatriated-by-sea-1-chooses-to-stay-in-south/": {
-   "title_ko": "구조된 북한 주민 6명 해상 송환, 1명은 남한 잔류 선택",
-   "summary_ko": ""
-  },
   "https://www.dailynk.com/english/kim-chaek-university-researchers-factory-assignments/": {
    "title_ko": "북한, 최고 과학자들에 공장 정상화 지시",
    "summary_ko": ""
@@ -616,6 +600,10 @@
   },
   "https://www.dailynk.com/english/rason-market-north-korea-specialty-goods-chinese-visitors/": {
    "title_ko": "중국인 방문객 몰리며 나선에 北 특산품 모여",
+   "summary_ko": ""
+  },
+  "https://www.dailynk.com/english/sinuiju-model-pharmacy-private-drug-sellers/": {
+   "title_ko": "신의주 모범약국, 개인 약 판매상에 손님 뺏겨",
    "summary_ko": ""
   }
  }

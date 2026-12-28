@@ -1,12 +1,12 @@
 {
  "_설명": "Claude가 매일 작성하는 브리핑과 영문 기사 번역입니다. 직접 고치지 않아도 됩니다.",
  "brief": {
-  "date": "12월 28일 아침 브리핑",
-  "generated": 1798411324,
+  "date": "12월 29일 아침 브리핑",
+  "generated": 1798497695,
   "lines": [
-   "김정은 위원장이 함경남도 낙원군 경공업공장·온실 준공식에 참석했다 (통일뉴스·연합뉴스)",
-   "북한이 헌법절을 맞아 핵무력 강화 정책의 영구화를 강조했다 (연합뉴스)",
-   "북한은 새 5개년 계획 첫해 양곡 생산 목표를 초과 달성했다고 밝혔다 (연합뉴스)"
+   "김정은 위원장이 헌법절 기념의식에서 간부들과 헌법 수호를 결의했다 (통일뉴스·연합뉴스·NK News)",
+   "통일부는 북한 최고인민회의가 이번 주 열려 예산·법 개정을 다룰 것으로 봤다 (연합뉴스)",
+   "북한이 무역업자의 중국 휴대전화 사용을 제한된 기능으로 일부 다시 허용했다 (데일리NK)"
   ]
  },
  "translations": {
@@ -604,6 +604,30 @@
   },
   "https://www.dailynk.com/english/sinuiju-model-pharmacy-private-drug-sellers/": {
    "title_ko": "신의주 모범약국, 개인 약 판매상에 손님 뺏겨",
+   "summary_ko": ""
+  },
+  "https://www.dailynk.com/english/mount-paektu-tourism-samjiyon-winter-families/": {
+   "title_ko": "북한, 백두산을 가족 휴가지로 홍보",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/cuban-drones-targeted-by-us-do-not-appear-to-match-north-korean-designs-expert/": {
+   "title_ko": "전문가 \"미국이 겨냥한 쿠바 드론, 북한 설계와 일치하지 않는 듯\"",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korea-silent-on-new-hospitals-as-kim-tours-more-rural-development-projects/": {
+   "title_ko": "김정은 지방발전 사업장 잇단 시찰 속 북한, 신설 병원엔 침묵",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/kim-jong-un-leads-officials-in-pledge-to-defend-constitution-after-revisions/": {
+   "title_ko": "김정은, 헌법 개정 후 간부들과 '헌법 수호' 결의 주도",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korea-human-rights-groups-say-they-can-no-longer-rely-on-seoul-washington/": {
+   "title_ko": "북한인권단체들 \"더 이상 서울·워싱턴에 기댈 수 없다\"",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/us-south-korea-have-held-fewer-joint-drills-under-lee-jae-myung-data-shows/": {
+   "title_ko": "자료로 본 이재명 정부 출범 후 한미 연합훈련 횟수 감소",
    "summary_ko": ""
   }
  }

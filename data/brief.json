@@ -3,8 +3,8 @@
  "manual": false,
  "mode": "claude",
  "date": "12월 28일 아침 브리핑",
- "generated": 1798463361,
- "based_on": 21,
+ "generated": 1798467424,
+ "based_on": 23,
  "lines": [
   "김정은 위원장이 함경남도 낙원군 경공업공장·온실 준공식에 참석했다 (통일뉴스·연합뉴스)",
   "북한이 헌법절을 맞아 핵무력 강화 정책의 영구화를 강조했다 (연합뉴스)",
@@ -13,19 +13,23 @@
  "keywords": [
   {
    "word": "김정은",
-   "count": 4
+   "count": 5
+  },
+  {
+   "word": "미국",
+   "count": 3
   },
   {
    "word": "남북관계",
    "count": 3
   },
   {
-   "word": "미국",
+   "word": "IT·통신",
    "count": 2
   },
   {
-   "word": "IT·통신",
-   "count": 2
+   "word": "핵",
+   "count": 1
   },
   {
    "word": "군사",
@@ -45,10 +49,6 @@
   },
   {
    "word": "건강·보건",
-   "count": 1
-  },
-  {
-   "word": "인권",
    "count": 1
   }
  ]

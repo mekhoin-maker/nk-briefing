@@ -1,5 +1,5 @@
 {
- "updated": 1798443466,
+ "updated": 1798449067,
  "items": [
   {
    "title": "김정은, 헌법절 기념의식 참석...'헌법수호·사회주의 고수' 다짐",
@@ -9,6 +9,35 @@
    "published": 1798450707,
    "menus": [
     "politics",
+    "society"
+   ]
+  },
+  {
+   "title": "[북한단신] 아이치·나고야 아시안게임 조직위, 총련에 감사장",
+   "link": "https://www.yna.co.kr/view/AKR20261228142600504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798446545,
+   "menus": []
+  },
+  {
+   "title": "北, 무역업자 중국 휴대전화 사용 일부 재허용…기능은 대폭 제한",
+   "link": "https://www.dailynk.com/20261228-5/",
+   "source": "데일리NK",
+   "lang": "ko",
+   "published": 1798444775,
+   "menus": [
+    "economy",
+    "society"
+   ]
+  },
+  {
+   "title": "North Korea silent on new hospitals as Kim tours more rural development projects",
+   "link": "https://www.nknews.org/2026/12/north-korea-silent-on-new-hospitals-as-kim-tours-more-rural-development-projects/",
+   "source": "NK News",
+   "lang": "en",
+   "published": 1798443505,
+   "menus": [
     "society"
    ]
   },

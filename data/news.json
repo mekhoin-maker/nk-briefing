@@ -1,5 +1,5 @@
 {
- "updated": 1798534938,
+ "updated": 1798538287,
  "items": [
   {
    "title": "김정은, 마흐무드 압바스 팔레스타인 대통령에게 꽃바구니 받아",
@@ -10,6 +10,14 @@
    "menus": [
     "politics"
    ]
+  },
+  {
+   "title": "IT scams, disastrous floods, drone flights: The top North Korea stories of 2026",
+   "link": "https://www.nknews.org/2026/12/it-scams-disastrous-floods-drone-flights-the-top-north-korea-stories-of-2026/",
+   "source": "NK News",
+   "lang": "en",
+   "published": 1798535473,
+   "menus": []
   },
   {
    "title": "[북한단신] 노동당 전원회의 후속 새 선전화들 창작",
@@ -4025,18 +4033,6 @@
     "politics"
    ],
    "title_ko": "김정은, 국빈 방문차 열차로 베이징 도착",
-   "summary_ko": ""
-  },
-  {
-   "title": "Xi Jinping invites Kim Jong-un to China for state visit",
-   "link": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
-   "source": "The Guardian",
-   "lang": "en",
-   "published": 1796051433,
-   "menus": [
-    "politics"
-   ],
-   "title_ko": "시진핑, 김정은 국빈 방중 초청",
    "summary_ko": ""
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated": 1798529261,
+ "updated": 1798534938,
  "items": [
   {
    "title": "김정은, 마흐무드 압바스 팔레스타인 대통령에게 꽃바구니 받아",
@@ -10,6 +10,52 @@
    "menus": [
     "politics"
    ]
+  },
+  {
+   "title": "[북한단신] 노동당 전원회의 후속 새 선전화들 창작",
+   "link": "https://www.yna.co.kr/view/AKR20261229161200504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798533195,
+   "menus": [
+    "politics"
+   ]
+  },
+  {
+   "title": "막대한 돈 들여 지은 北 온실농장…유통 비리에 집중 검열 착수",
+   "link": "https://www.dailynk.com/20261229-5/",
+   "source": "데일리NK",
+   "lang": "ko",
+   "published": 1798531084,
+   "menus": []
+  },
+  {
+   "title": "\"취업·자산형성 이유로 북향민 보호종료 못한다\"…시행령 개정",
+   "link": "https://www.yna.co.kr/view/AKR20261229152500504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798530836,
+   "menus": [
+    "society"
+   ]
+  },
+  {
+   "title": "Why a defector-activist risked punishment to help North Korean POWs in Ukraine",
+   "link": "https://www.nknews.org/2026/12/why-a-defector-activist-risked-punishment-to-help-north-korean-pows-in-ukraine/",
+   "source": "NK News",
+   "lang": "en",
+   "published": 1798530657,
+   "menus": [
+    "society"
+   ]
+  },
+  {
+   "title": "North Korean newspaper attracts few readers even after Seoul eases restrictions",
+   "link": "https://www.nknews.org/2026/12/north-korean-newspaper-attracts-few-readers-even-after-seoul-eases-restrictions/",
+   "source": "NK News",
+   "lang": "en",
+   "published": 1798530454,
+   "menus": []
   },
   {
    "title": "[이상용 칼럼] 우리가 입는 옷과 식탁 위 수산물…그 뒤 숨은 강제노동",
@@ -3991,52 +4037,6 @@
     "politics"
    ],
    "title_ko": "시진핑, 김정은 국빈 방중 초청",
-   "summary_ko": ""
-  },
-  {
-   "title": "North Korean legislators break tradition, move major meetings into same month",
-   "link": "https://www.nknews.org/2026/11/north-korean-legislators-break-tradition-move-major-meetings-into-same-month/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1796029655,
-   "menus": [
-    "politics"
-   ],
-   "title_ko": "北 최고인민회의, 관례 깨고 주요 회의 같은 달로 옮겨",
-   "summary_ko": ""
-  },
-  {
-   "title": "Kim Jong Un visits missile school, watches drone demo on aviation holiday",
-   "link": "https://www.nknews.org/2026/11/kim-jong-un-visits-missile-school-watches-drone-demo-on-aviation-holiday/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1796010608,
-   "menus": [
-    "politics"
-   ],
-   "title_ko": "김정은, 항공절에 미사일 학교 방문해 무인기 시연 참관",
-   "summary_ko": ""
-  },
-  {
-   "title": "How a family’s three-generation saga encapsulates the tragedy of Korean division",
-   "link": "https://www.nknews.org/2026/11/how-a-familys-three-generation-saga-encapsulates-the-tragedy-of-korean-division/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1796004841,
-   "menus": [],
-   "title_ko": "3대에 걸친 한 가족 이야기에 담긴 분단의 비극",
-   "summary_ko": ""
-  },
-  {
-   "title": "Kim Jong Un to visit China ‘soon’ at Xi’s invitation",
-   "link": "https://www.nknews.org/2026/11/china-orders-yalu-river-traffic-ban-amid-signs-of-possible-kim-jong-un-visit/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1795997405,
-   "menus": [
-    "politics"
-   ],
-   "title_ko": "김정은, 시진핑 초청으로 '곧' 방중",
    "summary_ko": ""
   }
  ]

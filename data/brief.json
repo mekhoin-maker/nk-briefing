@@ -3,8 +3,8 @@
  "manual": false,
  "mode": "claude",
  "date": "12월 29일 아침 브리핑",
- "generated": 1798529261,
- "based_on": 22,
+ "generated": 1798534938,
+ "based_on": 24,
  "lines": [
   "김정은 위원장이 헌법절 기념의식에서 간부들과 헌법 수호를 결의했다 (통일뉴스·연합뉴스·NK News)",
   "통일부는 북한 최고인민회의가 이번 주 열려 예산·법 개정을 다룰 것으로 봤다 (연합뉴스)",
@@ -13,34 +13,34 @@
  "keywords": [
   {
    "word": "김정은",
-   "count": 4
+   "count": 3
   },
   {
-   "word": "중국",
-   "count": 2
+   "word": "남북관계",
+   "count": 3
+  },
+  {
+   "word": "탈북·북향민",
+   "count": 3
   },
   {
    "word": "미국",
    "count": 2
   },
   {
-   "word": "남북관계",
-   "count": 2
-  },
-  {
-   "word": "무역",
-   "count": 2
-  },
-  {
-   "word": "건강·보건",
-   "count": 2
-  },
-  {
-   "word": "IT·통신",
-   "count": 2
+   "word": "노동당",
+   "count": 1
   },
   {
    "word": "핵",
+   "count": 1
+  },
+  {
+   "word": "중국",
+   "count": 1
+  },
+  {
+   "word": "무역",
    "count": 1
   },
   {

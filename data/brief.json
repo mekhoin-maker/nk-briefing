@@ -3,7 +3,7 @@
  "manual": false,
  "mode": "claude",
  "date": "12월 29일 아침 브리핑",
- "generated": 1798538287,
+ "generated": 1798541858,
  "based_on": 24,
  "lines": [
   "김정은 위원장이 헌법절 기념의식에서 간부들과 헌법 수호를 결의했다 (통일뉴스·연합뉴스·NK News)",
@@ -12,12 +12,8 @@
  ],
  "keywords": [
   {
-   "word": "미국",
-   "count": 3
-  },
-  {
    "word": "남북관계",
-   "count": 3
+   "count": 4
   },
   {
    "word": "탈북·북향민",
@@ -25,6 +21,10 @@
   },
   {
    "word": "김정은",
+   "count": 2
+  },
+  {
+   "word": "미국",
    "count": 2
   },
   {

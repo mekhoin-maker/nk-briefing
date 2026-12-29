@@ -1,5 +1,5 @@
 {
- "updated": 1798538287,
+ "updated": 1798541858,
  "items": [
   {
    "title": "김정은, 마흐무드 압바스 팔레스타인 대통령에게 꽃바구니 받아",
@@ -7,6 +7,16 @@
    "source": "통일뉴스",
    "lang": "ko",
    "published": 1798558794,
+   "menus": [
+    "politics"
+   ]
+  },
+  {
+   "title": "홍익표 \"남북교류, 당분간 민간이 앞장서야…정부는 후방지원\"",
+   "link": "https://www.yna.co.kr/view/AKR20261229172700504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798538315,
    "menus": [
     "politics"
    ]
@@ -4021,18 +4031,6 @@
     "society"
    ],
    "title_ko": "북한 새 미래 공상 만화영화, 아이들에게 유교적 주제 담아",
-   "summary_ko": ""
-  },
-  {
-   "title": "Kim Jong Un arrives in Beijing by train for state visit",
-   "link": "https://www.nknews.org/2026/12/kim-jong-un-departs-north-korea-by-train-for-state-visit-to-china/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1796075951,
-   "menus": [
-    "politics"
-   ],
-   "title_ko": "김정은, 국빈 방문차 열차로 베이징 도착",
    "summary_ko": ""
   }
  ]

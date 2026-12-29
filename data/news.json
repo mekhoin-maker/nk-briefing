@@ -1,6 +1,34 @@
 {
- "updated": 1798580971,
+ "updated": 1798584191,
  "items": [
+  {
+   "title": "Pyongyang rushes to pick 950 workers for China",
+   "link": "https://www.dailynk.com/english/pyongyang-workers-to-china-unmarried-women/",
+   "source": "Daily NK (English)",
+   "lang": "en",
+   "published": 1798583751,
+   "menus": []
+  },
+  {
+   "title": "김정은 \"美 적대정책 철회시 못지낼 것 없어…韓은 철저히 배척\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230013900504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798581986,
+   "menus": [
+    "politics"
+   ]
+  },
+  {
+   "title": "[속보] 김정은 \"새 전략미사일 부대, 내년 1월 이동ICBM 전투태세 진입\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230013400504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798581296,
+   "menus": [
+    "politics"
+   ]
+  },
   {
    "title": "[속보] 김정은 \"북중관계 발전, 국가대외정책 제1의 전략적 과업\"",
    "link": "https://www.yna.co.kr/view/AKR20261230012000504",
@@ -3996,40 +4024,6 @@
     "politics"
    ],
    "title_ko": "김정은, 시진핑과 차담…중앙당교·톈진 방문",
-   "summary_ko": ""
-  },
-  {
-   "title": "Putin unlikely to worry about North Korea’s apparent pivot to China: Expert",
-   "link": "https://www.nknews.org/2026/12/putin-unlikely-to-worry-about-north-koreas-apparent-pivot-to-china-expert/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1796196769,
-   "menus": [
-    "politics"
-   ],
-   "title_ko": "전문가 \"푸틴, 북한의 중국 쪽 선회 크게 걱정 안 할 듯\"",
-   "summary_ko": ""
-  },
-  {
-   "title": "By rolling out red carpet for Kim, China is positioning itself as world’s mediator",
-   "link": "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin",
-   "source": "The Guardian",
-   "lang": "en",
-   "published": 1796192932,
-   "menus": [
-    "politics"
-   ],
-   "title_ko": "김정은에 레드카펫 깐 중국, 세계의 중재자 자처",
-   "summary_ko": ""
-  },
-  {
-   "title": "North Korean mine found washed ashore on South Korean border island",
-   "link": "https://www.nknews.org/2026/12/north-korean-mine-found-washed-ashore-on-south-korean-border-island/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1796187355,
-   "menus": [],
-   "title_ko": "접경 섬 해안서 북한 지뢰 발견",
    "summary_ko": ""
   }
  ]

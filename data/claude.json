@@ -1,12 +1,12 @@
 {
  "_설명": "Claude가 매일 작성하는 브리핑과 영문 기사 번역입니다. 직접 고치지 않아도 됩니다.",
  "brief": {
-  "date": "12월 30일 아침 브리핑",
-  "generated": 1798584089,
+  "date": "12월 31일 아침 브리핑",
+  "generated": 1798670480,
   "lines": [
-   "북한이 최고인민회의를 열었고 김정은 위원장이 시정연설에서 한국 배척 입장을 밝혔다 (연합뉴스)",
-   "김정은 위원장이 미국의 쿠바 공격을 비난하며 트럼프와의 관계는 좋다고 언급했다 (NK News)",
-   "정부가 취업·자산형성을 이유로 북향민 보호를 종료할 수 없도록 시행령을 고쳤다 (연합뉴스)"
+   "김정은 위원장이 푸틴 대통령에게 축전을 보내 러시아 지원 의지를 거듭 밝혔다 (연합뉴스·통일뉴스)",
+   "북한 국무위원회 부위원장에 주창일이 선출되고 박정천이 국무위원으로 복귀했다 (연합뉴스)",
+   "북한이 내년 국가예산의 44.3%를 경제건설에, 15.9%를 국방비에 배정했다 (연합뉴스)"
   ]
  },
  "translations": {
@@ -216,186 +216,6 @@
   },
   "https://www.nknews.org/2026/12/activists-call-for-greater-efforts-to-send-outside-info-to-north-korea/": {
    "title_ko": "활동가들 \"북한에 외부 정보 유입 노력 강화해야\"",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/seouls-new-cyber-strategy-drops-explicit-mention-of-north-korea-threat/": {
-   "title_ko": "정부 새 사이버 전략, 북한 위협 명시 빠져",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/seouls-foreign-minister-nominee-endorses-flexible-north-korea-sanctions-relief/": {
-   "title_ko": "외교장관 후보자, 유연한 대북제재 완화 지지",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/north-korea-conducts-second-apparent-missile-test-in-two-days-south-korea-says/": {
-   "title_ko": "합참 \"北, 이틀 새 두 번째 미사일 시험\"",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/us-south-korea-eye-bigger-seoul-role-in-nuclear-deterrence-of-north-korea/": {
-   "title_ko": "한미, '대북 핵억제'에서 한국 역할 확대 검토",
-   "summary_ko": ""
-  },
-  "https://www.nkleadershipwatch.org/2026/12/09/no-watching-the-motherland-with-you/": {
-   "title_ko": "'그대 없이는 조국도 없다'를 다시 보며",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/us-north-korea-talks-remain-possible-despite-gaps-seouls-spy-chief-nominee/": {
-   "title_ko": "국정원장 후보자 \"이견 있어도 북미대화 가능성 남아\"",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/how-north-korea-and-china-told-different-stories-about-kim-jong-uns-state-visit/": {
-   "title_ko": "김정은 국빈 방중, 북한과 중국은 어떻게 다르게 전했나",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/top-seoul-security-official-heads-to-us-to-discuss-north-korea-alliance-issues/": {
-   "title_ko": "안보실장, 북한·동맹 현안 협의차 방미",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/north-korea-fires-projectile-toward-east-sea-south-korean-military/": {
-   "title_ko": "합참 \"北, 단거리 탄도미사일 '여러 발' 해상 발사\"",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/logan-rolleigh-on-how-the-ukraine-war-is-reshaping-north-koreas-military/": {
-   "title_ko": "우크라이나 전쟁은 북한군을 어떻게 바꾸고 있나 (로건 롤리)",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/seouls-foreign-minister-nominee-voices-support-for-un-sanctions-on-north-korea/": {
-   "title_ko": "외교장관 후보자, 유엔 대북제재 지지 표명",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/north-korea-turns-to-smartphone-donation-app-to-crowdfund-warships/": {
-   "title_ko": "북한, 스마트폰 기부 앱으로 군함 건조 자금 모금",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/north-korea-airs-new-episodes-of-popular-cartoon-for-first-time-in-14-years/": {
-   "title_ko": "북한, 인기 만화영화 새 편 14년 만에 방영",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/kim-jong-uns-state-visit-to-china-wasnt-a-bid-to-revive-trump-talks/": {
-   "title_ko": "김정은 방중, 트럼프와의 대화 재개 노린 것 아니었다",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/what-slack-chats-reveal-about-the-secret-lives-of-north-korean-it-scammers/": {
-   "title_ko": "슬랙 대화로 본 北 IT 사기꾼들의 은밀한 생활",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/us-has-lifted-most-restrictions-on-sharing-north-korea-intel-seoul-says/": {
-   "title_ko": "정부 \"미국, 대북 정보 공유 제한 대부분 해제\"",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/gallery/how-china-pulled-out-all-the-stops-for-kim-jong-uns-state-visit-in-photos/": {
-   "title_ko": "사진으로 본 중국의 김정은 국빈 방문 '총력 환대'",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/kim-jong-un-has-child-younger-than-his-daughter-seouls-spy-agency-assesses/": {
-   "title_ko": "국정원 \"김정은, 주애보다 어린 자녀 있어\"",
-   "summary_ko": ""
-  },
-  "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un": {
-   "title_ko": "북한, 주민들에 군함 건조 모금 호소",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/seoul-recovers-214-sets-of-korean-war-remains-without-north-korean-participation/": {
-   "title_ko": "북한 참여 없이 6·25 전사자 유해 214구 수습",
-   "summary_ko": ""
-  },
-  "https://www.scmp.com/opinion/comment/article/3376857/kims-visit-shows-china-remains-north-koreas-most-important-partner": {
-   "title_ko": "김정은 방중, 중국이 여전히 북한의 최대 파트너임을 보여줘",
-   "summary_ko": ""
-  },
-  "https://www.scmp.com/opinion/china-opinion/article/3376775/china-has-little-lose-and-much-gain-if-it-connects-kim-and-trump": {
-   "title_ko": "중국, 김정은-트럼프 연결하면 잃을 것 적고 얻을 것 많아",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/why-china-would-welcome-trump-kim-talks-but-only-on-its-own-terms/": {
-   "title_ko": "중국이 북미 대화를 반기는 이유, 단 자기 조건에서만",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/seoul-court-reduces-yoons-jail-sentence-to-23-years-over-north-korea-drone-plot/": {
-   "title_ko": "법원, '대북 무인기' 사건 윤석열 형량 23년으로 감형",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/construction-on-north-korean-nuclear-submarines-hull-in-final-stage-seoul/": {
-   "title_ko": "정부 \"北 핵잠수함 선체 건조 '마무리 단계'\"",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/seoul-triples-budget-for-inter-korean-projects-slashes-funds-for-human-rights/": {
-   "title_ko": "정부, 남북협력 예산 3배 늘리고 인권 예산은 대폭 삭감",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/us-rok-set-up-cell-to-keep-china-and-russia-out-of-a-war-with-north-korea/": {
-   "title_ko": "한미, 북한과 전쟁 시 중러 개입 막을 전담 '셀' 설치",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/kim-jong-uns-state-visit-to-china-and-the-future-of-north-korea-china-ties/": {
-   "title_ko": "김정은 국빈 방중과 북중 관계의 앞날",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/new-north-korean-envoy-formally-takes-up-post-in-nigeria/": {
-   "title_ko": "신임 주나이지리아 북한 대사 공식 부임",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/kim-jong-un-returns-to-north-korea-after-four-day-state-visit-to-china/": {
-   "title_ko": "김정은, 나흘간 중국 국빈 방문 마치고 귀국",
-   "summary_ko": ""
-  },
-  "https://www.38north.org/2026/12/north-korea-warms-up-to-china-but-broader-foreign-policy-alignment-remains-unclear/": {
-   "title_ko": "북한, 중국과 가까워졌지만 대외정책 전반의 보조는 불분명",
-   "summary_ko": ""
-  },
-  "https://www.theguardian.com/commentisfree/2026/dec/03/the-guardian-view-on-china-and-north-korea-a-crowded-relationship-benefits-kim-jong-un": {
-   "title_ko": "가디언 사설: 붐비는 북중 관계, 득 보는 건 김정은",
-   "summary_ko": ""
-  },
-  "https://www.38north.org/2026/12/bridging-friendship-and-friction-the-strategic-complexities-of-north-korea-china-relations/": {
-   "title_ko": "우호와 마찰 사이: 북중 관계의 전략적 복잡성",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/cambodia-seized-three-ships-for-carrying-north-korean-cargo-us-says/": {
-   "title_ko": "미국 \"캄보디아, 북한 화물 실은 선박 3척 압류\"",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/why-kim-jong-un-ended-his-china-trip-by-touring-the-port-city-of-tianjin/": {
-   "title_ko": "김정은은 왜 방중 마지막 일정으로 톈진을 찾았나",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/north-korea-wins-unesco-listing-for-taekwondo-without-the-south/": {
-   "title_ko": "북한, 남한 없이 태권도 유네스코 등재",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/seoul-passes-record-55b-defense-budget-amid-north-korea-threats-opcon-push/": {
-   "title_ko": "북 위협·전작권 추진 속 국방예산 550억 달러 사상 최대",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/top-north-korean-official-heads-to-russia-as-kim-jong-un-visits-china/": {
-   "title_ko": "김정은 방중 중 北 고위 인사는 러시아행",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/victims-of-hamas-hezbollah-attacks-sue-north-korea-for-alleged-military-support/": {
-   "title_ko": "하마스·헤즈볼라 공격 피해자들, 군사지원 혐의로 북한 상대 소송",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/whos-who-in-kim-jong-uns-entourage-for-his-first-state-visit-to-china/": {
-   "title_ko": "김정은 첫 국빈 방중 수행단은 누구인가",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/north-korean-wage-hike-driving-elevated-rice-prices-won-devaluation-study/": {
-   "title_ko": "연구 \"北 임금 인상이 쌀값 상승·원화 가치 하락 불러\"",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/kim-jong-un-talks-elevating-ties-with-chinas-xi-on-day-two-of-state-visit/": {
-   "title_ko": "김정은, 시진핑과 차담…중앙당교·톈진 방문",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/putin-unlikely-to-worry-about-north-koreas-apparent-pivot-to-china-expert/": {
-   "title_ko": "전문가 \"푸틴, 북한의 중국 쪽 선회 크게 걱정 안 할 듯\"",
-   "summary_ko": ""
-  },
-  "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin": {
-   "title_ko": "김정은에 레드카펫 깐 중국, 세계의 중재자 자처",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/north-korean-mine-found-washed-ashore-on-south-korean-border-island/": {
-   "title_ko": "접경 섬 해안서 북한 지뢰 발견",
    "summary_ko": ""
   },
   "https://www.dailynk.com/english/kim-chaek-university-researchers-factory-assignments/": {
@@ -608,6 +428,38 @@
   },
   "https://www.dailynk.com/english/north-korea-market-bribes-vendors-police-cost/": {
    "title_ko": "북한 시장에서 뇌물은 장사 비용의 일부",
+   "summary_ko": ""
+  },
+  "https://www.dailynk.com/english/sinuiju-chinese-sports-gear-crackdown/": {
+   "title_ko": "북한 도시, 중국산 운동용품 단속",
+   "summary_ko": ""
+  },
+  "https://www.dailynk.com/english/taean-electrical-plant-rewards-cars-food-days-off/": {
+   "title_ko": "승용차·설탕·휴가…북한, 모범 공장에 포상",
+   "summary_ko": ""
+  },
+  "https://www.dailynk.com/english/north-korea-mobile-phones-no-signal-pochon-villages/": {
+   "title_ko": "북한 산골 마을, 휴대전화는 있지만 신호 안 잡혀",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/under-the-radar-how-quiet-changes-shaped-north-koreas-direction-in-2026/": {
+   "title_ko": "드러나지 않은 변화들…2026년 북한의 방향을 어떻게 바꿨나",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/north-korea-airs-trailer-for-explosive-new-action-movie-first-in-a-year/": {
+   "title_ko": "북한, 1년 만에 새 액션영화 예고편 방영",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/year-in-review-the-most-memorable-north-korea-stories-of-2026/": {
+   "title_ko": "연말 결산: 2026년 가장 기억에 남는 북한 뉴스",
+   "summary_ko": ""
+  },
+  "https://www.scmp.com/news/asia/east-asia/article/3379736/north-koreas-kim-says-he-has-good-feelings-towards-trump-state-media-reports": {
+   "title_ko": "김정은, 美 쿠바 공격 \"가장 엄중한 주권 침해\" 규탄",
+   "summary_ko": ""
+  },
+  "https://www.dailynk.com/english/pyongyang-workers-to-china-unmarried-women/": {
+   "title_ko": "평양, 중국 파견 노동자 950명 선발 서둘러",
    "summary_ko": ""
   }
  }

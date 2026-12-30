@@ -1,6 +1,32 @@
 {
- "updated": 1798614907,
+ "updated": 1798618805,
  "items": [
+  {
+   "title": "北 주창일 국무위원회 부위원장에…박정천 국무위원 재진입(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261230023351504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798618303,
+   "menus": []
+  },
+  {
+   "title": "北 강원도 기간통신망 대규모 마비…10여 개 시·군서 약 9시간 불통",
+   "link": "https://www.dailynk.com/20261230-4/",
+   "source": "데일리NK",
+   "lang": "ko",
+   "published": 1798617580,
+   "menus": []
+  },
+  {
+   "title": "쿠바 공습 뒤 우군 결집한 트럼프…\"미주대륙서 공산주의 축출\"(종합2보)",
+   "link": "https://www.yna.co.kr/view/AKR20261230062552071",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798615241,
+   "menus": [
+    "politics"
+   ]
+  },
   {
    "title": "[북한정론] 김정은의 이어 달리기",
    "link": "https://www.dailynk.com/%eb%b6%81%ed%95%9c%ec%a0%95%eb%a1%a0-%ea%b9%80%ec%a0%95%ec%9d%80%ec%9d%98-%ec%9d%b4%ec%96%b4-%eb%8b%ac%eb%a6%ac%ea%b8%b0/",
@@ -3926,42 +3952,6 @@
     "politics"
    ],
    "title_ko": "외교장관 후보자, 유엔 대북제재 지지 표명",
-   "summary_ko": ""
-  },
-  {
-   "title": "North Korea turns to smartphone donation app to crowdfund warships",
-   "link": "https://www.nknews.org/2026/12/north-korea-turns-to-smartphone-donation-app-to-crowdfund-warships/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1796720789,
-   "menus": [
-    "society"
-   ],
-   "title_ko": "북한, 스마트폰 기부 앱으로 군함 건조 자금 모금",
-   "summary_ko": ""
-  },
-  {
-   "title": "North Korea airs new episodes of popular cartoon for first time in 14 years",
-   "link": "https://www.nknews.org/2026/12/north-korea-airs-new-episodes-of-popular-cartoon-for-first-time-in-14-years/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1796716299,
-   "menus": [
-    "society"
-   ],
-   "title_ko": "북한, 인기 만화영화 새 편 14년 만에 방영",
-   "summary_ko": ""
-  },
-  {
-   "title": "Kim Jong Un’s state visit to China wasn’t a bid to revive Trump talks",
-   "link": "https://www.nknews.org/2026/12/kim-jong-uns-state-visit-to-china-wasnt-a-bid-to-revive-trump-talks/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1796711313,
-   "menus": [
-    "politics"
-   ],
-   "title_ko": "김정은 방중, 트럼프와의 대화 재개 노린 것 아니었다",
    "summary_ko": ""
   }
  ]

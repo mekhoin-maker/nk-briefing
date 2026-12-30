@@ -1,6 +1,63 @@
 {
- "updated": 1798592878,
+ "updated": 1798596418,
  "items": [
+  {
+   "title": "Year in review: The most memorable North Korea stories of 2026",
+   "link": "https://www.nknews.org/2026/12/year-in-review-the-most-memorable-north-korea-stories-of-2026/",
+   "source": "NK News",
+   "lang": "en",
+   "published": 1798596036,
+   "menus": []
+  },
+  {
+   "title": "北, 대남 적대 재확인…'국경요새화' 위협에 MDL 충돌우려↑",
+   "link": "https://www.yna.co.kr/view/AKR20261230075000504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798595709,
+   "menus": [
+    "politics"
+   ]
+  },
+  {
+   "title": "트럼프, 쿠바·베네수 작전 설명 도중 \"화염과 분노\" 언급",
+   "link": "https://www.yna.co.kr/view/AKR20261230062500071",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798594090,
+   "menus": [
+    "politics"
+   ]
+  },
+  {
+   "title": "[북한날씨] 전 지역 맑다가 오후부터 구름 많음",
+   "link": "https://www.yna.co.kr/view/AKR20261230064100504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798593777,
+   "menus": []
+  },
+  {
+   "title": "'험악한 시대'라는 김정은 정세인식…핵보유·중러와 밀착 선택",
+   "link": "https://www.yna.co.kr/view/AKR20261230049000504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798593341,
+   "menus": [
+    "politics"
+   ]
+  },
+  {
+   "title": "北, 내년 경제건설에 국가예산 44.3% 투입…국방비 비중 15.9%",
+   "link": "https://www.yna.co.kr/view/AKR20261230049300504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798592686,
+   "menus": [
+    "politics",
+    "economy"
+   ]
+  },
   {
    "title": "김정은 \"아직도 트럼프에 좋은 감정…ICBM 부대 내달 새로 가동\"(종합)",
    "link": "https://www.yna.co.kr/view/AKR20261230013951504",
@@ -3941,75 +3998,6 @@
     "analysis"
    ],
    "title_ko": "북한, 중국과 가까워졌지만 대외정책 전반의 보조는 불분명",
-   "summary_ko": ""
-  },
-  {
-   "title": "The Guardian view on China and North Korea: a crowded relationship benefits Kim Jong-un | Editorial",
-   "link": "https://www.theguardian.com/commentisfree/2026/dec/03/the-guardian-view-on-china-and-north-korea-a-crowded-relationship-benefits-kim-jong-un",
-   "source": "The Guardian",
-   "lang": "en",
-   "published": 1796324051,
-   "menus": [
-    "politics"
-   ],
-   "title_ko": "가디언 사설: 붐비는 북중 관계, 득 보는 건 김정은",
-   "summary_ko": ""
-  },
-  {
-   "title": "Bridging Friendship and Friction: The Strategic Complexities of North Korea-China Relations",
-   "link": "https://www.38north.org/2026/12/bridging-friendship-and-friction-the-strategic-complexities-of-north-korea-china-relations/",
-   "source": "38 North",
-   "lang": "en",
-   "published": 1796313882,
-   "menus": [
-    "analysis",
-    "politics"
-   ],
-   "title_ko": "우호와 마찰 사이: 북중 관계의 전략적 복잡성",
-   "summary_ko": ""
-  },
-  {
-   "title": "Cambodia seized three ships for carrying North Korean cargo, US says",
-   "link": "https://www.nknews.org/2026/12/cambodia-seized-three-ships-for-carrying-north-korean-cargo-us-says/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1796293503,
-   "menus": [],
-   "title_ko": "미국 \"캄보디아, 북한 화물 실은 선박 3척 압류\"",
-   "summary_ko": ""
-  },
-  {
-   "title": "Why Kim Jong Un ended his China trip by touring the port city of Tianjin",
-   "link": "https://www.nknews.org/2026/12/why-kim-jong-un-ended-his-china-trip-by-touring-the-port-city-of-tianjin/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1796293181,
-   "menus": [
-    "politics"
-   ],
-   "title_ko": "김정은은 왜 방중 마지막 일정으로 톈진을 찾았나",
-   "summary_ko": ""
-  },
-  {
-   "title": "North Korea wins UNESCO listing for taekwondo, without the South",
-   "link": "https://www.nknews.org/2026/12/north-korea-wins-unesco-listing-for-taekwondo-without-the-south/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1796283207,
-   "menus": [],
-   "title_ko": "북한, 남한 없이 태권도 유네스코 등재",
-   "summary_ko": ""
-  },
-  {
-   "title": "Seoul passes record $55B defense budget amid North Korea threats, OPCON push",
-   "link": "https://www.nknews.org/2026/12/seoul-passes-record-55b-defense-budget-amid-north-korea-threats-opcon-push/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1796282952,
-   "menus": [
-    "politics"
-   ],
-   "title_ko": "북 위협·전작권 추진 속 국방예산 550억 달러 사상 최대",
    "summary_ko": ""
   }
  ]

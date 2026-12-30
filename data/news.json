@@ -1,6 +1,40 @@
 {
- "updated": 1798667295,
+ "updated": 1798670870,
  "items": [
+  {
+   "title": "北, 오늘밤 평양 김일성광장서 새해맞이 경축야회·축포 발사",
+   "link": "https://www.yna.co.kr/view/AKR20261231018300504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798670409,
+   "menus": []
+  },
+  {
+   "title": "North Korea’s female soldiers go without sanitary pads",
+   "link": "https://www.dailynk.com/english/north-korea-female-soldiers-sanitary-pads-shortage/",
+   "source": "Daily NK (English)",
+   "lang": "en",
+   "published": 1798669487,
+   "menus": []
+  },
+  {
+   "title": "\"쿠바 장기화시 美동맹국 부담↑…북미회담이 출구 전략 될수도\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230174500504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798668002,
+   "menus": [
+    "politics"
+   ]
+  },
+  {
+   "title": "[북한날씨] 대체로 흐리고 곳곳에 눈·비",
+   "link": "https://www.yna.co.kr/view/AKR20261231010900504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798666982,
+   "menus": []
+  },
   {
    "title": "김정은, 푸틴에 축전…\"가능한 모든 지원 제공 결심 확고부동\"",
    "link": "https://www.yna.co.kr/view/AKR20261231010500504",
@@ -3891,53 +3925,6 @@
     "society"
    ],
    "title_ko": "국정원장 후보자 \"북한은 위협이자 대화 상대\"",
-   "summary_ko": ""
-  },
-  {
-   "title": "Kim Yo Jong blasts US-ROK nuclear talks, reaffirms North Korea’s nuclear status",
-   "link": "https://www.nknews.org/2026/12/kim-yo-jong-blasts-us-rok-nuclear-talks-reaffirms-north-koreas-nuclear-status/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1796962835,
-   "menus": [
-    "politics"
-   ],
-   "title_ko": "김여정, 한미 핵 협의 비난하며 핵보유국 지위 재확인",
-   "summary_ko": ""
-  },
-  {
-   "title": "North Korea’s Conventional Weapons Modernization: Implications for Its Nuclear Posture",
-   "link": "https://www.38north.org/2026/12/north-koreas-conventional-weapons-modernization-implications-for-its-nuclear-posture/",
-   "source": "38 North",
-   "lang": "en",
-   "published": 1796930387,
-   "menus": [
-    "analysis",
-    "politics"
-   ],
-   "title_ko": "북한 재래식 무기 현대화가 핵태세에 갖는 함의",
-   "summary_ko": ""
-  },
-  {
-   "title": "North Korea fires ballistic missiles for second straight day: Seoul",
-   "link": "https://www.scmp.com/news/asia/east-asia/article/3377595/north-korea-fires-ballistic-missiles-second-straight-day-seoul",
-   "source": "South China Morning Post",
-   "lang": "en",
-   "published": 1796894842,
-   "menus": [
-    "politics"
-   ],
-   "title_ko": "합참 \"北, 이틀 연속 탄도미사일 발사\"",
-   "summary_ko": ""
-  },
-  {
-   "title": "Activists call for greater efforts to send outside info to North Korea",
-   "link": "https://www.nknews.org/2026/12/activists-call-for-greater-efforts-to-send-outside-info-to-north-korea/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1796894095,
-   "menus": [],
-   "title_ko": "활동가들 \"북한에 외부 정보 유입 노력 강화해야\"",
    "summary_ko": ""
   }
  ]

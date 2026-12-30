@@ -1,6 +1,16 @@
 {
- "updated": 1798587832,
+ "updated": 1798592878,
  "items": [
+  {
+   "title": "김정은 \"아직도 트럼프에 좋은 감정…ICBM 부대 내달 새로 가동\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261230013951504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798589829,
+   "menus": [
+    "politics"
+   ]
+  },
   {
    "title": "北 주창일 국무위원회 부위원장에…박정천 국무위원 재진입",
    "link": "https://www.yna.co.kr/view/AKR20261230023300504",
@@ -4000,18 +4010,6 @@
     "politics"
    ],
    "title_ko": "북 위협·전작권 추진 속 국방예산 550억 달러 사상 최대",
-   "summary_ko": ""
-  },
-  {
-   "title": "Top North Korean official heads to Russia as Kim Jong Un visits China",
-   "link": "https://www.nknews.org/2026/12/top-north-korean-official-heads-to-russia-as-kim-jong-un-visits-china/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1796278828,
-   "menus": [
-    "politics"
-   ],
-   "title_ko": "김정은 방중 중 北 고위 인사는 러시아행",
    "summary_ko": ""
   }
  ]

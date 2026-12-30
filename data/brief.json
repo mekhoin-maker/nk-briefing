@@ -3,8 +3,8 @@
  "manual": false,
  "mode": "claude",
  "date": "12월 30일 아침 브리핑",
- "generated": 1798663865,
- "based_on": 46,
+ "generated": 1798667295,
+ "based_on": 45,
  "lines": [
   "북한이 최고인민회의를 열었고 김정은 위원장이 시정연설에서 한국 배척 입장을 밝혔다 (연합뉴스)",
   "김정은 위원장이 미국의 쿠바 공격을 비난하며 트럼프와의 관계는 좋다고 언급했다 (NK News)",
@@ -13,22 +13,18 @@
  "keywords": [
   {
    "word": "김정은",
-   "count": 19
+   "count": 18
   },
   {
    "word": "미국",
-   "count": 13
+   "count": 14
   },
   {
    "word": "남북관계",
    "count": 8
   },
   {
-   "word": "중국",
-   "count": 4
-  },
-  {
-   "word": "국경",
+   "word": "러시아",
    "count": 4
   },
   {
@@ -36,12 +32,16 @@
    "count": 3
   },
   {
-   "word": "러시아",
+   "word": "중국",
+   "count": 3
+  },
+  {
+   "word": "국경",
    "count": 3
   },
   {
    "word": "핵",
-   "count": 1
+   "count": 2
   },
   {
    "word": "군사",

@@ -1,6 +1,36 @@
 {
- "updated": 1798663865,
+ "updated": 1798667295,
  "items": [
+  {
+   "title": "김정은, 푸틴에 축전…\"가능한 모든 지원 제공 결심 확고부동\"",
+   "link": "https://www.yna.co.kr/view/AKR20261231010500504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798666540,
+   "menus": [
+    "politics"
+   ]
+  },
+  {
+   "title": "\"김정은, 트럼프와 대화 여지…美 쿠바공격에 핵보유 의지 강화\"",
+   "link": "https://www.yna.co.kr/view/AKR20261231006000071",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798666179,
+   "menus": [
+    "politics"
+   ]
+  },
+  {
+   "title": "김정은의 까다로운 '북미대화 밥상'…트럼프 합석여부 거래 주목",
+   "link": "https://www.yna.co.kr/view/AKR20261231006400071",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798666141,
+   "menus": [
+    "politics"
+   ]
+  },
   {
    "title": "North Korean city cracks down on Chinese sports gear",
    "link": "https://www.dailynk.com/english/sinuiju-chinese-sports-gear-crackdown/",
@@ -3892,41 +3922,6 @@
    "published": 1796894095,
    "menus": [],
    "title_ko": "활동가들 \"북한에 외부 정보 유입 노력 강화해야\"",
-   "summary_ko": ""
-  },
-  {
-   "title": "Seoul’s new cyber strategy drops explicit mention of North Korea threat",
-   "link": "https://www.nknews.org/2026/12/seouls-new-cyber-strategy-drops-explicit-mention-of-north-korea-threat/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1796893119,
-   "menus": [],
-   "title_ko": "정부 새 사이버 전략, 북한 위협 명시 빠져",
-   "summary_ko": ""
-  },
-  {
-   "title": "Seoul’s foreign minister nominee endorses flexible North Korea sanctions relief",
-   "link": "https://www.nknews.org/2026/12/seouls-foreign-minister-nominee-endorses-flexible-north-korea-sanctions-relief/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1796892291,
-   "menus": [
-    "economy",
-    "politics"
-   ],
-   "title_ko": "외교장관 후보자, 유연한 대북제재 완화 지지",
-   "summary_ko": ""
-  },
-  {
-   "title": "North Korea conducts second missile test in two days, South Korea says",
-   "link": "https://www.nknews.org/2026/12/north-korea-conducts-second-apparent-missile-test-in-two-days-south-korea-says/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1796887784,
-   "menus": [
-    "politics"
-   ],
-   "title_ko": "합참 \"北, 이틀 새 두 번째 미사일 시험\"",
    "summary_ko": ""
   }
  ]

@@ -1,6 +1,54 @@
 {
- "updated": 1798610288,
+ "updated": 1798614907,
  "items": [
+  {
+   "title": "[북한정론] 김정은의 이어 달리기",
+   "link": "https://www.dailynk.com/%eb%b6%81%ed%95%9c%ec%a0%95%eb%a1%a0-%ea%b9%80%ec%a0%95%ec%9d%80%ec%9d%98-%ec%9d%b4%ec%96%b4-%eb%8b%ac%eb%a6%ac%ea%b8%b0/",
+   "source": "데일리NK",
+   "lang": "ko",
+   "published": 1798613502,
+   "menus": [
+    "politics"
+   ]
+  },
+  {
+   "title": "국민 65% \"北, 내년 미국이나 한국과 대화 재개 추진할 것\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230132400504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798613183,
+   "menus": []
+  },
+  {
+   "title": "김정은 \"트럼프에 아직 좋은 감정…韓 철저한 무시가 절대원칙\"(종합2보)",
+   "link": "https://www.yna.co.kr/view/AKR20261230013952504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798612757,
+   "menus": [
+    "politics"
+   ]
+  },
+  {
+   "title": "김정은, 트럼프에 손짓하며 美에 공 넘겨…북미회담 가능할까(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261230073551504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798611137,
+   "menus": [
+    "politics"
+   ]
+  },
+  {
+   "title": "설맞이 공연 동원된 北 학생들…추위 견디랴 땔감 마련하랴 ‘이중고’",
+   "link": "https://www.dailynk.com/20261230-3/",
+   "source": "데일리NK",
+   "lang": "ko",
+   "published": 1798608502,
+   "menus": [
+    "society"
+   ]
+  },
   {
    "title": "푸틴, 김정은에게 새해 편지 \"가장 긴밀한 공동사업 계속 진행\"",
    "link": "https://www.yna.co.kr/view/AKR20261230105600504",
@@ -3914,64 +3962,6 @@
     "politics"
    ],
    "title_ko": "김정은 방중, 트럼프와의 대화 재개 노린 것 아니었다",
-   "summary_ko": ""
-  },
-  {
-   "title": "What Slack chats reveal about the secret lives of North Korean IT scammers",
-   "link": "https://www.nknews.org/2026/12/what-slack-chats-reveal-about-the-secret-lives-of-north-korean-it-scammers/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1796706494,
-   "menus": [
-    "society"
-   ],
-   "title_ko": "슬랙 대화로 본 北 IT 사기꾼들의 은밀한 생활",
-   "summary_ko": ""
-  },
-  {
-   "title": "US has lifted most restrictions on sharing North Korea intel, Seoul says",
-   "link": "https://www.nknews.org/2026/12/us-has-lifted-most-restrictions-on-sharing-north-korea-intel-seoul-says/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1796635038,
-   "menus": [],
-   "title_ko": "정부 \"미국, 대북 정보 공유 제한 대부분 해제\"",
-   "summary_ko": ""
-  },
-  {
-   "title": "How China pulled out all the stops for Kim Jong Un’s state visit — in photos",
-   "link": "https://www.nknews.org/gallery/how-china-pulled-out-all-the-stops-for-kim-jong-uns-state-visit-in-photos/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1796629177,
-   "menus": [
-    "politics"
-   ],
-   "title_ko": "사진으로 본 중국의 김정은 국빈 방문 '총력 환대'",
-   "summary_ko": ""
-  },
-  {
-   "title": "Kim Jong Un has child younger than his daughter, Seoul’s spy agency assesses",
-   "link": "https://www.nknews.org/2026/12/kim-jong-un-has-child-younger-than-his-daughter-seouls-spy-agency-assesses/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1796628273,
-   "menus": [
-    "politics"
-   ],
-   "title_ko": "국정원 \"김정은, 주애보다 어린 자녀 있어\"",
-   "summary_ko": ""
-  },
-  {
-   "title": "North Korea calls on its citizens to crowdfund warship construction",
-   "link": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
-   "source": "The Guardian",
-   "lang": "en",
-   "published": 1796623108,
-   "menus": [
-    "society"
-   ],
-   "title_ko": "북한, 주민들에 군함 건조 모금 호소",
    "summary_ko": ""
   }
  ]

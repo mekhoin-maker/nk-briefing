@@ -1,5 +1,5 @@
 {
- "updated": 1798627999,
+ "updated": 1798631328,
  "items": [
   {
    "title": "김정은, 푸틴 새해 축하편지 받아...'양국은 여러 분야에서 적극 협력'",
@@ -7,6 +7,26 @@
    "source": "통일뉴스",
    "lang": "ko",
    "published": 1798652030,
+   "menus": [
+    "politics"
+   ]
+  },
+  {
+   "title": "러시아, 김정은 '전면 지원' 약속에 \"北과 관계발전 매우 중요\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230176200108",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798630508,
+   "menus": [
+    "politics"
+   ]
+  },
+  {
+   "title": "통일부 \"北, 대미 강경정책·트럼프 분리접근…대화여지 유지\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230174700504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798629160,
    "menus": [
     "politics"
    ]
@@ -3919,28 +3939,6 @@
     "politics"
    ],
    "title_ko": "국정원장 후보자 \"이견 있어도 북미대화 가능성 남아\"",
-   "summary_ko": ""
-  },
-  {
-   "title": "How North Korea and China told different stories about Kim Jong Un’s state visit",
-   "link": "https://www.nknews.org/2026/12/how-north-korea-and-china-told-different-stories-about-kim-jong-uns-state-visit/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1796809006,
-   "menus": [
-    "politics"
-   ],
-   "title_ko": "김정은 국빈 방중, 북한과 중국은 어떻게 다르게 전했나",
-   "summary_ko": ""
-  },
-  {
-   "title": "Top Seoul security official heads to US to discuss North Korea, alliance issues",
-   "link": "https://www.nknews.org/2026/12/top-seoul-security-official-heads-to-us-to-discuss-north-korea-alliance-issues/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1796807563,
-   "menus": [],
-   "title_ko": "안보실장, 북한·동맹 현안 협의차 방미",
    "summary_ko": ""
   }
  ]

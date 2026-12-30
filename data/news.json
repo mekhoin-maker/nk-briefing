@@ -1,6 +1,36 @@
 {
- "updated": 1798599445,
+ "updated": 1798603154,
  "items": [
+  {
+   "title": "트럼프 \"쿠바와 좋은 대화중…독재 참는 美 인내에 한계 있다\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261230062551071",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798601479,
+   "menus": [
+    "politics"
+   ]
+  },
+  {
+   "title": "北, 대남 적대 재확인…'국경요새화' 위협에 MDL 충돌우려↑(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261230075051504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798599805,
+   "menus": [
+    "politics"
+   ]
+  },
+  {
+   "title": "통일부, 김정은 연설에 \"대결기조 안타까워…평화공존 정책 견지\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230093700504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798599237,
+   "menus": [
+    "politics"
+   ]
+  },
   {
    "title": "\"北, 중국서 '중고 화물선' 취득 정황…올해만 최소 12척\"",
    "link": "https://www.yna.co.kr/view/AKR20261230091300504",
@@ -3955,41 +3985,6 @@
     "politics"
    ],
    "title_ko": "중국이 북미 대화를 반기는 이유, 단 자기 조건에서만",
-   "summary_ko": ""
-  },
-  {
-   "title": "Seoul court reduces Yoon’s jail sentence to 23 years over North Korea drone plot",
-   "link": "https://www.nknews.org/2026/12/seoul-court-reduces-yoons-jail-sentence-to-23-years-over-north-korea-drone-plot/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1796376166,
-   "menus": [],
-   "title_ko": "법원, '대북 무인기' 사건 윤석열 형량 23년으로 감형",
-   "summary_ko": ""
-  },
-  {
-   "title": "Construction on North Korean nuclear submarine’s hull in ‘final stage’: Seoul",
-   "link": "https://www.nknews.org/2026/12/construction-on-north-korean-nuclear-submarines-hull-in-final-stage-seoul/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1796375857,
-   "menus": [
-    "politics"
-   ],
-   "title_ko": "정부 \"北 핵잠수함 선체 건조 '마무리 단계'\"",
-   "summary_ko": ""
-  },
-  {
-   "title": "Seoul triples budget for inter-Korean projects, slashes funds for human rights",
-   "link": "https://www.nknews.org/2026/12/seoul-triples-budget-for-inter-korean-projects-slashes-funds-for-human-rights/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1796373604,
-   "menus": [
-    "politics",
-    "society"
-   ],
-   "title_ko": "정부, 남북협력 예산 3배 늘리고 인권 예산은 대폭 삭감",
    "summary_ko": ""
   }
  ]

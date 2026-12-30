@@ -1,5 +1,5 @@
 {
- "updated": 1798639546,
+ "updated": 1798642685,
  "items": [
   {
    "title": "김정은, 푸틴 새해 축하편지 받아...'양국은 여러 분야에서 적극 협력'",
@@ -10,6 +10,14 @@
    "menus": [
     "politics"
    ]
+  },
+  {
+   "title": "North Korea’s mountain villages have phones but no signal",
+   "link": "https://www.dailynk.com/english/north-korea-mobile-phones-no-signal-pochon-villages/",
+   "source": "Daily NK (English)",
+   "lang": "en",
+   "published": 1798640880,
+   "menus": []
   },
   {
    "title": "러시아, 김정은 '전면 지원' 약속에 \"北과 관계발전 매우 중요\"",
@@ -3927,18 +3935,6 @@
     "politics"
    ],
    "title_ko": "'그대 없이는 조국도 없다'를 다시 보며",
-   "summary_ko": ""
-  },
-  {
-   "title": "US-North Korea talks remain possible despite gaps: Seoul’s spy chief nominee",
-   "link": "https://www.nknews.org/2026/12/us-north-korea-talks-remain-possible-despite-gaps-seouls-spy-chief-nominee/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1796812371,
-   "menus": [
-    "politics"
-   ],
-   "title_ko": "국정원장 후보자 \"이견 있어도 북미대화 가능성 남아\"",
    "summary_ko": ""
   }
  ]

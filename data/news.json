@@ -1,5 +1,5 @@
 {
- "updated": 1798729075,
+ "updated": 1798732467,
  "items": [
   {
    "title": "김정은, 푸틴 대통령에게 축전 보내...'조로관계 발전 공고히'",
@@ -7,6 +7,16 @@
    "source": "통일뉴스",
    "lang": "ko",
    "published": 1798747285,
+   "menus": [
+    "politics"
+   ]
+  },
+  {
+   "title": "美 \"北 완전한 비핵화에 전념…전제조건 없는 대화에 열려있어\"",
+   "link": "https://www.yna.co.kr/view/AKR20261231169500071",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798729295,
    "menus": [
     "politics"
    ]
@@ -3906,14 +3916,6 @@
    "source": "연합뉴스 북한",
    "lang": "ko",
    "published": 1797150450,
-   "menus": []
-  },
-  {
-   "title": "홍익표 \"9·19 선제복원 검토 필요…비전향장기수 송환 추진해야\"(종합)",
-   "link": "https://www.yna.co.kr/view/AKR20261213027151001",
-   "source": "연합뉴스 북한",
-   "lang": "ko",
-   "published": 1797140872,
    "menus": []
   }
  ]

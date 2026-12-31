@@ -1,5 +1,5 @@
 {
- "updated": 1798707363,
+ "updated": 1798710967,
  "items": [
   {
    "title": "김정은 최고사령관 추대 15주년 경축 무도회 개최",
@@ -7,6 +7,16 @@
    "source": "통일뉴스",
    "lang": "ko",
    "published": 1798713011,
+   "menus": [
+    "politics"
+   ]
+  },
+  {
+   "title": "4 patrol boats delivered to ROK military to defend coasts near North Korea",
+   "link": "https://www.nknews.org/2026/12/4-patrol-boats-delivered-to-rok-military-to-defend-coasts-near-north-korea/",
+   "source": "NK News",
+   "lang": "en",
+   "published": 1798710727,
    "menus": [
     "politics"
    ]
@@ -3903,17 +3913,6 @@
    "lang": "ko",
    "published": 1797131747,
    "menus": []
-  },
-  {
-   "title": "김정은, 연이틀 경제행보…식료설비공장 찾아 \"국산화비중 늘려야\"(종합)",
-   "link": "https://www.yna.co.kr/view/AKR20261213006351504",
-   "source": "연합뉴스 북한",
-   "lang": "ko",
-   "published": 1797116665,
-   "menus": [
-    "politics",
-    "economy"
-   ]
   }
  ]
 }

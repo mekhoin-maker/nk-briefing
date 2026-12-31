@@ -1,7 +1,34 @@
 {
   "_설명": "국내외 연구소 보고서·논문 목록입니다. Claude가 매일 새로 나온 것을 찾아 맨 앞에 추가합니다. date는 YYYY-MM-DD(모르면 YYYY-MM 또는 YYYY), scope는 국내/해외, topics는 메뉴 id(politics·economy·society·media·analysis)입니다.",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
+    {
+      "title": "2026 북한 군사 활동",
+      "org": "통일연구원(KINU)",
+      "scope": "국내",
+      "type": "보고서",
+      "date": "2026-12-28",
+      "link": "https://www.ajunews.com/view/20261228144148040",
+      "summary_ko": "올해 북한의 전술핵 탑재 가능 무기 발사가 지난해 10건에서 22건으로 늘었다고 집계했다. (링크: 보고서를 다룬 기사)",
+      "topics": [
+        "politics",
+        "analysis"
+      ]
+    },
+    {
+      "title": "U.S.-North Korea Relations",
+      "title_ko": "미·북 관계",
+      "org": "미 의회조사국(CRS)",
+      "scope": "해외",
+      "type": "보고서",
+      "date": "2026-12-09",
+      "link": "https://news.usni.org/2026/12/29/report-to-congress-on-u-s-north-korea-relations-3",
+      "summary_ko": "2019년 협상 결렬 이후 북미 관계와 북한 핵·미사일, 사이버범죄, 북러·북중 관계 등 쟁점을 정리했다.",
+      "topics": [
+        "politics",
+        "analysis"
+      ]
+    },
     {
       "title": "2027 한반도 정세 전망",
       "org": "통일연구원(KINU)",

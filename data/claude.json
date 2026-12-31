@@ -1,12 +1,12 @@
 {
  "_설명": "Claude가 매일 작성하는 브리핑과 영문 기사 번역입니다. 직접 고치지 않아도 됩니다.",
  "brief": {
-  "date": "12월 31일 아침 브리핑",
-  "generated": 1798670480,
+  "date": "1월 1일 아침 브리핑",
+  "generated": 1798756892,
   "lines": [
-   "김정은 위원장이 푸틴 대통령에게 축전을 보내 러시아 지원 의지를 거듭 밝혔다 (연합뉴스·통일뉴스)",
-   "북한 국무위원회 부위원장에 주창일이 선출되고 박정천이 국무위원으로 복귀했다 (연합뉴스)",
-   "북한이 내년 국가예산의 44.3%를 경제건설에, 15.9%를 국방비에 배정했다 (연합뉴스)"
+   "김정은 위원장이 쿠바 대통령에게 적대세력의 위협에 맞서 자주권을 지키겠다고 밝혔다 (연합뉴스)",
+   "미국은 북한의 완전한 비핵화에 전념하며 전제조건 없는 대화에 열려 있다고 밝혔다 (연합뉴스)",
+   "우크라이나는 러시아가 에너지시설 야간 공격에 북한 미사일을 사용했다고 밝혔다 (NK News)"
   ]
  },
  "translations": {
@@ -176,46 +176,6 @@
   },
   "https://www.nknews.org/2026/12/alleged-ukrainian-victim-sent-to-north-korean-kids-camp-says-she-never-went/": {
    "title_ko": "北 아동 캠프에 '보내졌다'던 우크라이나 피해자 \"간 적 없다\"",
-   "summary_ko": ""
-  },
-  "https://www.38north.org/2026/12/the-diplomacy-of-gratitude-wartime-memory-in-north-korea-vietnam-relations/": {
-   "title_ko": "감사의 외교: 북한-베트남 관계 속 전쟁의 기억",
-   "summary_ko": ""
-  },
-  "https://www.theguardian.com/commentisfree/2026/dec/11/world-war-three-history-global-conflicts": {
-   "title_ko": "3차 대전으로 가고 있나? 아니지만 그만큼 위험한 무언가로 (칼럼)",
-   "summary_ko": ""
-  },
-  "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon": {
-   "title_ko": "프랑스 기자, 신간 속 방북기 조작 의혹",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/north-korean-military-attaches-spotted-at-chinas-biggest-airshow/": {
-   "title_ko": "중국 최대 에어쇼에 北 무관들 모습 드러내",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/south-korea-is-more-than-capable-of-defending-itself-lee-says/": {
-   "title_ko": "이재명 대통령 \"미 전략자산 전개 없어도 자체 방어 가능\"",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/north-korea-is-both-a-threat-and-dialogue-partner-for-seoul-intel-nominee-says/": {
-   "title_ko": "국정원장 후보자 \"북한은 위협이자 대화 상대\"",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/kim-yo-jong-blasts-us-rok-nuclear-talks-reaffirms-north-koreas-nuclear-status/": {
-   "title_ko": "김여정, 한미 핵 협의 비난하며 핵보유국 지위 재확인",
-   "summary_ko": ""
-  },
-  "https://www.38north.org/2026/12/north-koreas-conventional-weapons-modernization-implications-for-its-nuclear-posture/": {
-   "title_ko": "북한 재래식 무기 현대화가 핵태세에 갖는 함의",
-   "summary_ko": ""
-  },
-  "https://www.scmp.com/news/asia/east-asia/article/3377595/north-korea-fires-ballistic-missiles-second-straight-day-seoul": {
-   "title_ko": "합참 \"北, 이틀 연속 탄도미사일 발사\"",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/activists-call-for-greater-efforts-to-send-outside-info-to-north-korea/": {
-   "title_ko": "활동가들 \"북한에 외부 정보 유입 노력 강화해야\"",
    "summary_ko": ""
   },
   "https://www.dailynk.com/english/kim-chaek-university-researchers-factory-assignments/": {
@@ -460,6 +420,30 @@
   },
   "https://www.dailynk.com/english/pyongyang-workers-to-china-unmarried-women/": {
    "title_ko": "평양, 중국 파견 노동자 950명 선발 서둘러",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/4-patrol-boats-delivered-to-rok-military-to-defend-coasts-near-north-korea/": {
+   "title_ko": "北 인접 해안 방어 위해 한국군에 경비정 4척 인도",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/russia-fired-north-korean-missiles-in-night-attack-on-ukraine-energy-sites-kyiv/": {
+   "title_ko": "우크라 \"러, 에너지시설 야간 공격에 북한 미사일 발사\"",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/cambodia-arrests-north-korean-man-for-allegedly-laundering-1-2b-in-bitcoin/": {
+   "title_ko": "캄보디아, 12억 달러 비트코인 세탁 혐의로 북한 남성 체포",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2026/12/kim-jong-uns-daughter-doubles-public-appearances-in-2026-focusing-on-military/": {
+   "title_ko": "김정은 딸, 2026년 공개활동 두 배로…군사 분야 집중",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/gallery/north-koreas-year-in-photos-from-kim-jong-uns-reelection-to-border-bombs/": {
+   "title_ko": "사진으로 본 북한의 한 해…김정은 재추대부터 국경 폭파까지",
+   "summary_ko": ""
+  },
+  "https://www.dailynk.com/english/north-korea-female-soldiers-sanitary-pads-shortage/": {
+   "title_ko": "생리대 없이 지내는 북한 여군들",
    "summary_ko": ""
   }
  }

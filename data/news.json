@@ -1,5 +1,5 @@
 {
- "updated": 1798696723,
+ "updated": 1798701494,
  "items": [
   {
    "title": "김정은 최고사령관 추대 15주년 경축 무도회 개최",
@@ -7,6 +7,26 @@
    "source": "통일뉴스",
    "lang": "ko",
    "published": 1798713011,
+   "menus": [
+    "politics"
+   ]
+  },
+  {
+   "title": "[게시판] 홍익표 통일장관, 민통선내 주민과 세밑 간담회",
+   "link": "https://www.yna.co.kr/view/AKR20261231117500504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798698780,
+   "menus": [
+    "society"
+   ]
+  },
+  {
+   "title": "Kim Jong Un’s daughter doubles public appearances in 2026, focusing on military",
+   "link": "https://www.nknews.org/2026/12/kim-jong-uns-daughter-doubles-public-appearances-in-2026-focusing-on-military/",
+   "source": "NK News",
+   "lang": "en",
+   "published": 1798696884,
    "menus": [
     "politics"
    ]
@@ -3893,25 +3913,6 @@
    "source": "연합뉴스 북한",
    "lang": "ko",
    "published": 1797064068,
-   "menus": [
-    "politics",
-    "economy"
-   ]
-  },
-  {
-   "title": "VOA \"미 FBI, 사이버범죄 혐의 북한 국적자 24명 수배 중\"",
-   "link": "https://www.yna.co.kr/view/AKR20261212019500504",
-   "source": "연합뉴스 북한",
-   "lang": "ko",
-   "published": 1797031029,
-   "menus": []
-  },
-  {
-   "title": "김정은, 올해 첫 지방공장 준공식…\"지역경제 자립발전 추동\"",
-   "link": "https://www.yna.co.kr/view/AKR20261212013400504",
-   "source": "연합뉴스 북한",
-   "lang": "ko",
-   "published": 1797029407,
    "menus": [
     "politics",
     "economy"

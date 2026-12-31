@@ -1,5 +1,5 @@
 {
- "updated": 1798693311,
+ "updated": 1798696723,
  "items": [
   {
    "title": "김정은 최고사령관 추대 15주년 경축 무도회 개최",
@@ -9,6 +9,16 @@
    "published": 1798713011,
    "menus": [
     "politics"
+   ]
+  },
+  {
+   "title": "[위성+] 신의주 온실농장, 공급 대신 상점 판매…주민 체감 효과 미미",
+   "link": "https://www.dailynk.com/20261231-3/",
+   "source": "데일리NK",
+   "lang": "ko",
+   "published": 1798695135,
+   "menus": [
+    "society"
    ]
   },
   {
@@ -3906,14 +3916,6 @@
     "politics",
     "economy"
    ]
-  },
-  {
-   "title": "[북한날씨] 일부 지역 가끔 구름…평양 최저 영하 4도",
-   "link": "https://www.yna.co.kr/view/AKR20261212015100504",
-   "source": "연합뉴스 북한",
-   "lang": "ko",
-   "published": 1797029193,
-   "menus": []
   }
  ]
 }

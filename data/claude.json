@@ -1,12 +1,12 @@
 {
  "_설명": "Claude가 매일 작성하는 브리핑과 영문 기사 번역입니다. 직접 고치지 않아도 됩니다.",
  "brief": {
-  "date": "1월 1일 아침 브리핑",
-  "generated": 1798756892,
+  "date": "1월 2일 아침 브리핑",
+  "generated": 1798843275,
   "lines": [
-   "김정은 위원장이 쿠바 대통령에게 적대세력의 위협에 맞서 자주권을 지키겠다고 밝혔다 (연합뉴스)",
-   "미국은 북한의 완전한 비핵화에 전념하며 전제조건 없는 대화에 열려 있다고 밝혔다 (연합뉴스)",
-   "우크라이나는 러시아가 에너지시설 야간 공격에 북한 미사일을 사용했다고 밝혔다 (NK News)"
+   "김정은 위원장이 군수공장을 찾아 군이 탄도미사일 요격 시험에 성공했다고 밝혔다 (연합뉴스·NK News)",
+   "북한이 새해를 맞아 김정은 위원장이 참석한 가운데 신년경축공연을 열었다 (연합뉴스·통일뉴스)",
+   "이재명 대통령이 새해 평화를 위해 북한과 대화를 추진하겠다고 밝혔다 (NK News)"
   ]
  },
  "translations": {
@@ -152,30 +152,6 @@
   },
   "https://www.theguardian.com/technology/2026/dec/15/russia-crypto-extradition-australia-north-korea-cybercrime": {
    "title_ko": "北 지원 사이버범죄 연루 의혹 러시아 암호화폐 업자들, 호주서 송환 거부 소송",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/north-korea-china-hold-border-committee-talks-for-first-time-in-eight-years/": {
-   "title_ko": "북중, 8년 만에 국경위원회 회담 개최",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/seoul-should-restore-military-pact-with-north-korea-unification-nominee-says/": {
-   "title_ko": "통일장관 후보자 \"9·19 군사합의 복원해야\"",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/north-korea-threatens-to-put-japanese-missile-sites-in-nuclear-crosshairs/": {
-   "title_ko": "북한, 일본 미사일 기지를 핵 타격 대상 삼겠다 위협",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/kim-jong-un-inspects-rural-development-sites-acknowledges-envy-of-pyongyang/": {
-   "title_ko": "김정은, 지방발전 현장 시찰…'평양 부러움' 인정",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/north-korean-defector-receives-30-year-prison-sentence-for-brothers-murder/": {
-   "title_ko": "친형 살해한 탈북민, 징역 30년 선고",
-   "summary_ko": ""
-  },
-  "https://www.nknews.org/2026/12/alleged-ukrainian-victim-sent-to-north-korean-kids-camp-says-she-never-went/": {
-   "title_ko": "北 아동 캠프에 '보내졌다'던 우크라이나 피해자 \"간 적 없다\"",
    "summary_ko": ""
   },
   "https://www.dailynk.com/english/kim-chaek-university-researchers-factory-assignments/": {
@@ -444,6 +420,26 @@
   },
   "https://www.dailynk.com/english/north-korea-female-soldiers-sanitary-pads-shortage/": {
    "title_ko": "생리대 없이 지내는 북한 여군들",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2027/01/us-bans-imports-of-north-korean-vehicles-under-law-targeting-china/": {
+   "title_ko": "美, 중국 겨냥 법률 따라 북한산 차량 수입 금지",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2027/01/major-holidays-in-april-set-to-dominate-north-korean-calendar-in-2027/": {
+   "title_ko": "2027년 북한 달력, 4월 주요 기념일이 중심",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2027/01/lee-jae-myung-vows-to-pursue-talks-with-north-korea-for-peace-in-new-year/": {
+   "title_ko": "이재명 대통령, 새해 평화 위한 남북 대화 추진 다짐",
+   "summary_ko": ""
+  },
+  "https://www.nknews.org/2027/01/kim-jong-un-claims-military-successfully-intercepted-ballistic-missiles-in-test/": {
+   "title_ko": "김정은 \"군, 시험에서 탄도미사일 요격 성공\" 주장",
+   "summary_ko": ""
+  },
+  "https://www.dailynk.com/english/north-korea-traders-chinese-phones-restrictions/": {
+   "title_ko": "통화·문자·위챗만 허용…평양, 휴대전화 금지 완화",
    "summary_ko": ""
   }
  }

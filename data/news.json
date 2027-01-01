@@ -1,6 +1,37 @@
 {
- "updated": 1798766067,
+ "updated": 1798769782,
  "items": [
+  {
+   "title": "김정은 지난해 12년만에 가장 바빴다…주애 동행 39회 역대 최다",
+   "link": "https://www.yna.co.kr/view/AKR20270101025800504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798768800,
+   "menus": [
+    "politics"
+   ]
+  },
+  {
+   "title": "시진핑, 김정은에 연하장…이번에도 이름·내용 없이 간략 보도",
+   "link": "https://www.yna.co.kr/view/AKR20270101034000504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798768566,
+   "menus": [
+    "politics"
+   ]
+  },
+  {
+   "title": "北올해도 김정은 참석 대대적 신년공연…주애는 관람석 가운데에",
+   "link": "https://www.yna.co.kr/view/AKR20270101031500504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798768312,
+   "menus": [
+    "politics",
+    "society"
+   ]
+  },
   {
    "title": "군수공장 간 김정은 \"탄도미사일 요격성공…관건적 돌파구\"",
    "link": "https://www.yna.co.kr/view/AKR20270101024100504",
@@ -3903,34 +3934,6 @@
    "menus": [],
    "title_ko": "北 아동 캠프에 '보내졌다'던 우크라이나 피해자 \"간 적 없다\"",
    "summary_ko": ""
-  },
-  {
-   "title": "김정은, 황북도 양곡가공공장 현지지도…\"보관·가공 과학화\"(종합)",
-   "link": "https://www.yna.co.kr/view/AKR20261214008751504",
-   "source": "연합뉴스 북한",
-   "lang": "ko",
-   "published": 1797217547,
-   "menus": [
-    "politics"
-   ]
-  },
-  {
-   "title": "英 왕실, 앤드루 전 왕자의 '자금 관리자' 방북 이후 경고 전달",
-   "link": "https://www.yna.co.kr/view/AKR20261214067200009",
-   "source": "연합뉴스 북한",
-   "lang": "ko",
-   "published": 1797213464,
-   "menus": []
-  },
-  {
-   "title": "홍익표 \"남북관계 당사자로서 주도적 역할…갈등 관리해야\"",
-   "link": "https://www.yna.co.kr/view/AKR20261214064700504",
-   "source": "연합뉴스 북한",
-   "lang": "ko",
-   "published": 1797212684,
-   "menus": [
-    "politics"
-   ]
   }
  ]
 }

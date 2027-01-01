@@ -1,5 +1,5 @@
 {
- "updated": 1798793800,
+ "updated": 1798797333,
  "items": [
   {
    "title": "북, 2027년 신년경축공연...김정은, \"인민 위한 본분에 절대적으로 충실하겠다\"",
@@ -31,6 +31,25 @@
    "menus": [
     "politics"
    ]
+  },
+  {
+   "title": "北 올해도 김정은 참석 대대적 신년공연…주애, 관람석 중앙에(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20270101031551504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798796479,
+   "menus": [
+    "politics",
+    "society"
+   ]
+  },
+  {
+   "title": "[북한단신] 황해남도·강원도·자강도서 경공업공장 준공",
+   "link": "https://www.yna.co.kr/view/AKR20270101059000504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798794268,
+   "menus": []
   },
   {
    "title": "US bans imports of North Korean vehicles under law targeting China",
@@ -3902,28 +3921,6 @@
    ],
    "title_ko": "북중, 8년 만에 국경위원회 회담 개최",
    "summary_ko": ""
-  },
-  {
-   "title": "Seoul should restore military pact with North Korea, unification nominee says",
-   "link": "https://www.nknews.org/2026/12/seoul-should-restore-military-pact-with-north-korea-unification-nominee-says/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1797242315,
-   "menus": [
-    "politics"
-   ],
-   "title_ko": "통일장관 후보자 \"9·19 군사합의 복원해야\"",
-   "summary_ko": ""
-  },
-  {
-   "title": "김정은, 황북 황주 양곡관리 가공시설 시찰...국가체계 모델로 삼아야",
-   "link": "http://www.tongilnews.com/news/articleView.html?idxno=218560",
-   "source": "통일뉴스",
-   "lang": "ko",
-   "published": 1797241750,
-   "menus": [
-    "politics"
-   ]
   }
  ]
 }

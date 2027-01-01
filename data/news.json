@@ -1,6 +1,24 @@
 {
- "updated": 1798839782,
+ "updated": 1798843380,
  "items": [
+  {
+   "title": "[북한날씨] 평안도 맑고 함경·황해도 구름…\"추위 주의 경보\"",
+   "link": "https://www.yna.co.kr/view/AKR20270102009300504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798841210,
+   "menus": []
+  },
+  {
+   "title": "김정은, 새해 첫날 금수산태양궁전 참배…주애, 2년연속 중앙에",
+   "link": "https://www.yna.co.kr/view/AKR20270102008600504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798840887,
+   "menus": [
+    "politics"
+   ]
+  },
   {
    "title": "[해변에서 주운 북한] ② 北도 '소맥' 마실까…술병으로 들여다본 음주문화",
    "link": "https://www.yna.co.kr/view/AKR20261231114600062",
@@ -3910,28 +3928,6 @@
    ],
    "title_ko": "북한, 라진 시장 발언 문제 삼아 중국인 방문객 입국 막아",
    "summary_ko": ""
-  },
-  {
-   "title": "Russian crypto operators fight extradition from Australia over alleged North Korean-sponsored cybercrime",
-   "link": "https://www.theguardian.com/technology/2026/dec/15/russia-crypto-extradition-australia-north-korea-cybercrime",
-   "source": "The Guardian",
-   "lang": "en",
-   "published": 1797256856,
-   "menus": [
-    "economy"
-   ],
-   "title_ko": "北 지원 사이버범죄 연루 의혹 러시아 암호화폐 업자들, 호주서 송환 거부 소송",
-   "summary_ko": ""
-  },
-  {
-   "title": "이 대통령, “김정은과 트럼프 서로 만날 필요성 있다”",
-   "link": "http://www.tongilnews.com/news/articleView.html?idxno=218578",
-   "source": "통일뉴스",
-   "lang": "ko",
-   "published": 1797256059,
-   "menus": [
-    "politics"
-   ]
   }
  ]
 }

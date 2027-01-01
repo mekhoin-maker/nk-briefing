@@ -1,6 +1,27 @@
 {
- "updated": 1798836449,
+ "updated": 1798839782,
  "items": [
+  {
+   "title": "[해변에서 주운 북한] ② 北도 '소맥' 마실까…술병으로 들여다본 음주문화",
+   "link": "https://www.yna.co.kr/view/AKR20261231114600062",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798837980,
+   "menus": [
+    "society"
+   ]
+  },
+  {
+   "title": "北김정은 기록영화서도 '강릉 침투사건'·'조국통일' 내용 삭제",
+   "link": "https://www.yna.co.kr/view/AKR20270101064100504",
+   "source": "연합뉴스 북한",
+   "lang": "ko",
+   "published": 1798837260,
+   "menus": [
+    "politics",
+    "society"
+   ]
+  },
   {
    "title": "북, 2027년 신년경축공연...김정은, \"인민 위한 본분에 절대적으로 충실하겠다\"",
    "link": "http://www.tongilnews.com/news/articleView.html?idxno=218752",
@@ -3901,26 +3922,6 @@
    "menus": [
     "politics"
    ]
-  },
-  {
-   "title": "홍익표 \"'평화적 두국가론' 공식정책 아냐…조선 호칭 신중 접근\"(종합2보)",
-   "link": "https://www.yna.co.kr/view/AKR20261214064752504",
-   "source": "연합뉴스 북한",
-   "lang": "ko",
-   "published": 1797247113,
-   "menus": []
-  },
-  {
-   "title": "North Korea, China hold border committee talks for first time in eight years",
-   "link": "https://www.nknews.org/2026/12/north-korea-china-hold-border-committee-talks-for-first-time-in-eight-years/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1797242525,
-   "menus": [
-    "politics"
-   ],
-   "title_ko": "북중, 8년 만에 국경위원회 회담 개최",
-   "summary_ko": ""
   }
  ]
 }

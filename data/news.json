@@ -1,6 +1,17 @@
 {
- "updated": 1798779975,
+ "updated": 1798783313,
  "items": [
+  {
+   "title": "북, 2027년 신년경축공연...김정은, \"인민 위한 본분에 절대적으로 충실하겠다\"",
+   "link": "http://www.tongilnews.com/news/articleView.html?idxno=218752",
+   "source": "통일뉴스",
+   "lang": "ko",
+   "published": 1798814330,
+   "menus": [
+    "politics",
+    "society"
+   ]
+  },
   {
    "title": "김정은, 중요 군수공장 시찰(12.30)...\"현대적 군수공업 공장 계속 늘려갈 것\"",
    "link": "http://www.tongilnews.com/news/articleView.html?idxno=218751",
@@ -20,6 +31,14 @@
    "menus": [
     "politics"
    ]
+  },
+  {
+   "title": "Major holidays in April set to dominate North Korean calendar in 2027",
+   "link": "https://www.nknews.org/2027/01/major-holidays-in-april-set-to-dominate-north-korean-calendar-in-2027/",
+   "source": "NK News",
+   "lang": "en",
+   "published": 1798783039,
+   "menus": []
   },
   {
    "title": "Lee Jae Myung vows to pursue talks with North Korea for peace in new year",
@@ -3909,27 +3928,6 @@
    "lang": "ko",
    "published": 1797234931,
    "menus": []
-  },
-  {
-   "title": "中대사, 北마식령스키장 방문…\"동계스포츠·관광개발 협력\"",
-   "link": "https://www.yna.co.kr/view/AKR20261214134500083",
-   "source": "연합뉴스 북한",
-   "lang": "ko",
-   "published": 1797231986,
-   "menus": [
-    "economy"
-   ]
-  },
-  {
-   "title": "[게시판] 통일부 평화통일민주교육원, 연천군과 업무협약",
-   "link": "https://www.yna.co.kr/view/AKR20261214112500504",
-   "source": "연합뉴스 북한",
-   "lang": "ko",
-   "published": 1797226844,
-   "menus": [
-    "politics",
-    "society"
-   ]
   }
  ]
 }

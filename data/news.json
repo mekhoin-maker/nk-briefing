@@ -1,6 +1,16 @@
 {
- "updated": 1798769782,
+ "updated": 1798772484,
  "items": [
+  {
+   "title": "Kim Jong Un claims military successfully intercepted ballistic missiles in test",
+   "link": "https://www.nknews.org/2027/01/kim-jong-un-claims-military-successfully-intercepted-ballistic-missiles-in-test/",
+   "source": "NK News",
+   "lang": "en",
+   "published": 1798770331,
+   "menus": [
+    "politics"
+   ]
+  },
   {
    "title": "김정은 지난해 12년만에 가장 바빴다…주애 동행 39회 역대 최다",
    "link": "https://www.yna.co.kr/view/AKR20270101025800504",
@@ -3924,16 +3934,6 @@
    "menus": [
     "politics"
    ]
-  },
-  {
-   "title": "Alleged Ukrainian victim ‘sent’ to North Korean kids camp says she never went",
-   "link": "https://www.nknews.org/2026/12/alleged-ukrainian-victim-sent-to-north-korean-kids-camp-says-she-never-went/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1797220770,
-   "menus": [],
-   "title_ko": "北 아동 캠프에 '보내졌다'던 우크라이나 피해자 \"간 적 없다\"",
-   "summary_ko": ""
   }
  ]
 }

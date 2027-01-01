@@ -1,5 +1,5 @@
 {
- "updated": 1798787981,
+ "updated": 1798793800,
  "items": [
   {
    "title": "북, 2027년 신년경축공연...김정은, \"인민 위한 본분에 절대적으로 충실하겠다\"",
@@ -31,6 +31,14 @@
    "menus": [
     "politics"
    ]
+  },
+  {
+   "title": "US bans imports of North Korean vehicles under law targeting China",
+   "link": "https://www.nknews.org/2027/01/us-bans-imports-of-north-korean-vehicles-under-law-targeting-china/",
+   "source": "NK News",
+   "lang": "en",
+   "published": 1798789114,
+   "menus": []
   },
   {
    "title": "러 외무부 대변인, 새해인사 전한 北김여정에 숄·찻잔 선물",
@@ -3916,18 +3924,6 @@
    "menus": [
     "politics"
    ]
-  },
-  {
-   "title": "North Korea threatens to put Japanese missile sites in nuclear crosshairs",
-   "link": "https://www.nknews.org/2026/12/north-korea-threatens-to-put-japanese-missile-sites-in-nuclear-crosshairs/",
-   "source": "NK News",
-   "lang": "en",
-   "published": 1797237627,
-   "menus": [
-    "politics"
-   ],
-   "title_ko": "북한, 일본 미사일 기지를 핵 타격 대상 삼겠다 위협",
-   "summary_ko": ""
   }
  ]
 }

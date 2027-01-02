@@ -3,8 +3,8 @@
  "manual": false,
  "mode": "claude",
  "date": "1월 2일 아침 브리핑",
- "generated": 1798855185,
- "based_on": 17,
+ "generated": 1798858409,
+ "based_on": 16,
  "lines": [
   "김정은 위원장이 군수공장을 찾아 군이 탄도미사일 요격 시험에 성공했다고 밝혔다 (연합뉴스·NK News)",
   "북한이 새해를 맞아 김정은 위원장이 참석한 가운데 신년경축공연을 열었다 (연합뉴스·통일뉴스)",
@@ -13,26 +13,22 @@
  "keywords": [
   {
    "word": "김정은",
-   "count": 10
+   "count": 8
   },
   {
    "word": "김주애",
-   "count": 4
+   "count": 3
   },
   {
    "word": "문화·예술",
    "count": 3
   },
   {
-   "word": "미사일",
-   "count": 2
-  },
-  {
    "word": "김여정",
    "count": 1
   },
   {
-   "word": "군사",
+   "word": "미사일",
    "count": 1
   },
   {
